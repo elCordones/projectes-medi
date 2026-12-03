@@ -25,8 +25,8 @@ Disposició de **Congrés Científic**: 1 equip exposa davant la PDI mentre els 
   </div>
   <div class="classroom-zone audience">
     <strong>👀 PÚBLIC AVALUADOR (4 Equips restants)</strong>
-    <div>CoRubrics + Passaport de l'Oient</div>
-    <small>Cada membre del públic avalua 1 ponent assignat al formulari de CoRubrics i anota una dada sorprenent i una pregunta</small>
+    <div>CoRubrics (ítems 1–3) + Passaport de l'Oient</div>
+    <small>Cada membre del públic avalua 1 ponent assignat al formulari simplificat de CoRubrics (respon els ítems 1–3 i deixa en blanc el 4) i anota una dada sorprenent i una pregunta</small>
   </div>
   <div class="classroom-zone ecosocial">
     <strong>👨‍🏫 TAULA DOCENT</strong>
@@ -63,7 +63,7 @@ Disposició de **Congrés Científic**: 1 equip exposa davant la PDI mentre els 
   * Emplenar la graella docent de **CoRubrics** per a cada estudiant durant la seva intervenció.
 * **Tasques de l'Alumnat:**
   * Exposar amb claredat sense llegir la pantalla i respondre amb seguretat les preguntes.
-  * Coavaluar el company assignat a CoRubrics i completar el Passaport de l'Oient Actiu.
+  * Coavaluar el company assignat al formulari simplificat de CoRubrics (responent només els **ítems 1–3** i deixant en blanc l'**ítem 4 · Treball en equip**) i completar el Passaport de l'Oient Actiu.
 * **Mesures DUA:**
   * **Tots els alumnes:** Disposen del seu Mapa Conceptual de la Sessió 5 com a guia visual durant les ponències.
   * **TEA / Nouvinguts:** Poden portar una fitxa breu de suport amb les 3 idees clau a la mà i reben preguntes pactades o amables al torn de debat.

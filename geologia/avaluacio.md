@@ -13,16 +13,35 @@ L'avaluació del projecte combina **4 mirades complementàries** mitjançant un 
 | Perspectiva d'Avaluació | Pes Final | Qui avalua i quan? |
 | :--- | :---: | :--- |
 | **👨‍🏫 Heteroavaluació del Docent** | **50%** | El mestre/a valora el rigor científic de les diapositives, el Mapa Conceptual (S5) i l'exposició oral (S7). |
-| **👀 Coavaluació d'Exposicions** | **20%** | Durant la **Sessió 7**, cada membre del públic avalua a un company de l'equip expositor (~4 valoracions creuades per alumne). |
-| **🤝 Coavaluació Interna d'Equip** | **15%** | A la **Sessió 8**, cada membre valora anònimament la implicació i col·laboració dels seus 4 companys d'equip base. |
-| **👤 Autoavaluació Individual** | **15%** | A la **Sessió 8**, cada alumne/a valora el seu esforç, aprenentatge i punts de millora. |
+| **👀 Coavaluació d'Exposicions** | **20%** | Durant la **Sessió 7**, cada membre del públic avalua un company de l'equip expositor (~4 valoracions creuades per alumne): **respon els ítems 1–3 i deixa en blanc l'ítem 4 (Treball en equip)**. |
+| **🤝 Coavaluació Interna d'Equip** | **15%** | A la **Sessió 8**, cada membre respon el mateix formulari per valorar anònimament els seus 4 companys d'equip base, **incloent-hi ara l'ítem 4 (Treball en equip)**. |
+| **👤 Autoavaluació Individual** | **15%** | A la **Sessió 8**, cada alumne/a respon el mateix formulari (**incloent-hi l'ítem 4**) per valorar el seu esforç, aprenentatge i punts de millora. |
 
 * **Evidència complementària (Concurs Quizizz / Kahoot):** A la Sessió 8 tota la classe respon el qüestionari elaborat pels equips per comprovar l'atenció i la comprensió global dels 5 blocs.
 * **Feedback personalitzat:** CoRubrics envia un informe de retorn individual amb les mitjanes i comentaris qualitatius.
 
 ---
 
-## 2. Rúbrica Oficial de 4 Nivells (Per copiar a CoRubrics)
+## 2. Rúbriques de 4 Nivells
+
+### 2.1. Rúbrica Simplificada DUA per a CoRubrics (A punt per copiar a Google Sheets)
+
+Aquesta graella de **4 ítems curts** i llenguatge clar està pensada per a un **formulari únic àgil**: el públic respon els ítems 1–3 en directe i deixa en blanc l'ítem 4, que només es contesta en la coavaluació interna d'equip, l'autoavaluació i l'avaluació docent.
+
+| Aspecte avaluat | 🌟 Expert (4) | 👍 Avançat (3) | 🔧 Aprèn (2) | 🌱 Novell (1) | Pes |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **1. Explicació del tema** | Ho explica molt clar, amb paraules pròpies i fa entendre bé el tema. | Ho explica força bé i s'entén, tot i que falta algun detall. | L'explicació és una mica curta o confusa en algun moment. | Costa entendre què explica o sembla copiat sense haver-ho entès. | **30%** |
+| **2. Diapositiva i imatges** | Diapositiva molt neta, amb poc text i fotos o esquemes que ajuden molt. | Diapositiva ordenada i amb bones imatges, però amb una mica massa text. | Hi ha massa text, costa de llegir o les imatges ajuden poc. | Diapositiva desordenada, incompleta o sense imatges útils. | **20%** |
+| **3. Veu, mirada i expressió oral** | Parla fort i clar, mira el públic i explica sense llegir la pantalla. | Parla clar i mira el públic, però de vegades llegeix la pantalla. | Parla una mica fluix o llegeix gairebé tot el text de la pantalla. | Parla molt fluix o només llegeix sense mirar la classe. | **25%** |
+| **4. Treball en equip** *(Només propi grup i autoavaluació)* | Ha fet la seva feina a temps, ha ajudat molt i ha escoltat l'equip. | Ha complert la seva part i ha col·laborat bé amb el grup. | Ha treballat una mica a la seva o ha ajudat poc l'equip. | No ha acabat la seva part o no ha col·laborat amb el grup. | **25%** |
+
+::: tip ⚙️ 3 detalls pràctics en muntar-la a CoRubrics
+1. **Desmarcar «Obligatòria» a l'ítem 4:** En el Google Form generat per CoRubrics, assegurar-se que la pregunta *4. Treball en equip* **no** sigui obligatòria perquè el públic pugui deixar-la en blanc quan avalua altres equips.
+2. **Càlcul automàtic sense penalitzar:** Si l'ítem 4 es deixa en blanc, CoRubrics no hi posa un `0`; fa la mitjana només amb les respostes enviades (propi grup, autoavaluació i docent).
+3. **Estructura a Google Sheets (pestanya `Rúbrica`):** La **Fila 1** porta els noms dels nivells (`🌟 Expert`, `👍 Avançat`, `🔧 Aprèn`, `🌱 Novell`) i la **Fila 2** els valors numèrics (`4`, `3`, `2`, `1`) en una fila separada.
+:::
+
+### 2.2. Rúbrica Oficial del Docent (Referència Curricular Completa)
 
 | Aspecte Avaluat | Expert / Excel·lent (4 punts) | Avançat / Notable (3 punts) | Aprèn / Bé (2 punts) | Novell / Ha de millorar (1 punt) |
 | :--- | :--- | :--- | :--- | :--- |

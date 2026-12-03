@@ -42,7 +42,7 @@ Sessió de tancament amb dispositius individuals per garantir una valoració hon
 | ⏱️ Temps | Fase de la Sessió | Dinàmica i Activitat a l'Aula |
 | :---: | :--- | :--- |
 | **00' – 30'** | **El Gran Concurs Kahoot / Quizizz** | Tota la classe participa individualment en directe responent les preguntes elaborades pels 5 equips. Després de cada pregunta, comentari breu de per què era certa la resposta correcta. |
-| **30' – 50'** | **Coavaluació d'Equip i Autoavaluació** | En silenci i amb honestedat, cadascú respon al formulari de **CoRubrics**: **1)** Valoració dels 4 companys del seu Equip Base (15%), i **2)** Autoavaluació pròpia (15%). |
+| **30' – 50'** | **Coavaluació d'Equip i Autoavaluació** | En silenci i amb honestedat, cadascú respon el mateix formulari simplificat de **CoRubrics** (**incloent-hi ara l'ítem 4 · Treball en equip**): **1)** Valoració dels 4 companys del seu Equip Base (15%), i **2)** Autoavaluació pròpia (15%). |
 | **50' – 70'** | **Processament i Enviament de Retorns** | El docent executa el càlcul automàtic de CoRubrics (**50% docent + 20% exposició + 15% equip + 15% auto**) i envia els informes personalitzats per correu / Classroom. Mentrestant, els equips arxiven les evidències al dossier. |
 | **70' – 90'** | **Metacognició i Cloenda del Projecte** | Lectura individual del retorn rebut (puntuacions i comentaris dels companys) i redacció de **2 punts forts i 1 compromís personal** per al proper projecte de Coneixement del Medi. |
 

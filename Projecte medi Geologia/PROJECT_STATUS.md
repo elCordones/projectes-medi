@@ -23,7 +23,7 @@ Projecte medi Geologia/
 ├── Proposta_Guio_Geologia.md        # Guió únic combinat: gestió d'aula, preguntes clau i pautes Slides
 ├── Plantilla_Google_Slides.md       # Especificació visual de les 7 diapositives i disseny
 ├── Generador_Plantilla_Slides.js    # Codi Apps Script per crear la presentació a Google Drive
-├── Rubrica_Avaluacio_Geologia.md    # Rúbrica de 4 nivells per a CoRubrics, Kahoot/Quizizz i Passaport
+├── Rubrica_Avaluacio_Geologia.md    # Rúbrica simplificada DUA (CoRubrics), rúbrica docent oficial, Kahoot/Quizizz i Passaport
 ├── presentacio_projecte_geologia.html # Presentació interactiva HTML/SVG per explicar el projecte a l'alumnat (Sessió 1)
 ├── sessio_5_mapa_conceptual.html    # Aplicació autònoma imprimible (A4/A3) i interactiva: Mapa Conceptual, DUA i PDI (Sessió 5)
 ├── PROJECT_STATUS.md                # Registre d'estat del projecte i continuïtat entre sessions
@@ -37,9 +37,10 @@ Projecte medi Geologia/
 
 ---
 
-## 3. Estat Actual i Punt de Control (Sessió actualitzada: 2026-11-16)
-- **Estat general:** **Completat, amb l'organització cooperativa de la Sessió 5 en 5 Taules Mixtes d'Ambaixadors (Opció A) totalment definida i integrat al nou Portal Web de Coneixement del Medi (VitePress 1.6).**
+## 3. Estat Actual i Punt de Control (Sessió actualitzada: 2026-12-03)
+- **Estat general:** **Completat, amb l'organització cooperativa de la Sessió 5 en 5 Taules Mixtes d'Ambaixadors (Opció A), la Rúbrica Simplificada DUA per a CoRubrics incorporada i tot integrat al Portal Web de Coneixement del Medi (VitePress 1.6).**
 - **Tasques completades recentment:**
+  - [x] **Incorporació de la Rúbrica Simplificada DUA per a CoRubrics i Sincronització amb el Portal Web (2026-12-03):** Afegida la versió simplificada i àgil de 4 ítems (30% / 20% / 25% / 25%) a [`Rubrica_Avaluacio_Geologia.md`](Rubrica_Avaluacio_Geologia.md) i al portal ([`geologia/avaluacio.md`](../geologia/avaluacio.md), [`sessio-07.md`](../geologia/sessions/sessio-07.md) i [`sessio-08.md`](../geologia/sessions/sessio-08.md)), mantenint la rúbrica docent oficial de 6 criteris com a referent curricular. Configurat el protocol d'ítem 4 no obligatori (*Treball en equip*: en blanc a S7 pel públic i respost a S8 per propi grup i autoavaluació).
   - [x] **Creació del Portal Web «Portal Medi · SdA Hub» i Integració Completa de Geologia (2026-11-16):** Desplegament de l'arquitectura VitePress a l'arrel del repositori ([`index.md`](../index.md), [`.vitepress/config.mjs`](../.vitepress/config.mjs), [`.vitepress/theme/`](../.vitepress/theme/custom.css)) amb tematització pròpia de Medi (`.theme-geologia` magma/hidrosfera), barra ràpida `S1–S8`, plànol visual d'agrupament d'aula (`.classroom-grid`), integració completa de [`geologia/`](../geologia/index.md) (6 pàgines troncals incloent els 5 Dossiers DUA + 8 sessions minut a minut) i recursos estàtics a [`public/recursos/geologia/`](../public/recursos/geologia/).
   - [x] **Concreció del Model Puzle (Opció A - 5 Taules Mixtes d'Ambaixadors 1-2-3-4-5) a la Sessió 5:** Reorganització explícita de la Sessió 5 a [`SdA_Projecte_Geologia.md`](SdA_Projecte_Geologia.md), [`sessio_5_mapa_conceptual.html`](sessio_5_mapa_conceptual.html), [`DOCUMENTACIO_PROJECTE.md`](DOCUMENTACIO_PROJECTE.md) i [`presentacio_projecte_geologia.html`](presentacio_projecte_geologia.html). Els alumnes s'agrupen pel seu número (1 a 5) perquè a cada taula hi hagi 1 ambaixador de cada bloc: els Blocs 1-3 guien la branca interna (taronja), els Blocs 4-5 l'externa (blava) i la coavaluació d'*Amic Crític* es fa dins la mateixa taula mixta. S'ha afegit el quadre visual de les 5 Taules Mixtes a la vista `📽️ Modelatge PDI Novak` i els camps `Equip base` i `Taula Mixta` a la fitxa imprimible.
   - [x] **Desenvolupament de la Bastida Imprimible i Interactiva de la Sessió 5:** Creació de [`sessio_5_mapa_conceptual.html`](sessio_5_mapa_conceptual.html) amb selector de 4 vistes (Fitxa Alumne/a per a impressió en A4/A3, Retallables DUA per a suport manipulatiu, Versió Docent amb mapa resolt i solucionari complet, i Mode Projecció PDI amb el modelatge de Novak), diagrames vectorials SVG purs d'alta resolució, estils de contrast per a fotocòpies escolars i llicenciament (David Cordones 2026, CC BY-SA 4.0).
@@ -59,8 +60,8 @@ Projecte medi Geologia/
     - Missió d'equip per crear 2-3 preguntes test (1 certa, 2 falses) per al concurs Kahoot / Quizizz.
     - Protocol d'avaluació triangular 360° amb CoRubrics (coavaluació d'exposició ~4 valoracions per alumne, coavaluació interna d'equip, autoavaluació i heteroavaluació docent) amb ponderació 50% - 35% - 15%.
     - Adaptació de la rúbrica oficial per a la graella de CoRubrics i disseny del Passaport de l'Oient Actiu.
-- **Punt exacte on ens hem quedat (2026-11-16):**
-  - Tot el paquet documental de Geologia (incloent l'Opció A en 5 Taules Mixtes d'Ambaixadors a la Sessió 5 i el document Word oficial `.docx`) està tancat, verificat i **integrat al 100% dins del nou Portal Web VitePress** ([`../PROJECT_STATUS.md`](../PROJECT_STATUS.md) i [`../geologia/index.md`](../geologia/index.md)).
+- **Punt exacte on ens hem quedat (2026-12-03):**
+  - Tot el paquet documental de Geologia (incloent la doble rúbrica DUA + docent per a CoRubrics, l'Opció A en 5 Taules Mixtes d'Ambaixadors a la Sessió 5 i el document Word oficial `.docx`) està tancat, verificat i **integrat al 100% dins del Portal Web VitePress** ([`../PROJECT_STATUS.md`](../PROJECT_STATUS.md) i [`../geologia/index.md`](../geologia/index.md)).
 
 ---
 

@@ -4,9 +4,31 @@ Aquest document detalla el protocol complet d'avaluació formativa, autoavaluaci
 
 ---
 
-## 🎯 1. Rúbrica Oficial del Projecte (A punt per a CoRubrics)
+## 🎯 1. Rúbriques del Projecte
 
-Aquesta graella de 4 nivells està dissenyada per ser copiada directament a la pestanya de rúbrica de la plantilla de full de càlcul de **CoRubrics** (complement de Google Sheets):
+Per garantir un formulari àgil a l'aula i accessible per a tot l'alumnat (DUA), el projecte combina una **rúbrica simplificada per al formulari únic de CoRubrics** i la **rúbrica docent oficial** com a referent curricular complet.
+
+### 1.1. Rúbrica Simplificada DUA per a CoRubrics (Alumnat i Formulari Únic)
+
+Aquesta graella de 4 ítems i llenguatge clar està dissenyada per ser copiada a la pestanya de rúbrica del full de càlcul de **CoRubrics** (complement de Google Sheets). Els ítems 1–3 s'avaluen en directe durant les exposicions i l'ítem 4 es deixa en blanc per als altres equips i només es respon en la coavaluació interna d'equip, l'autoavaluació i l'avaluació docent:
+
+| Aspecte avaluat | 🌟 Expert (4) | 👍 Avançat (3) | 🔧 Aprèn (2) | 🌱 Novell (1) | Pes |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **1. Explicació del tema** | Ho explica molt clar, amb paraules pròpies i fa entendre bé el tema. | Ho explica força bé i s'entén, tot i que falta algun detall. | L'explicació és una mica curta o confusa en algun moment. | Costa entendre què explica o sembla copiat sense haver-ho entès. | **30%** |
+| **2. Diapositiva i imatges** | Diapositiva molt neta, amb poc text i fotos o esquemes que ajuden molt. | Diapositiva ordenada i amb bones imatges, però amb una mica massa text. | Hi ha massa text, costa de llegir o les imatges ajuden poc. | Diapositiva desordenada, incompleta o sense imatges útils. | **20%** |
+| **3. Veu, mirada i expressió oral** | Parla fort i clar, mira el públic i explica sense llegir la pantalla. | Parla clar i mira el públic, però de vegades llegeix la pantalla. | Parla una mica fluix o llegeix gairebé tot el text de la pantalla. | Parla molt fluix o només llegeix sense mirar la classe. | **25%** |
+| **4. Treball en equip** *(Només propi grup i autoavaluació)* | Ha fet la seva feina a temps, ha ajudat molt i ha escoltat l'equip. | Ha complert la seva part i ha col·laborat bé amb el grup. | Ha treballat una mica a la seva o ha ajudat poc l'equip. | No ha acabat la seva part o no ha col·laborat amb el grup. | **25%** |
+
+**Notes pràctiques de configuració a CoRubrics:**
+1. **Desmarcar «Obligatòria» a l'ítem 4:** En el Google Form generat per CoRubrics, assegurar-se que la pregunta *4. Treball en equip* **no** sigui obligatòria perquè el públic pugui deixar-la en blanc quan avalua altres equips.
+2. **Càlcul automàtic sense penalitzar:** Si l'ítem 4 es deixa en blanc, CoRubrics no hi posa un `0`; fa la mitjana només amb les respostes enviades (propi grup, autoavaluació i docent).
+3. **Estructura a Google Sheets (pestanya `Rúbrica`):** La **Fila 1** porta els noms dels nivells (`🌟 Expert`, `👍 Avançat`, `🔧 Aprèn`, `🌱 Novell`) i la **Fila 2** els valors numèrics (`4`, `3`, `2`, `1`) en una fila separada.
+
+---
+
+### 1.2. Rúbrica Oficial del Docent (Referència Curricular Completa)
+
+Aquesta graella detallada de 6 criteris serveix com a referent curricular complet per al mestre/a i per a la programació de la SdA:
 
 | Aspecte Avaluat | Expert / Excel·lent (4 punts) | Avançat / Notable (3 punts) | Aprèn / Bé (2 punts) | Novell / Ha de millorar (1 punt) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -40,14 +62,14 @@ Exposicions        Treball en Equip            Individual          Docent
 
 1. **Fase 1: Coavaluació d'Exposicions (Públic -> Expositors):**
    * Durant les sessions d'exposició oral, els 4 grups que fan de públic escolten atentament.
-   * **Dinàmica:** Cada membre dels grups públic tria **un membre de l'equip que està exposant** per avaluar-lo amb el formulari de CoRubrics segons els criteris d'exposició i contingut.
+   * **Dinàmica:** Cada membre dels grups públic tria **un membre de l'equip que està exposant** per avaluar-lo amb el formulari simplificat de CoRubrics: **respon els ítems 1–3 i deixa en blanc l'ítem 4 (Treball en equip)**.
    * **Resultat:** Cada alumne que exposa rep aproximadament **4 valoracions objectives creuades** de companys de diferents equips.
 
 2. **Fase 2: Coavaluació Interna d'Equip (Treball Cooperatiu):**
-   * Un cop concloses les exposicions, cada alumne/a respon el formulari per avaluar els companys del seu propi grup de treball (com s'han organitzat, si han complert els terminis, si s'han ajudat mútuament).
+   * Un cop concloses les exposicions, cada alumne/a respon el mateix formulari per avaluar els companys del seu propi grup de treball, **contestant ara també l'ítem 4 (Treball en equip)** (com s'han organitzat, si han complert els terminis, si s'han ajudat mútuament).
 
 3. **Fase 3: Autoavaluació:**
-   * Cada alumne/a respon el formulari una vegada per avaluar-se a **si mateix/a**, reflexionant sobre la seva implicació, aprenentatge i punts de millora.
+   * Cada alumne/a respon el mateix formulari una vegada per avaluar-se a **si mateix/a**, **incloent-hi l'ítem 4 (Treball en equip)** i reflexionant sobre la seva implicació, aprenentatge i punts de millora.
 
 4. **Fase 4: Avaluació del Docent:**
    * El mestre/a utilitza el mateix formulari de CoRubrics per registrar la seva valoració de cada alumne/a i de cada grup.
