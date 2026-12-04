@@ -500,6 +500,13 @@
   transform: translateY(-2px);
 }
 
+.bento-geografia .bento-session-pills a:hover {
+  background: #15803d;
+  color: #ffffff !important;
+  border-color: #15803d;
+  transform: translateY(-2px);
+}
+
 .bento-actions {
   display: flex;
   flex-wrap: wrap;
@@ -527,6 +534,16 @@
 
 .bento-geologia .bento-btn-primary:hover {
   background: #ea580c;
+  transform: translateX(2px);
+}
+
+.bento-geografia .bento-btn-primary {
+  background: #15803d;
+  color: #ffffff !important;
+}
+
+.bento-geografia .bento-btn-primary:hover {
+  background: #16a34a;
   transform: translateX(2px);
 }
 
@@ -634,18 +651,20 @@
   border-left: 4px solid #ea580c;
 }
 
+.sda-quickbar-geografia {
+  border-left: 4px solid #15803d;
+}
+
+.sda-quickbar-historia {
+  border-left: 4px solid #b45309;
+}
+
 .sda-quickbar-group {
   display: flex;
   align-items: center;
-  gap: 0.35rem;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-  padding-bottom: 2px;
-}
-
-.sda-quickbar-group::-webkit-scrollbar {
-  display: none;
+  flex-wrap: wrap;
+  row-gap: 0.35rem;
+  column-gap: 0.35rem;
 }
 
 .sda-quickbar-divider {
@@ -1028,6 +1047,15 @@
   color: var(--vp-c-text-2);
 }
 
+.resource-card[href*="/recursos/"]::before {
+  content: 'CENTRE RECURSOS';
+  background: rgba(15, 118, 110, 0.15);
+  color: #0f766e;
+}
+.dark .resource-card[href*="/recursos/"]::before {
+  color: #5eead4;
+}
+
 .resource-card[href*="presentacio_projecte"]::before {
   content: 'WEB APP PDI';
   background: rgba(234, 88, 12, 0.16);
@@ -1062,6 +1090,15 @@
 }
 .dark .resource-card[href*=".js"]::before {
   color: #fcd34d;
+}
+
+.resource-card[href*=".csv"]::before {
+  content: 'CSV CORUBRICS';
+  background: rgba(22, 163, 74, 0.16);
+  color: #15803d;
+}
+.dark .resource-card[href*=".csv"]::before {
+  color: #86efac;
 }
 
 .resource-card[href*="dossiers"]::before,
@@ -1141,6 +1178,145 @@
   font-size: 0.78rem;
   line-height: 1.4;
   color: var(--vp-c-text-2);
+}
+
+/* ==========================================================================
+   5B. BARRA D'EXPORTACIÓ DE RÚBRIQUES CORUBRICS (<RubricaExport />)
+   ========================================================================== */
+.rubrica-export-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.85rem 1rem;
+  margin: 0.65rem 0 1.4rem;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-left: 4px solid var(--vp-c-brand-1);
+  border-radius: 12px;
+}
+
+.rubrica-export-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.rubrica-export-sda {
+  font-family: var(--vp-font-family-heading);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: var(--vp-c-brand-1);
+}
+
+.rubrica-export-header strong {
+  font-family: var(--vp-font-family-heading);
+  font-size: 0.98rem;
+  color: var(--vp-c-text-1);
+}
+
+.rubrica-export-header small {
+  font-size: 0.82rem;
+  color: var(--vp-c-text-2);
+  line-height: 1.4;
+}
+
+.rubrica-export-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.rubrica-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.48rem 0.9rem;
+  border-radius: 9px;
+  font-family: var(--vp-font-family-heading);
+  font-size: 0.83rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.rubrica-btn-copy {
+  background: var(--vp-c-brand-1);
+  color: #ffffff;
+  border: 1px solid var(--vp-c-brand-1);
+}
+
+.dark .rubrica-btn-copy {
+  color: #0f172a;
+}
+
+.rubrica-btn-copy:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.rubrica-btn-copy.copied {
+  background: #15803d;
+  border-color: #15803d;
+  color: #ffffff;
+}
+
+.rubrica-btn-csv {
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1) !important;
+  border: 1px solid var(--vp-c-divider);
+}
+
+.rubrica-btn-csv:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1) !important;
+  background: var(--vp-c-brand-soft);
+}
+
+.rubrica-export-hint {
+  font-size: 0.76rem;
+  color: var(--vp-c-text-2);
+}
+
+.rubriques-hub-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.rubrica-hub-card {
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+}
+
+.rubrica-hub-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.rubrica-hub-card-head h3 {
+  margin: 0 !important;
+  font-size: 1.08rem;
+}
+
+.rubrica-hub-link {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--vp-c-brand-1) !important;
+  text-decoration: none !important;
+}
+
+.rubrica-hub-link:hover {
+  text-decoration: underline !important;
 }
 
 /* ==========================================================================

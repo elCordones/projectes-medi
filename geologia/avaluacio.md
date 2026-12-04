@@ -35,6 +35,8 @@ Aquesta graella de **4 ítems curts** i llenguatge clar està pensada per a un *
 | **3. Veu, mirada i expressió oral** | Parla fort i clar, mira el públic i explica sense llegir la pantalla. | Parla clar i mira el públic, però de vegades llegeix la pantalla. | Parla una mica fluix o llegeix gairebé tot el text de la pantalla. | Parla molt fluix o només llegeix sense mirar la classe. | **25%** |
 | **4. Treball en equip** *(Només propi grup i autoavaluació)* | Ha fet la seva feina a temps, ha ajudat molt i ha escoltat l'equip. | Ha complert la seva part i ha col·laborat bé amb el grup. | Ha treballat una mica a la seva o ha ajudat poc l'equip. | No ha acabat la seva part o no ha col·laborat amb el grup. | **25%** |
 
+<RubricaExport id="geologia-dua" />
+
 ::: tip ⚙️ 3 detalls pràctics en muntar-la a CoRubrics
 1. **Desmarcar «Obligatòria» a l'ítem 4:** En el Google Form generat per CoRubrics, assegurar-se que la pregunta *4. Treball en equip* **no** sigui obligatòria perquè el públic pugui deixar-la en blanc quan avalua altres equips.
 2. **Càlcul automàtic sense penalitzar:** Si l'ítem 4 es deixa en blanc, CoRubrics no hi posa un `0`; fa la mitjana només amb les respostes enviades (propi grup, autoavaluació i docent).
@@ -51,6 +53,8 @@ Aquesta graella de **4 ítems curts** i llenguatge clar està pensada per a un *
 | **4. Dimensió Ecosocial i Sostenibilitat (Alumne 5)** | Analitza de manera crítica els riscos geològics (sismes, volcans, esllavissades) i explica mesures reals de prevenció humana, parcs naturals o Geoparcs de la UNESCO. | Explica els riscos geològics i esmenta mesures de protecció o conservació, tot i que de manera poc detallada. | Esmenta el risc geològic de passada sense connectar-lo clarament amb la vida de les persones ni amb la sostenibilitat. | No tracta la dimensió humana, el risc geològic ni la necessitat de protegir el patrimoni natural. |
 | **5. Claredat en l'Expressió Oral** | Exposició oral molt clara, fluida, amb to de veu segur i ritme adequat. Utilitzen les notes de l'orador sense llegir la pantalla. Temps de paraula molt ben repartit entre els 5 membres. | Exposició oral clara i entenedora. Miren el públic la major part del temps, tot i que en algun moment llegeixen la diapositiva. Temps de paraula força equilibrat. | Exposició comprensible però amb inseguretats, to baix o tendència a llegir el text de la pantalla. Un o dos membres parlen molt més que la resta. | Exposició confusa, gairebé inaudible o amb interrupcions constants. Lectura literal de la pantalla o membres que no participen a la presentació. |
 | **6. Treball Cooperatiu en Equip** | Equip cohesionat: tothom coneix el treball dels companys, s'ajuden durant l'elaboració, participen equitativament i responen junts les preguntes del torn de debat. | Bona col·laboració general de l'equip, amb un repartiment equitatiu de les tasques i suport mutu a l'aula durant les sessions. | La col·laboració ha estat feble: cadascú ha fet la seva part aïlladament sense coordinació estètica ni suport mutu. | Manca evident de treball en equip: conflictes no resolts, tasques inacabades o un sol alumne assumint la feina dels altres. |
+
+<RubricaExport id="geologia-oficial" />
 
 ---
 

@@ -1,15 +1,5 @@
 # 📘 Programació Didàctica Curricular Oficial
 
-<div class="sda-quickbar">
-  <a href="./">🏠 Visió General</a>
-  <a href="./programacio" class="active">📘 Programació Curricular</a>
-  <a href="./dua-metodologia">🧩 Metodologia Puzle i DUA</a>
-  <a href="./dossiers">📖 Dossiers DUA (5è i 6è)</a>
-  <a href="./materials">💻 Plantilla Slides i Mapes</a>
-  <a href="./avaluacio">⚖️ Avaluació 360° CoRubrics</a>
-  <a href="./kit-substitucio">📁 Kit Relleu Docent i Drive</a>
-</div>
-
 **Situació d'Aprenentatge (SdA): «El Mosaic de Paisatges: Geografia de Catalunya i d'Espanya»**  
 *Marc Curricular: Decret 175/2022 i modificació Decret 480/2024 de la Generalitat de Catalunya.*
 

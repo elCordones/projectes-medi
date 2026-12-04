@@ -206,6 +206,7 @@ const resetFilters = () => {
     <div class="bento-actions">
       <a class="bento-btn bento-btn-primary" :href="$withBase('/geografia/')">Obrir SdA Geografia <span>→</span></a>
       <a class="bento-btn bento-btn-ghost" :href="$withBase('/geografia/dossiers.html')">📖 Dossiers DUA</a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/geografia/avaluacio.html')">⚖️ CoRubrics</a>
       <a class="bento-btn bento-btn-ghost" :href="$withBase('/geografia/kit-substitucio.html')">📁 Kit Relleu Drive</a>
     </div>
   </article>
@@ -277,49 +278,49 @@ const resetFilters = () => {
 
 ---
 
-## 🛠️ Accés Directe a Web Apps, Bastides Imprimibles i Eines de Geologia
+## 🛠️ Accés Directe a Web Apps, Rúbriques CoRubrics i Eines del Portal
 
 <div class="resource-grid">
+  <a class="resource-card" :href="$withBase('/recursos/')">
+    <span class="resource-icon">🛠️</span>
+    <div>
+      <strong>Centre de Recursos Complet (Amb Filtres)</strong>
+      <small>Filtra per projecte i tipus: Web Apps PDI, Rúbriques CoRubrics, Scripts Drive i Documents .docx</small>
+    </div>
+  </a>
+  <a class="resource-card" :href="$withBase('/recursos/#rubriques')">
+    <span class="resource-icon">⚖️</span>
+    <div>
+      <strong>Banc de Rúbriques CoRubrics (Sheets / CSV)</strong>
+      <small>Copia en 1 clic o descarrega en CSV totes les rúbriques DUA i Oficials de les 3 SdA</small>
+    </div>
+  </a>
   <a class="resource-card" :href="$withBase('/recursos/geologia/presentacio_projecte_geologia.html')" target="_blank" rel="noopener">
     <span class="resource-icon">📽️</span>
     <div>
-      <strong>Presentació Interactiva PDI (Sessió 1)</strong>
+      <strong>Presentació Interactiva PDI · Geologia (S1)</strong>
       <small>10 diapositives HTML5/SVG amb gràfics animats de la Geosfera, mode PDI i dreceres</small>
     </div>
   </a>
   <a class="resource-card" :href="$withBase('/recursos/geologia/sessio_5_mapa_conceptual.html')" target="_blank" rel="noopener">
     <span class="resource-icon">🗺️</span>
     <div>
-      <strong>Bastida Sessió 5: Mapa Conceptual + DUA</strong>
+      <strong>Bastida Sessió 5: Mapa Conceptual + DUA · Geologia</strong>
       <small>4 vistes: Fitxa A4 (2 pàg.), Retallables DUA, Solucionari Docent i Modelatge PDI Novak</small>
     </div>
   </a>
-  <a class="resource-card" :href="$withBase('/recursos/geologia/SdA_Geologia_Oficial.docx')" download>
-    <span class="resource-icon">📄</span>
+  <a class="resource-card" :href="$withBase('/recursos/geografia/Clonador_SdA_Drive.js')" target="_blank" rel="noopener">
+    <span class="resource-icon">⚡</span>
     <div>
-      <strong>Programació Oficial SdA Geologia (.docx)</strong>
-      <small>Document Word oficial del Departament en 12 seccions (Decret 175/2022 i 480/2024)</small>
+      <strong>Clonador Integral Google Drive · Geografia (.js)</strong>
+      <small>Genera automàticament l'arbre de carpetes, dossiers i guia de substituts a script.new</small>
     </div>
   </a>
   <a class="resource-card" :href="$withBase('/recursos/geologia/Generador_Plantilla_Slides.js')" target="_blank" rel="noopener">
-    <span class="resource-icon">⚡</span>
+    <span class="resource-icon">💻</span>
     <div>
-      <strong>Apps Script: Plantilla 7 Slides (.js)</strong>
+      <strong>Apps Script: Plantilla 7 Slides · Geologia (.js)</strong>
       <small>Genera automàticament a Google Drive la presentació maquetada en 1 clic a script.new</small>
-    </div>
-  </a>
-  <a class="resource-card" :href="$withBase('/geologia/dossiers.html')">
-    <span class="resource-icon">📖</span>
-    <div>
-      <strong>Els 5 Blocs i Dossiers DUA Integrats</strong>
-      <small>Tots 25 subtemes, preguntes clau de recerca, webs en català i textos DUA</small>
-    </div>
-  </a>
-  <a class="resource-card" :href="$withBase('/geologia/avaluacio.html')">
-    <span class="resource-icon">⚖️</span>
-    <div>
-      <strong>Rúbrica CoRubrics, Quizizz i Passaport</strong>
-      <small>Graella de 4 nivells, protocol 360°, plantilla de preguntes test i Passaport d'Oient</small>
     </div>
   </a>
 </div>

@@ -58,15 +58,6 @@ L'aula s'organitza en **5 Equips Cooperatius** de 5 alumnes (Taules 1 a 5), cada
 
 ## 🗂️ Pàgines Troncals i Seccions de la SdA
 
-<div class="sda-quickbar">
-  <a href="./programacio" class="active">📘 Programació Curricular</a>
-  <a href="./dua-metodologia">🧩 Metodologia Puzle i DUA</a>
-  <a href="./dossiers">📖 Dossiers DUA (5è i 6è)</a>
-  <a href="./materials">💻 Plantilla Slides i Mapes</a>
-  <a href="./avaluacio">⚖️ Avaluació 360° CoRubrics</a>
-  <a href="./kit-substitucio">📁 Kit Relleu Docent i Drive</a>
-</div>
-
 <div class="bento-grid" style="margin-top: 1.5rem;">
   <div class="bento-card bento-span-6">
     <div class="bento-icon">📘</div>

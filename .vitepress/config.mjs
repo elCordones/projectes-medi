@@ -15,6 +15,7 @@ export default defineConfig({
     'README.md',
     'PROJECT_STATUS.md',
     'GEMINI.md',
+    'scripts/**',
     'Currículum Medi/**',
     'Projecte medi Geologia/**',
     'Projecte medi Geografia ESP - CAT/**',
@@ -62,37 +63,10 @@ export default defineConfig({
       {
         text: '🛠️ Web Apps i Recursos',
         items: [
-          {
-            text: '💻 Aplicacions Interactives (PDI i Aula)',
-            items: [
-              { text: '📽️ Presentació Interactiva Alumnat (Geologia S1 PDI)', link: '/recursos/geologia/presentacio_projecte_geologia.html', target: '_blank' },
-              { text: '🗺️ Mapa Conceptual Integrador + DUA + PDI (Geologia S5)', link: '/recursos/geologia/sessio_5_mapa_conceptual.html', target: '_blank' }
-            ]
-          },
-          {
-            text: '📖 Dossiers DUA i Bastides',
-            items: [
-              { text: '🌍 Els 5 Blocs i Dossiers DUA (Geologia)', link: '/geologia/dossiers' },
-              { text: '🗺️ Dossiers DUA Catalunya (5è) i Espanya (6è)', link: '/geografia/dossiers' },
-              { text: '💻 Estructura 7 Diapositives (Geografia)', link: '/geografia/materials' }
-            ]
-          },
-          {
-            text: '📁 Continuïtat Docent i Traspàs a Google Drive',
-            items: [
-              { text: '📁 Kit de Relleu Docent i Mestre Substitut (Geografia)', link: '/geografia/kit-substitucio' },
-              { text: '⚡ Clonador Integral a Google Drive (.js)', link: '/recursos/geografia/Clonador_SdA_Drive.js', target: '_blank' }
-            ]
-          },
-          {
-            text: '📊 Avaluació 360° i Documents Oficials',
-            items: [
-              { text: '⚖️ Rúbrica CoRubrics i Avaluació 360° (Geografia)', link: '/geografia/avaluacio' },
-              { text: '📄 Programació Oficial SdA Geografia (.docx)', link: '/recursos/geografia/SdA_Geografia_Oficial.docx', target: '_blank' },
-              { text: '📄 Programació Oficial SdA Geologia (.docx)', link: '/recursos/geologia/SdA_Geologia_Oficial.docx', target: '_blank' },
-              { text: '⚡ Apps Script Generador Slides Geografia (.js)', link: '/recursos/geografia/Generador_Plantilla_Slides.js', target: '_blank' }
-            ]
-          }
+          { text: '🧭 Centre de Recursos Complet (Amb Filtres)', link: '/recursos/' },
+          { text: '💻 Web Apps Interactives i Bastides PDI', link: '/recursos/#web-apps' },
+          { text: '⚖️ Banc de Rúbriques CoRubrics (Sheets / CSV)', link: '/recursos/#rubriques' },
+          { text: '⚡ Scripts Google Drive i Programacions .docx', link: '/recursos/#scripts' }
         ]
       }
     ],
@@ -152,6 +126,27 @@ export default defineConfig({
             { text: 'S6 (Avalua 1): Assaig Oral i Diana d\'Assaig', link: '/geografia/sessions/sessio-06' },
             { text: 'S7 (Avalua 2): Congrés Geogràfic i CoRubrics', link: '/geografia/sessions/sessio-07' },
             { text: 'S8 (Avalua 3): Gran Quizizz i Retorn 360°', link: '/geografia/sessions/sessio-08' }
+          ]
+        }
+      ],
+      '/recursos/': [
+        {
+          text: '🛠️ Centre de Web Apps i Recursos',
+          collapsed: false,
+          items: [
+            { text: '🧭 Tots els Recursos (Amb Filtres)', link: '/recursos/' },
+            { text: '💻 Web Apps Interactives PDI', link: '/recursos/#web-apps' },
+            { text: '⚖️ Banc de Rúbriques CoRubrics', link: '/recursos/#rubriques' },
+            { text: '⚡ Scripts Google Drive i Relleu', link: '/recursos/#scripts' },
+            { text: '📄 Programacions .docx i Dossiers', link: '/recursos/#documents' }
+          ]
+        },
+        {
+          text: '📚 Anar a les Situacions d\'Aprenentatge',
+          collapsed: false,
+          items: [
+            { text: '🌋 SdA 1 · Geologia: La Terra Viva', link: '/geologia/' },
+            { text: '🗺️ SdA 2 · Geografia CAT i ESP', link: '/geografia/' }
           ]
         }
       ]

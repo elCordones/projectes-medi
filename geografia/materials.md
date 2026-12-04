@@ -1,15 +1,5 @@
 # 💻 Plantilla de les 7 Diapositives (Google Slides) i Recursos Cartogràfics
 
-<div class="sda-quickbar">
-  <a href="./">🏠 Visió General</a>
-  <a href="./programacio">📘 Programació Curricular</a>
-  <a href="./dua-metodologia">🧩 Metodologia Puzle i DUA</a>
-  <a href="./dossiers">📖 Dossiers DUA (5è i 6è)</a>
-  <a href="./materials" class="active">💻 Plantilla Slides i Mapes</a>
-  <a href="./avaluacio">⚖️ Avaluació 360° CoRubrics</a>
-  <a href="./kit-substitucio">📁 Kit Relleu Docent i Drive</a>
-</div>
-
 <span class="pe-badge pe-badge-time">7 Diapositives Estandarditzades</span>
 <span class="pe-badge pe-badge-dua">Regla Pedagògica: Text Propi Primer</span>
 <span class="pe-badge pe-badge-curric">Generador Automàtic Google Apps Script</span>
@@ -67,7 +57,7 @@ Per estalviar feina de format a l'alumnat i centrar l'atenció en la redacció i
     <span>📁 Script: Generador_Plantilla_Slides.js</span>
     <span>⚡ Execució a: script.new</span>
   </div>
-  <a href="/recursos/geografia/Generador_Plantilla_Slides.js" download="Generador_Plantilla_Slides.js" class="resource-download">📥 Descarregar Script JS</a>
+  <a :href="$withBase('/recursos/geografia/Generador_Plantilla_Slides.js')" download="Generador_Plantilla_Slides.js" class="resource-download">📥 Descarregar Script JS</a>
 </div>
 
 ::: info Com fer-lo servir en 3 passos:

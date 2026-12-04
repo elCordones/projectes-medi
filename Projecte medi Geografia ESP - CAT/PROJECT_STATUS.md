@@ -33,9 +33,10 @@ Projecte medi Geografia ESP - CAT/
 
 ---
 
-## 3. Estat Actual i Punt de Control (Sessió: 2026-11-01)
-- **Estat general:** **Completat, validat i a punt per a la implementació a l'aula.**
-- **Tasques completades en aquesta sessió:**
+## 3. Estat Actual i Punt de Control (Sessió: 2026-12-04)
+- **Estat general:** **Completat, integrat al Portal Web VitePress i actualitzat amb la Rúbrica Simplificada DUA per a CoRubrics.**
+- **Tasques completades recentment:**
+  - [x] Incorporació de la **Rúbrica Simplificada DUA (4 ítems)** i exportació directa per a CoRubrics (copiar a Google Sheets + CSV) a [`../geografia/avaluacio.md`](../geografia/avaluacio.md) i al centre [`../recursos/index.md`](../recursos/index.md) (2026-12-04).
   - [x] Redacció de la **Situació d'Aprenentatge (SdA)** oficial completa segons el Decret 175/2022 i Decret 480/2024: [`SdA_Projecte_Geografia.md`](SdA_Projecte_Geografia.md).
   - [x] Generació i maquetació del document oficial Word: [`5è i 6è SdA 1r trimestre Geografia.docx`](5è%20i%206è%20SdA%201r%20trimestre%20Geografia.docx) amb estils corporatius, taules oficials i ombrejats.
   - [x] Actualització de la guia docent [`DOCUMENTACIO_PROJECTE.md`](DOCUMENTACIO_PROJECTE.md) amb la seqüència oficial de 8 sessions (Model 5E) i el protocol d'Avaluació Triangular 360° (CoRubrics).

@@ -37,12 +37,20 @@
 
 ---
 
-## 2. Estat Actual i Punt de Control (Checkpoint: 2026-12-03)
+## 2. Estat Actual i Punt de Control (Checkpoint: 2026-12-04)
 
-- **Estat general:** **Portal VitePress en línia a GitHub Pages (100% operatiu), amb les SdA 1 (Geologia, actualitzada amb la Rúbrica Simplificada DUA per a CoRubrics) i SdA 2 (Geografia) integrades completament; pendent d'integrar la SdA 3 (Grecs i Romans) com a proper pas.**
-- **Feina completada en la sessió d'avui (2026-12-03):**
-  - **Actualització de la SdA 1 (Geologia) amb la Rúbrica Simplificada DUA per a CoRubrics:** Incorporada la versió traduïda i àgil de 4 ítems (30% Explicació · 20% Diapositiva i imatges · 25% Veu, mirada i expressió oral · 25% Treball en equip opcional per al públic) a `Projecte medi Geologia/Rubrica_Avaluacio_Geologia.md`, `DOCUMENTACIO_PROJECTE.md`, `geologia/avaluacio.md` i sessions `sessio-07.md` / `sessio-08.md`, conservant la rúbrica docent oficial de 6 criteris i publicant-ho a GitHub Pages.
-- **Feina completada a la sessió anterior (2026-11-16):**
+- **Estat general:** **Portal VitePress en línia a GitHub Pages (100% operatiu), amb navegació ràpida corregida, nou Centre de Recursos (`/recursos/`) amb filtres en viu, sistema unificat d'exportació a CoRubrics (TSV + CSV) per a les 3 SdA, i les SdA 1 (Geologia) i SdA 2 (Geografia) integrades completament; pendent d'integrar la SdA 3 (Grecs i Romans).**
+- **Feina completada en la sessió d'avui (2026-12-04):**
+  1. **Correcció de navegació i estils del portal:**
+     - Arreglada la barra ràpida `.sda-quickbar-group` a `.vitepress/theme/custom.css` amb `flex-wrap: wrap` perquè les píndoles finals (`📊 Avaluació`, `📁 Relleu Drive`) no quedin mai retallades.
+     - Afegides les rutes `.html` a `SDA_BAR_CONFIG` (`.vitepress/theme/index.js`), eliminades les barres `.sda-quickbar` duplicades a `geografia/` i corregits els enllaços `/recursos/` amb `$withBase(...)` a `geografia/materials.md` i `kit-substitucio.md`, a més d'afegir els estils verds per a `.bento-geografia` a la portada.
+  2. **Sistema unificat d'exportació a CoRubrics (TSV + 6 CSVs) i Rúbriques DUA completes:**
+     - Creada la font única `.vitepress/theme/rubriquesData.mjs` i el component Vue `<RubricaExport>` (`.vitepress/theme/components/RubricaExport.vue`) per copiar en 1 clic a la cel·la `A1` de Google Sheets o descarregar en format `.csv` UTF-8 BOM (`public/recursos/rubriques/*.csv` generats via `scripts/generar-csv-rubriques.mjs`).
+     - Incorporada la **Rúbrica Simplificada DUA (4 ítems)** a `geografia/avaluacio.md` i a `Projecte Grecs - Romans/Rubrica_Avaluacio_Grecs_Romans.md`, i integrat `<RubricaExport>` a `geologia/avaluacio.md` i `geografia/avaluacio.md`.
+  3. **Nou Centre de Web Apps i Recursos (`/recursos/`):**
+     - Creada la pàgina [`recursos/index.md`](recursos/index.md) amb doble filtre en viu per Projecte i Tipus de recurs (*Web Apps PDI*, *Banc de Rúbriques CoRubrics*, *Scripts Google Drive*, *Programacions .docx* i *Dossiers DUA*), i simplificat el desplegable superior a `.vitepress/config.mjs` (arquitectura híbrida de 4 accessos).
+- **Feina completada en sessions anteriors (2026-12-03 i 2026-11-16):**
+  - **2026-12-03 · Actualització de la SdA 1 (Geologia) amb la Rúbrica Simplificada DUA per a CoRubrics:** Incorporada la versió traduïda i àgil de 4 ítems a `Projecte medi Geologia/Rubrica_Avaluacio_Geologia.md`, `DOCUMENTACIO_PROJECTE.md`, `geologia/avaluacio.md` i sessions `sessio-07.md` / `sessio-08.md`.
   1. **Publicació i Desplegament CI/CD a GitHub Pages:**
      - Repositori configurat com a públic a [`github.com/elCordones/projectes-medi`](https://github.com/elCordones/projectes-medi).
      - Creat el workflow `.github/workflows/deploy.yml` i l'script PowerShell `desplegar-github.ps1`.
@@ -53,8 +61,8 @@
      - Dissenyat i implementat el **Kit de Continuïtat Docent, Traspàs a Google Drive i Guia per a Mestres Substituts** amb la guia d'urgència («Què faig avui a l'aula?») i l'script automatitzador `public/recursos/geografia/Clonador_SdA_Drive.js` per crear en 1 sol clic a [script.new](https://script.new) tota l'estructura organitzativa a Google Drive.
      - Actualitzada la navegació ràpida de píndoles a `.vitepress/theme/index.js` amb el tema cartogràfic `.theme-geografia`, sidebar a `config.mjs` i portada `index.md`.
      - Compilat i verificat amb èxit (`npm run docs:build` en 6.13 s amb 0 errors i 0 enllaços trencats).
-- **Punt exacte on ens hem quedat (Tancament de sessió 2026-12-03):**
-  - El portal té integrades, actualitzades i verificades al 100% la **SdA 1 (Geologia, incloent la nova Rúbrica Simplificada DUA per a CoRubrics)** i la **SdA 2 (Geografia)**, amb el portal publicat en obert a GitHub Pages ([https://elcordones.github.io/projectes-medi/](https://elcordones.github.io/projectes-medi/)).
+- **Punt exacte on ens hem quedat (Tancament de sessió 2026-12-04):**
+  - El portal té integrades, actualitzades i verificades al 100% la **SdA 1 (Geologia)**, la **SdA 2 (Geografia)** i el nou **Centre de Recursos (`/recursos/`)** amb exportació directa a CoRubrics (TSV + CSV) per a totes les SdA, publicat a GitHub Pages ([https://elcordones.github.io/projectes-medi/](https://elcordones.github.io/projectes-medi/)).
   - S'ha creat la primera versió de l'script automatitzador de Google Apps Script (`Clonador_SdA_Drive.js`) i la guia de relleu docent a `geografia/kit-substitucio.md`.
   - **Prioritat immediata per a la següent sessió:** **Acabar de perfilar l'script per desar a Google Drive** (personalització de noms de centre, compartició automàtica per correu amb l'equip de cicle/direcció i possible clonador universal extrapolable també a Geologia i Història).
 

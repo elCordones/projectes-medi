@@ -4,12 +4,34 @@ Aquest document estableix el sistema complet d'avaluació competencial per al pr
 
 ---
 
-## 🎯 1. Graella Oficial de Rúbrica per a CoRubrics (Google Sheets)
+## 🎯 1. Rúbriques del Projecte (A punt per a CoRubrics)
 
-Per utilitzar aquesta rúbrica a **CoRubrics**:
-1. Obriu un full de càlcul nou a Google Sheets.
+Per garantir un formulari àgil durant les representacions teatrals i accessible per a tot l'alumnat (DUA), el projecte combina una **rúbrica simplificada de 4 ítems per al formulari únic de CoRubrics** i la **rúbrica docent oficial de 5 criteris** com a referent curricular complet.
+
+### 1.1. Rúbrica Simplificada DUA per a CoRubrics (Alumnat i Formulari Únic)
+
+El públic respon en directe els ítems 1–3 i deixa en blanc l'ítem 4 (*Treball en equip*), que només es contesta en la coavaluació interna d'equip, l'autoavaluació i l'avaluació docent:
+
+| Aspecte avaluat | 🌟 Expert (4) | 👍 Avançat (3) | 🔧 Aprèn (2) | 🌱 Novell (1) | Pes |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **1. Història i guió clar** | S'entén molt bé l'escena i explica dades reals de Grècia o Roma. | L'escena s'entén força bé, tot i que falta algun detall històric. | L'escena és una mica confusa o té poc contingut històric. | Costa entendre què passa o no s'hi veu la història treballada. | **30%** |
+| **2. Veu i expressió oral** | Parla fort, clar i amb expressivitat, sense haver de llegir el paper. | Se sent bé i s'entén, però de vegades mira el guió o parla ràpid. | Parla una mica fluix o llegeix gairebé tot el text del paper. | Gairebé no se sent o només llegeix sense mirar el públic. | **25%** |
+| **3. Actuació i posada en escena** | Es mou bé, fa gestos del personatge i usa atrezzo o vestuari. | Actua bé i mira el públic, però amb pocs gestos o moviment. | Està una mica quiet o gira l'esquena al públic alguna vegada. | No interpreta el personatge o es queda quiet sense participar. | **20%** |
+| **4. Treball en equip** *(Només propi grup i autoavaluació)* | Ha fet la seva part, ha assajat molt i ha ajudat l'equip. | Ha complert el seu paper i ha col·laborat bé als assajos. | Ha participat poc als assajos o li ha costat ajudar el grup. | No ha col·laborat ni ha preparat la seva part amb l'equip. | **25%** |
+
+**Notes pràctiques de configuració a CoRubrics:**
+1. **Desmarcar «Obligatòria» a l'ítem 4:** En el Google Form generat per CoRubrics, assegurar-se que la pregunta *4. Treball en equip* **no** sigui obligatòria perquè el públic pugui deixar-la en blanc quan avalua altres equips.
+2. **Càlcul automàtic sense penalitzar:** Si l'ítem 4 es deixa en blanc, CoRubrics no hi posa un `0`; fa la mitjana només amb les respostes enviades (propi grup, autoavaluació i docent).
+3. **Estructura a Google Sheets (pestanya `Rúbrica`):** La **Fila 1** porta els noms dels nivells (`🌟 Expert`, `👍 Avançat`, `🔧 Aprèn`, `🌱 Novell`) i la **Fila 2** els valors numèrics (`4`, `3`, `2`, `1`) en una fila separada.
+
+---
+
+### 1.2. Rúbrica Oficial del Docent (Referència Curricular Completa)
+
+Per utilitzar aquesta rúbrica detallada a **CoRubrics**:
+1. Obriu un full de càlcul nou a Google Sheets (o utilitzeu el fitxer CSV del Portal Medi).
 2. Aneu a *Extensions > CoRubrics > Habilitar plantilla de CoRubrics*.
-3. Copieu i enganxeu aquesta graella exactament a la pestanya `Rúbrica` del vostre full de càlcul.
+3. Copieu i enganxeu la graella a la pestanya `Rúbrica` del vostre full de càlcul.
 
 | Criteri / Aspecte | 1: Iniciant-se (Assoliment insuficient) | 2: Progressant (En vies d'assoliment) | 3: Assolit (Assoliment satisfactori) | 4: Excel·lent (Assoliment notable/excel·lent) |
 | :--- | :--- | :--- | :--- | :--- |

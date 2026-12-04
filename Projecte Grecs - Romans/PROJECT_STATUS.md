@@ -32,9 +32,10 @@ Projecte Grecs - Romans/
 
 ---
 
-## 3. Estat Actual i Punt de Control (Sessió: 2026-10-26)
-- **Estat general:** **Completat, adaptat i a punt per a la implementació a l'aula.**
-- **Tasques completades en aquesta sessió:**
+## 3. Estat Actual i Punt de Control (Sessió: 2026-12-04)
+- **Estat general:** **Completat, adaptat amb la doble rúbrica DUA + Oficial per a CoRubrics i a punt per a la integració al Portal Web.**
+- **Tasques completades recentment:**
+  - [x] Incorporació de la **Rúbrica Simplificada DUA (4 ítems)** per a dramatitzacions teatrals a [`Rubrica_Avaluacio_Grecs_Romans.md`](Rubrica_Avaluacio_Grecs_Romans.md) i exportació directa (TSV + CSV) al hub [`../recursos/index.md`](../recursos/index.md) (2026-12-04).
   - [x] Diagnosi pedagògica del projecte original en Word en comparació amb els models de Geologia i Geografia.
   - [x] Adaptació a l'estructura de **5 equips de 5 alumnes** i aplicació de la **Regla del 4 + 1 Dramàtica** (4 personatges històrics + 1 Narrador/a de reflexió ciutadana).
   - [x] Redacció de la guia docent mestre [`DOCUMENTACIO_PROJECTE.md`](DOCUMENTACIO_PROJECTE.md) amb justificació curricular segons els Decrets 175/2022 i 480/2024 de Catalunya (CE7, CE8, etc.).

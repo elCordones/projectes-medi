@@ -2,6 +2,7 @@ import { h, computed } from 'vue';
 import { withBase, useRoute } from 'vitepress';
 import DefaultTheme from 'vitepress/theme';
 import './custom.css';
+import RubricaExport from './components/RubricaExport.vue';
 
 const SDA_BAR_CONFIG = {
   geologia: {
@@ -10,11 +11,11 @@ const SDA_BAR_CONFIG = {
     sessions: 8,
     coreLinks: [
       { label: '🎯 Resum', path: '/geologia/' },
-      { label: '📋 Prog.', path: '/geologia/programacio' },
-      { label: '🧩 Puzle + DUA', path: '/geologia/dua-metodologia' },
-      { label: '🌍 5 Dossiers', path: '/geologia/dossiers' },
-      { label: '💻 7 Slides', path: '/geologia/materials' },
-      { label: '📊 Avaluació', path: '/geologia/avaluacio' }
+      { label: '📋 Prog.', path: '/geologia/programacio.html' },
+      { label: '🧩 Puzle + DUA', path: '/geologia/dua-metodologia.html' },
+      { label: '🌍 5 Dossiers', path: '/geologia/dossiers.html' },
+      { label: '💻 7 Slides', path: '/geologia/materials.html' },
+      { label: '📊 Avaluació', path: '/geologia/avaluacio.html' }
     ]
   },
   geografia: {
@@ -23,12 +24,12 @@ const SDA_BAR_CONFIG = {
     sessions: 8,
     coreLinks: [
       { label: '🎯 Resum', path: '/geografia/' },
-      { label: '📋 Prog.', path: '/geografia/programacio' },
-      { label: '🧩 Puzle + DUA', path: '/geografia/dua-metodologia' },
-      { label: '📖 Dossiers', path: '/geografia/dossiers' },
-      { label: '💻 7 Slides', path: '/geografia/materials' },
-      { label: '📊 Avaluació', path: '/geografia/avaluacio' },
-      { label: '📁 Relleu Drive', path: '/geografia/kit-substitucio' }
+      { label: '📋 Prog.', path: '/geografia/programacio.html' },
+      { label: '🧩 Puzle + DUA', path: '/geografia/dua-metodologia.html' },
+      { label: '📖 Dossiers', path: '/geografia/dossiers.html' },
+      { label: '💻 7 Slides', path: '/geografia/materials.html' },
+      { label: '📊 Avaluació', path: '/geografia/avaluacio.html' },
+      { label: '📁 Relleu Drive', path: '/geografia/kit-substitucio.html' }
     ]
   }
 };
@@ -62,7 +63,7 @@ export default {
         return {
           label: `S${i + 1}`,
           title: `Anar a la Sessió ${i + 1}`,
-          path: `${cfg.prefix}/sessions/sessio-${num}`
+          path: `${cfg.prefix}/sessions/sessio-${num}.html`
         };
       });
 
@@ -155,5 +156,6 @@ export default {
   },
   enhanceApp({ app }) {
     app.config.globalProperties.$withBase = withBase;
+    app.component('RubricaExport', RubricaExport);
   }
 };

@@ -1,15 +1,5 @@
 # 📖 Dossiers DUA de Consulta (Catalunya 5è i Espanya 6è)
 
-<div class="sda-quickbar">
-  <a href="./">🏠 Visió General</a>
-  <a href="./programacio">📘 Programació Curricular</a>
-  <a href="./dua-metodologia">🧩 Metodologia Puzle i DUA</a>
-  <a href="./dossiers" class="active">📖 Dossiers DUA (5è i 6è)</a>
-  <a href="./materials">💻 Plantilla Slides i Mapes</a>
-  <a href="./avaluacio">⚖️ Avaluació 360° CoRubrics</a>
-  <a href="./kit-substitucio">📁 Kit Relleu Docent i Drive</a>
-</div>
-
 Aquest espai recull el **banc complet de textos de consulta multinivell (DUA)** per als 5 equips i 25 subtemes d'investigació. Està pensat com a bastida d'aula perquè qualsevol alumne/a pugui trobar la informació essencial redactada amb claredat, rigor científic, resposta directa a la pregunta clau i dades curioses («*Sabies que...?*»).
 
 ---

@@ -1,15 +1,5 @@
 # 📁 Kit de Continuïtat Docent, Traspàs a Google Drive i Guia de Substitució
 
-<div class="sda-quickbar">
-  <a href="./">🏠 Visió General</a>
-  <a href="./programacio">📘 Programació Curricular</a>
-  <a href="./dua-metodologia">🧩 Metodologia Puzle i DUA</a>
-  <a href="./dossiers">📖 Dossiers DUA (5è i 6è)</a>
-  <a href="./materials">💻 Plantilla Slides i Mapes</a>
-  <a href="./avaluacio">⚖️ Avaluació 360° CoRubrics</a>
-  <a href="./kit-substitucio" class="active">📁 Kit Relleu Docent i Drive</a>
-</div>
-
 <span class="pe-badge pe-badge-curric">Custòdia i Transferència de Centre</span>
 <span class="pe-badge pe-badge-team">Guia Immediata per a Substituts</span>
 <span class="pe-badge pe-badge-dua">Automatització Google Drive (1 Clic)</span>
@@ -79,7 +69,7 @@ Per garantir que tot el projecte quedi desat al **Google Drive corporatiu del ce
     <span>📁 Script: Clonador_SdA_Drive.js</span>
     <span>⚡ Execució gratuïta en 10 segons a script.new</span>
   </div>
-  <a href="/recursos/geografia/Clonador_SdA_Drive.js" download="Clonador_SdA_Drive.js" class="resource-download">📥 Descarregar Script Clonador</a>
+  <a :href="$withBase('/recursos/geografia/Clonador_SdA_Drive.js')" download="Clonador_SdA_Drive.js" class="resource-download">📥 Descarregar Script Clonador</a>
 </div>
 
 ### 📂 Estructura resultant a Google Drive:
@@ -115,14 +105,14 @@ Tots els fitxers estan disponibles per a descàrrega directa per si cal desar-lo
     <div class="bento-icon">📄</div>
     <div class="bento-title">Programació Oficial SdA en Word (.docx)</div>
     <div class="bento-desc">Document oficial complet amb capçalera institucional, taules d'alt contrast i 12 seccions curriculars per a la carpeta de programacions del centre.</div>
-    <a href="/recursos/geografia/SdA_Geografia_Oficial.docx" download="SdA_Geografia_Oficial.docx" class="bento-link">📥 Descarregar Document Word (.docx) →</a>
+    <a :href="$withBase('/recursos/geografia/SdA_Geografia_Oficial.docx')" download="SdA_Geografia_Oficial.docx" class="bento-link">📥 Descarregar Document Word (.docx) →</a>
   </div>
 
   <div class="bento-card bento-span-6">
     <div class="bento-icon">⚡</div>
     <div class="bento-title">Generador de Slides a Drive (.js)</div>
     <div class="bento-desc">Script lleuger de Google Apps Script per generar només la plantilla de les 7 diapositives a Google Drive en cas de voler crear presentacions soltes.</div>
-    <a href="/recursos/geografia/Generador_Plantilla_Slides.js" download="Generador_Plantilla_Slides.js" class="bento-link">📥 Descarregar Script Slides (.js) →</a>
+    <a :href="$withBase('/recursos/geografia/Generador_Plantilla_Slides.js')" download="Generador_Plantilla_Slides.js" class="bento-link">📥 Descarregar Script Slides (.js) →</a>
   </div>
 </div>
 

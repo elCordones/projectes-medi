@@ -1,15 +1,5 @@
 # 🧩 Metodologia Cooperativa Puzle (4+1) i Mesures DUA
 
-<div class="sda-quickbar">
-  <a href="./">🏠 Visió General</a>
-  <a href="./programacio">📘 Programació Curricular</a>
-  <a href="./dua-metodologia" class="active">🧩 Metodologia Puzle i DUA</a>
-  <a href="./dossiers">📖 Dossiers DUA (5è i 6è)</a>
-  <a href="./materials">💻 Plantilla Slides i Mapes</a>
-  <a href="./avaluacio">⚖️ Avaluació 360° CoRubrics</a>
-  <a href="./kit-substitucio">📁 Kit Relleu Docent i Drive</a>
-</div>
-
 ---
 
 ## 1. El Model Puzle / Jigsaw Cooperatiu
