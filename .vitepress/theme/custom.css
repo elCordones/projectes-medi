@@ -507,6 +507,13 @@
   transform: translateY(-2px);
 }
 
+.bento-historia .bento-session-pills a:hover {
+  background: #b45309;
+  color: #ffffff !important;
+  border-color: #b45309;
+  transform: translateY(-2px);
+}
+
 .bento-actions {
   display: flex;
   flex-wrap: wrap;
@@ -544,6 +551,16 @@
 
 .bento-geografia .bento-btn-primary:hover {
   background: #16a34a;
+  transform: translateX(2px);
+}
+
+.bento-historia .bento-btn-primary {
+  background: #b45309;
+  color: #ffffff !important;
+}
+
+.bento-historia .bento-btn-primary:hover {
+  background: #991b1b;
   transform: translateX(2px);
 }
 
@@ -1054,6 +1071,15 @@
 }
 .dark .resource-card[href*="/recursos/"]::before {
   color: #5eead4;
+}
+
+.resource-card[href*="kit-substitucio"]::before {
+  content: 'RELLEU DOCENT';
+  background: rgba(180, 83, 9, 0.15);
+  color: #b45309;
+}
+.dark .resource-card[href*="kit-substitucio"]::before {
+  color: #fcd34d;
 }
 
 .resource-card[href*="presentacio_projecte"]::before {

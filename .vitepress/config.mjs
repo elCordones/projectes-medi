@@ -49,7 +49,7 @@ export default defineConfig({
             items: [
               { text: '🌋 SdA 1 · Geologia: La Terra Viva (8 Sessions)', link: '/geologia/' },
               { text: '🗺️ SdA 2 · Geografia CAT i ESP (8 Sessions)', link: '/geografia/' },
-              { text: '🏛️ SdA 3 · Grècia i Roma: Teatre (En integració)', link: '/#cataleg-sda' }
+              { text: '🏛️ SdA 3 · Grècia i Roma: Teatre (8 Sessions)', link: '/grecs-romans/' }
             ]
           },
           {
@@ -129,6 +129,35 @@ export default defineConfig({
           ]
         }
       ],
+      '/grecs-romans/': [
+        {
+          text: '🏛️ SdA 3: Grècia i Roma (Clàssics a Escena)',
+          collapsed: false,
+          items: [
+            { text: 'Visió General i Context', link: '/grecs-romans/' },
+            { text: 'Programació Curricular (175/2022)', link: '/grecs-romans/programacio' },
+            { text: 'Metodologia Puzle (4+1) i DUA', link: '/grecs-romans/dua-metodologia' },
+            { text: 'Els 5 Blocs i Dossiers DUA', link: '/grecs-romans/dossiers' },
+            { text: 'Guió Teatral, Model i Recursos', link: '/grecs-romans/materials' },
+            { text: 'Avaluació 360°, CoRubrics i Passaport', link: '/grecs-romans/avaluacio' },
+            { text: '📁 Kit Relleu Docent i Google Drive', link: '/grecs-romans/kit-substitucio' }
+          ]
+        },
+        {
+          text: '🗓️ Sessions pas a pas (Model 5E · S1–S8)',
+          collapsed: false,
+          items: [
+            { text: 'S1 (Enganxa): Llançament PDI i Equips', link: '/grecs-romans/sessions/sessio-01' },
+            { text: 'S2 (Explora): Investigació al Dossier DUA', link: '/grecs-romans/sessions/sessio-02' },
+            { text: 'S3 (Explica): Personatges i Esquema 3 Actes', link: '/grecs-romans/sessions/sessio-03' },
+            { text: 'S4 (Elabora 1): Guió Teatral i Preguntes Test', link: '/grecs-romans/sessions/sessio-04' },
+            { text: 'S5 (Elabora 2): Lectura Dramatitzada i Atrezzo', link: '/grecs-romans/sessions/sessio-05' },
+            { text: 'S6 (Avalua 1): Assaig Creuat i Checklist', link: '/grecs-romans/sessions/sessio-06' },
+            { text: 'S7 (Avalua 2): Estrena Teatral i CoRubrics', link: '/grecs-romans/sessions/sessio-07' },
+            { text: 'S8 (Avalua 3): Gran Quizizz i Retorn 360°', link: '/grecs-romans/sessions/sessio-08' }
+          ]
+        }
+      ],
       '/recursos/': [
         {
           text: '🛠️ Centre de Web Apps i Recursos',
@@ -146,7 +175,8 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: '🌋 SdA 1 · Geologia: La Terra Viva', link: '/geologia/' },
-            { text: '🗺️ SdA 2 · Geografia CAT i ESP', link: '/geografia/' }
+            { text: '🗺️ SdA 2 · Geografia CAT i ESP', link: '/geografia/' },
+            { text: '🏛️ SdA 3 · Grècia i Roma: Teatre', link: '/grecs-romans/' }
           ]
         }
       ]

@@ -31,6 +31,20 @@ const SDA_BAR_CONFIG = {
       { label: '📊 Avaluació', path: '/geografia/avaluacio.html' },
       { label: '📁 Relleu Drive', path: '/geografia/kit-substitucio.html' }
     ]
+  },
+  historia: {
+    tag: '🏛️ GRECS I ROMANS',
+    prefix: '/grecs-romans',
+    sessions: 8,
+    coreLinks: [
+      { label: '🎯 Resum', path: '/grecs-romans/' },
+      { label: '📋 Prog.', path: '/grecs-romans/programacio.html' },
+      { label: '🧩 Puzle + DUA', path: '/grecs-romans/dua-metodologia.html' },
+      { label: '📜 5 Dossiers', path: '/grecs-romans/dossiers.html' },
+      { label: '🎭 Guió Teatral', path: '/grecs-romans/materials.html' },
+      { label: '📊 Avaluació', path: '/grecs-romans/avaluacio.html' },
+      { label: '📁 Relleu Drive', path: '/grecs-romans/kit-substitucio.html' }
+    ]
   }
 };
 

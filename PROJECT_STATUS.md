@@ -39,8 +39,13 @@
 
 ## 2. Estat Actual i Punt de Control (Checkpoint: 2026-12-04)
 
-- **Estat general:** **Portal VitePress en línia a GitHub Pages (100% operatiu), amb navegació ràpida corregida, nou Centre de Recursos (`/recursos/`) amb filtres en viu, sistema unificat d'exportació a CoRubrics (TSV + CSV) per a les 3 SdA, i les SdA 1 (Geologia) i SdA 2 (Geografia) integrades completament; pendent d'integrar la SdA 3 (Grecs i Romans).**
+- **Estat general:** **Portal VitePress en línia a GitHub Pages (100% operatiu), amb les 3 SdA de Cicle Superior completament integrades (SdA 1 Geologia, SdA 2 Geografia i SdA 3 Grècia i Roma), nou Centre de Recursos (`/recursos/`) amb filtres en viu i sistema unificat d'exportació a CoRubrics (TSV + CSV).**
 - **Feina completada en la sessió d'avui (2026-12-04):**
+  4. **Integració al 100% de la SdA 3 · Grècia i Roma: Clàssics a Escena (`grecs-romans/`):**
+     - Redactada la programació oficial en 12 seccions ([`Projecte Grecs - Romans/SdA_Projecte_Grecs_Romans.md`](Projecte%20Grecs%20-%20Romans/SdA_Projecte_Grecs_Romans.md)) i generat el Word oficial [`SdA_Grecs_Romans_Oficial.docx`](public/recursos/grecs-romans/SdA_Grecs_Romans_Oficial.docx) / `5è i 6è SdA Grecs i Romans.docx` via `scripts/generar-sda-grecs-romans-docx.mjs`.
+     - Desenvolupats els recursos propis teatrals a `public/recursos/grecs-romans/`: la presentació interactiva PDI de la S1 (`presentacio_projecte_grecs_romans.html`), `Generador_Guio_Teatral_Docs.js` (plantilla de guió en 3 actes a Google Docs) i `Clonador_SdA_Grecs_Romans_Drive.js`.
+     - Creades les 7 pàgines troncals a `grecs-romans/` (`index.md`, `programacio.md`, `dua-metodologia.md`, `dossiers.md`, `materials.md`, `avaluacio.md` i `kit-substitucio.md`) i les 8 sessions pas a pas (`S1–S8`), mantenint la idiosincràsia teatral (S5 taller d'atrezzo sostenible i lectura dramatitzada; S6 assaig creuat per parelles; S7 estrena en 3 actes).
+     - Activada la tematització `.theme-historia`, barra ràpida, sidebar a `.vitepress/config.mjs`, targeta Bento `100% Operativa` a `index.md` i recursos a `recursos/index.md`.
   1. **Correcció de navegació i estils del portal:**
      - Arreglada la barra ràpida `.sda-quickbar-group` a `.vitepress/theme/custom.css` amb `flex-wrap: wrap` perquè les píndoles finals (`📊 Avaluació`, `📁 Relleu Drive`) no quedin mai retallades.
      - Afegides les rutes `.html` a `SDA_BAR_CONFIG` (`.vitepress/theme/index.js`), eliminades les barres `.sda-quickbar` duplicades a `geografia/` i corregits els enllaços `/recursos/` amb `$withBase(...)` a `geografia/materials.md` i `kit-substitucio.md`, a més d'afegir els estils verds per a `.bento-geografia` a la portada.
@@ -62,7 +67,7 @@
      - Actualitzada la navegació ràpida de píndoles a `.vitepress/theme/index.js` amb el tema cartogràfic `.theme-geografia`, sidebar a `config.mjs` i portada `index.md`.
      - Compilat i verificat amb èxit (`npm run docs:build` en 6.13 s amb 0 errors i 0 enllaços trencats).
 - **Punt exacte on ens hem quedat (Tancament de sessió 2026-12-04):**
-  - El portal té integrades, actualitzades i verificades al 100% la **SdA 1 (Geologia)**, la **SdA 2 (Geografia)** i el nou **Centre de Recursos (`/recursos/`)** amb exportació directa a CoRubrics (TSV + CSV) per a totes les SdA, publicat a GitHub Pages ([https://elcordones.github.io/projectes-medi/](https://elcordones.github.io/projectes-medi/)).
+  - El portal té integrades, actualitzades i verificades al 100% totes **3 Situacions d'Aprenentatge de Cicle Superior**: **SdA 1 (Geologia)**, **SdA 2 (Geografia)** i **SdA 3 (Grècia i Roma: Clàssics a Escena)**, juntament amb el **Centre de Recursos (`/recursos/`)** i l'exportació directa a CoRubrics (TSV + CSV), publicat a GitHub Pages ([https://elcordones.github.io/projectes-medi/](https://elcordones.github.io/projectes-medi/)).
   - S'ha creat la primera versió de l'script automatitzador de Google Apps Script (`Clonador_SdA_Drive.js`) i la guia de relleu docent a `geografia/kit-substitucio.md`.
   - **Prioritat immediata per a la següent sessió:** **Acabar de perfilar l'script per desar a Google Drive** (personalització de noms de centre, compartició automàtica per correu amb l'equip de cicle/direcció i possible clonador universal extrapolable també a Geologia i Història).
 
@@ -76,4 +81,4 @@
 - [ ] **Pas 2.1 (Prioritat a l'inici de la següent sessió) — Perfilar l'Script per Desar a Google Drive:**
   - Optimitzar i parametritzar `Clonador_SdA_Drive.js` (formulari o camps per introduir el nom de l'escola, correus dels mestres de cicle per compartir automàticament la carpeta en mode editor, millora del document d'urgència del substitut).
   - Valorar la creació del clonador de Drive equivalent per a Geologia (deixant el mecanisme homogeni a tot el portal).
-- [ ] **Pas 3 — Integrar SdA 3 · Grècia i Roma: Clàssics a Escena (`grecs-romans/`):** Crear les pàgines troncals, guió teatral de representació (2-4 minuts), dossiers DUA dels 5 grups, 8 sessions `S1–S8`, recursos a `public/recursos/grecs-romans/`, activar `.theme-historia` i actualitzar `config.mjs` i `index.md`.
+- [x] **Pas 3 — Integrar SdA 3 · Grècia i Roma: Clàssics a Escena (`grecs-romans/`):** Creada la SdA oficial en 12 seccions + Word `.docx`, les 7 pàgines troncals, model i plantilla de guió teatral en 3 actes (2–4 minuts), dossiers DUA dels 5 grups, 8 sessions `S1–S8` (mantenint S5 de lectura dramatitzada i atrezzo sostenible), recursos a `public/recursos/grecs-romans/` (Web App PDI S1, Generador Docs i Clonador Drive), activat `.theme-historia` i actualitzats `config.mjs`, `index.md` i `recursos/index.md`.

@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grècia i Roma: Clàssics a Escena | Presentació Alumnat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #181210;
+      --bg-card: #261b17;
+      --bg-soft: #33241f;
+      --gold: #f59e0b;
+      --terracotta: #ea580c;
+      --crimson: #991b1b;
+      --emerald: #10b981;
+      --sky: #38bdf8;
+      --text-main: #fafaf9;
+      --text-muted: #d6d3d1;
+      --border: rgba(245, 158, 11, 0.25);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: radial-gradient(circle at top right, #3b1d14 0%, #181210 55%, #0c0a09 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    h1, h2, h3, .font-head {
+      font-family: 'Outfit', system-ui, sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .top-bar {
+      height: 58px;
+      padding: 0 1.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(24, 18, 16, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      z-index: 20;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 800;
+      font-size: 0.96rem;
+    }
+
+    .brand-tag {
+      background: linear-gradient(135deg, var(--terracotta), var(--gold));
+      color: #181210;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .ctrl-btn {
+      background: var(--bg-soft);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.4rem 0.75rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .ctrl-btn:hover {
+      border-color: var(--gold);
+      background: #432f28;
+    }
+
+    .ctrl-btn.active {
+      background: var(--gold);
+      color: #181210;
+      border-color: var(--gold);
+    }
+
+    .progress-track {
+      height: 4px;
+      background: rgba(255,255,255,0.08);
+      width: 100%;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--terracotta), var(--gold));
+      transition: width 0.3s ease;
+    }
+
+    main.stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem 2rem 4.2rem;
+      position: relative;
+      overflow-y: auto;
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+      max-width: 1080px;
+      background: rgba(38, 27, 23, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 2.2rem 2.5rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.65);
+      animation: fadeSlide 0.3s ease;
+    }
+
+    .slide.active { display: block; }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+
+    .slide h1 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); line-height: 1.12; margin-bottom: 0.9rem; }
+    .slide h2 { font-size: clamp(1.5rem, 2.8vw, 2.2rem); line-height: 1.18; margin-bottom: 1rem; }
+    .lead { font-size: 1.08rem; line-height: 1.55; color: var(--text-muted); margin-bottom: 1.4rem; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: 1fr; }
+    }
+
+    .cards-grid-5 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    .cards-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .cards-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .info-card {
+      background: var(--bg-soft);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-top: 3px solid var(--gold);
+      border-radius: 14px;
+      padding: 1rem 1.1rem;
+    }
+
+    .info-card.crimson { border-top-color: #ef4444; }
+    .info-card.emerald { border-top-color: var(--emerald); }
+    .info-card.sky { border-top-color: var(--sky); }
+
+    .info-card h3 { font-size: 1.04rem; margin-bottom: 0.4rem; color: var(--text-main); }
+    .info-card p, .info-card li { font-size: 0.9rem; line-height: 1.45; color: var(--text-muted); }
+    .info-card ul { padding-left: 1.1rem; }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(234, 88, 12, 0.16), rgba(245, 158, 11, 0.12));
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      border-radius: 14px;
+      padding: 1rem 1.25rem;
+      margin-top: 1rem;
+      font-size: 0.98rem;
+      line-height: 1.5;
+    }
+
+    .timeline-8 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+      gap: 0.7rem;
+      margin-top: 0.9rem;
+    }
+
+    .step-pill {
+      background: var(--bg-soft);
+      border-left: 4px solid var(--terracotta);
+      border-radius: 10px;
+      padding: 0.7rem 0.9rem;
+    }
+
+    .step-pill strong { color: var(--gold); font-size: 0.85rem; display: block; margin-bottom: 0.2rem; }
+    .step-pill span { font-size: 0.86rem; color: var(--text-muted); line-height: 1.35; display: block; }
+
+    /* Vista Mosaic */
+    body.mosaic-mode main.stage {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.2rem;
+      align-items: start;
+      overflow-y: auto;
+    }
+    body.mosaic-mode .slide {
+      display: block;
+      padding: 1.25rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    body.mosaic-mode .slide:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+
+    /* Mode PDI */
+    body.pdi-mode .slide {
+      max-width: 1240px;
+      border-width: 2px;
+    }
+    body.pdi-mode .lead, body.pdi-mode .info-card p { font-size: 1.15rem; }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(24, 18, 16, 0.94);
+      border-top: 1px solid var(--border);
+      padding: 0.5rem 1.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      z-index: 20;
+    }
+
+    .legal {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .legal a { color: var(--gold); text-decoration: none; }
+
+    .nav-btns {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .nav-primary {
+      background: linear-gradient(135deg, var(--terracotta), var(--gold));
+      color: #181210;
+      border: none;
+      border-radius: 9px;
+      padding: 0.48rem 1rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .slide-counter {
+      font-weight: 700;
+      font-size: 0.85rem;
+      min-width: 4.5rem;
+      text-align: center;
+      color: var(--gold);
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">
+      <span>🏛️ Grècia i Roma: Clàssics a Escena</span>
+      <span class="brand-tag">Cicle Superior · 5è i 6è</span>
+    </div>
+    <div class="controls">
+      <button type="button" class="ctrl-btn" id="btnMosaic" title="Vista en mosaic">🧩 Mosaic</button>
+      <button type="button" class="ctrl-btn" id="btnPdi" title="Mode Pissarra Digital">📽️ Mode PDI</button>
+      <button type="button" class="ctrl-btn" id="btnFull" title="Pantalla completa (F)">⛶ Pantalla completa</button>
+    </div>
+  </header>
+
+  <div class="progress-track"><div class="progress-fill" id="progressBar" style="width: 10%"></div></div>
+
+  <main class="stage" id="stage">
+    <!-- SLIDE 1 -->
+    <section class="slide active" data-index="0">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">Sessió 1 · Enganxa · Missió Cooperativa</span>
+          <h1>Un viatge al cor de Grècia i Roma: Clàssics a Escena</h1>
+          <p class="lead">
+            Ens convertim en investigadors del passat i en companyies de teatre! Descobrirem com vivien, pensaven i lluitaven fa més de 2.000 anys per representar-ho davant la classe en una obra viva de 2 a 4 minuts.
+          </p>
+          <div class="highlight-box">
+            <strong>🎭 El nostre repte:</strong> Connectar l'Àgora d'Atenes i el Fòrum de Roma amb <strong>Empúries, Tàrraco i els Drets Humans d'avui</strong>.
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <svg viewBox="0 0 260 220" width="100%" style="max-width:280px" aria-label="Temple clàssic i màscares teatrals">
+            <rect x="20" y="180" width="220" height="14" rx="4" fill="#ea580c"/>
+            <rect x="32" y="166" width="196" height="14" rx="3" fill="#f59e0b"/>
+            <rect x="46" y="78" width="20" height="88" rx="3" fill="#fafaf9"/>
+            <rect x="94" y="78" width="20" height="88" rx="3" fill="#fafaf9"/>
+            <rect x="146" y="78" width="20" height="88" rx="3" fill="#fafaf9"/>
+            <rect x="194" y="78" width="20" height="88" rx="3" fill="#fafaf9"/>
+            <rect x="34" y="64" width="192" height="14" rx="3" fill="#f59e0b"/>
+            <polygon points="24,64 130,18 236,64" fill="#991b1b" stroke="#f59e0b" stroke-width="4"/>
+            <circle cx="130" cy="46" r="10" fill="#f59e0b"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2 -->
+    <section class="slide" data-index="1">
+      <span class="kicker">El Context Proper</span>
+      <h2>De l'Àgora i el Fòrum fins a Catalunya!</h2>
+      <p class="lead">No parlem només de llibres llunyans: grecs i romans van deixar petjada ben a prop nostre.</p>
+      <div class="cards-grid-3">
+        <div class="info-card">
+          <h3>⛵ Empúries (575 aC)</h3>
+          <p>Els mariners grecs van fundar <em>Emporion</em> («mercat») a l'Empordà per intercanviar oli, vi i ceràmica amb els ibers.</p>
+        </div>
+        <div class="info-card crimson">
+          <h3>🏛️ Tàrraco (Tarragona)</h3>
+          <p>Ciutat romana Patrimoni UNESCO amb muralles, Circ, Amfiteatre davant del mar i l'aqüeducte del <strong>Pont del Diable</strong>.</p>
+        </div>
+        <div class="info-card sky">
+          <h3>🛣️ La Via Augusta</h3>
+          <p>La gran calçada romana que travessava Catalunya de nord a sud. Avui moltes carreteres (com l'AP-7) segueixen el seu traçat!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3 -->
+    <section class="slide" data-index="2">
+      <span class="kicker">Producte Final</span>
+      <h2>La Missió Teatral: Una obra viva de 2 a 4 minuts</h2>
+      <p class="lead">En aquest projecte no farem diapositives: el nostre producte final és pujar a l'escenari i fer parlar la història.</p>
+      <div class="cards-grid-2">
+        <div class="info-card">
+          <h3>📜 Rigor Històric (Sense anacronismes!)</h3>
+          <ul>
+            <li>Investiguem primer al nostre <strong>Dossier DUA</strong>.</li>
+            <li>Els personatges parlen amb dades reals de Grècia i Roma.</li>
+            <li>Ni mòbils, ni rellotges, ni paraules modernes fora de lloc!</li>
+          </ul>
+        </div>
+        <div class="info-card emerald">
+          <h3>🎭 Teatre Cooperatiu</h3>
+          <ul>
+            <li>Cada equip escriu el seu propi <strong>Guió Teatral en 3 Actes</strong>.</li>
+            <li>Creem atrezzo sostenible amb materials reciclats.</li>
+            <li>Tots els 5 membres tenen un paper actiu i temps equilibrat.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4 -->
+    <section class="slide" data-index="3">
+      <span class="kicker">Organització Cooperativa</span>
+      <h2>Els 5 Equips d'Investigació i Teatre</h2>
+      <div class="cards-grid-5">
+        <div class="info-card">
+          <h3>🏛️ Grup 1</h3>
+          <p><strong>Política i Poder</strong><br>Democràcia d'Atenes, Senat, patricis, plebeus i esclaus.</p>
+        </div>
+        <div class="info-card crimson">
+          <h3>🏺 Grup 2</h3>
+          <p><strong>Vida i Creences</strong><br><em>Domus</em>, <em>insulae</em>, escola, paper de la dona i déus de l'Olimp.</p>
+        </div>
+        <div class="info-card sky">
+          <h3>⛵ Grup 3</h3>
+          <p><strong>Comerç i Vies</strong><br>Navegació, Empúries, monedes, Via Augusta i trilogia mediterrània.</p>
+        </div>
+        <div class="info-card">
+          <h3>🎭 Grup 4</h3>
+          <p><strong>Art i Teatre</strong><br>Columnes gregues, arcs romans, filosofia, Tàrraco i màscares.</p>
+        </div>
+        <div class="info-card emerald">
+          <h3>🏟️ Grup 5</h3>
+          <p><strong>Esport i Oci</strong><br>Jocs Olímpics, Treva Sagrada, gladiadors, Circ i «pa i circ».</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5 -->
+    <section class="slide" data-index="4">
+      <span class="kicker">La Regla d'Or del Projecte</span>
+      <h2>La Regla del 4 + 1 Dramàtica</h2>
+      <div class="cards-grid-2">
+        <div class="info-card">
+          <h3>🎭 Alumnes 1 a 4 · Personatges Contraposats</h3>
+          <p>Cadascú interpreta un personatge històric amb punts de vista oposats perquè hi hagi diàleg i conflicte real:</p>
+          <ul>
+            <li>Ciutadà atenès vs. Esclau/Dona</li>
+            <li>Senador patrici vs. Plebeu romà</li>
+            <li>Arquitecte grec vs. Enginyer romà</li>
+            <li>Atleta olímpic vs. Gladiador</li>
+          </ul>
+        </div>
+        <div class="info-card emerald">
+          <h3>⏳ Alumne/a 5 · Narrador / Cronista Temporal</h3>
+          <p>És el fil conductor del viatge en el temps i la consciència crítica de l'obra:</p>
+          <ul>
+            <li>Obre l'obra situant l'època i els personatges.</li>
+            <li>Tanca l'escena connectant amb el <strong>segle XXI</strong>: Drets Humans, igualtat de gènere, educació universal, pau i conservació d'Empúries i Tàrraco.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6 -->
+    <section class="slide" data-index="5">
+      <span class="kicker">Estructura del Guió</span>
+      <h2>L'Obra en 3 Actes (2 a 4 minuts)</h2>
+      <div class="cards-grid-3">
+        <div class="info-card">
+          <h3>Acte 1 · Inici (~1 min)</h3>
+          <p>El <strong>Narrador/a</strong> saluda el públic, ens situa en el temps i presenta els personatges. El Personatge 1 obre l'escena.</p>
+        </div>
+        <div class="info-card crimson">
+          <h3>Acte 2 · Conflicte (~1–2 min)</h3>
+          <p>Els <strong>Personatges 2, 3 i 4</strong> dialoguen, discuteixen o mostren les diferències socials i els invents de Grècia i Roma.</p>
+        </div>
+        <div class="info-card emerald">
+          <h3>Acte 3 · Llegat (~1 min)</h3>
+          <p>Pausa escènica, reflexió final del <strong>Narrador/a</strong> connectant amb els drets d'avui i reverència coordinada: <em>«Moltes gràcies!»</em></p>
+        </div>
+      </div>
+      <div class="highlight-box">
+        <strong>Consell d'or:</strong> Escriviu sempre les <em>(accions entre parèntesis)</em> perquè tothom sàpiga com moure's i quina expressió posar!
+      </div>
+    </section>
+
+    <!-- SLIDE 7 -->
+    <section class="slide" data-index="6">
+      <span class="kicker">Posada en Escena</span>
+      <h2>Atrezzo Sostenible i Trucs d'Actor/Actriu</h2>
+      <div class="cards-grid-2">
+        <div class="info-card">
+          <h3>♻️ Atrezzo amb Material Reutilitzat</h3>
+          <ul>
+            <li>Samarretes blanques o llençols vells com a <strong>túniques</strong>.</li>
+            <li>Corones de llorer i espases fetes de <strong>cartolina</strong>.</li>
+            <li>Pergamins envellits amb una mica de te o cafè.</li>
+            <li>Màscares gregues de tragèdia i comèdia dibuixades.</li>
+          </ul>
+        </div>
+        <div class="info-card sky">
+          <h3>🎙️ 4 Regles d'Or a l'Escenari</h3>
+          <ul>
+            <li><strong>Veu forta i clara:</strong> parla com si t'haguessin d'escoltar des de l'última fila.</li>
+            <li><strong>Mai d'esquena:</strong> mira el públic o col·loca't en diagonal cap a la platea.</li>
+            <li><strong>Expressa amb el cos:</strong> si el personatge està enfadat o orgullós, que es noti!</li>
+            <li><strong>No llegeixis tot el paper:</strong> assaja fins a dir el text amb naturalitat.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8 -->
+    <section class="slide" data-index="7">
+      <span class="kicker">Seqüència Didàctica 5E</span>
+      <h2>El Nostre Viatge en 8 Sessions</h2>
+      <div class="timeline-8">
+        <div class="step-pill"><strong>S1 · Enganxa</strong><span>Llançament, formació dels 5 equips i elecció de personatges.</span></div>
+        <div class="step-pill"><strong>S2 · Explora</strong><span>Lectura del Dossier DUA per pestanyes i resposta a la pregunta clau.</span></div>
+        <div class="step-pill"><strong>S3 · Explica</strong><span>Posada en comú dels 5 rols, conflicte i esquema en 3 actes.</span></div>
+        <div class="step-pill"><strong>S4 · Elabora 1</strong><span>Redacció del guió teatral a Google Docs + 2–3 preguntes Quizizz.</span></div>
+        <div class="step-pill"><strong>S5 · Elabora 2</strong><span>Lectura dramatitzada, moviments i taller d'atrezzo sostenible.</span></div>
+        <div class="step-pill"><strong>S6 · Avalua 1</strong><span>Assaig general creuat per parelles amb la Checklist Teatral.</span></div>
+        <div class="step-pill"><strong>S7 · Avalua 2</strong><span>Estrena del Festival! Passaport de l'Espectador + CoRubrics.</span></div>
+        <div class="step-pill"><strong>S8 · Avalua 3</strong><span>Gran Quizizz Clàssic, coavaluació d'equip, autoavaluació i retorn 360°.</span></div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9 -->
+    <section class="slide" data-index="8">
+      <span class="kicker">Avaluació Transparent 360°</span>
+      <h2>Com Avaluarem el Projecte? (CoRubrics + Passaport + Quizizz)</h2>
+      <div class="cards-grid-3">
+        <div class="info-card">
+          <h3>⚖️ CoRubrics 360° (4 ítems DUA)</h3>
+          <ul>
+            <li><strong>50% Docent</strong></li>
+            <li><strong>20% Públic Teatre (S7):</strong> valora ítems 1–3 (història, veu, actuació) i deixa el 4 en blanc.</li>
+            <li><strong>15% Equip + 15% Auto (S8):</strong> inclou l'ítem 4 (Treball en equip).</li>
+          </ul>
+        </div>
+        <div class="info-card crimson">
+          <h3>🎟️ Passaport de l'Espectador</h3>
+          <p>Mentre mirem les obres dels altres 4 equips, hi anotem els personatges, el conflicte, una curiositat apresa i una felicitació positiva.</p>
+        </div>
+        <div class="info-card emerald">
+          <h3>🏆 Gran Quizizz Clàssic</h3>
+          <p>A la Sessió 8 juguem tots junts amb les preguntes test (1 certa i 2 falses) creades pels 5 equips!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10 -->
+    <section class="slide" data-index="9">
+      <span class="kicker">Tots a Escena!</span>
+      <h2>Què fem ara mateix per començar?</h2>
+      <div class="cards-grid-3">
+        <div class="info-card">
+          <h3>1. Formar els 5 Equips</h3>
+          <p>Seiem a la nostra taula base (Grups 1 a 5) i signem la graella de l'equip.</p>
+        </div>
+        <div class="info-card crimson">
+          <h3>2. Triar Personatges (4+1)</h3>
+          <p>Decidim qui farà els 4 personatges històrics i qui serà el/la <strong>Narrador/a (5)</strong>.</p>
+        </div>
+        <div class="info-card emerald">
+          <h3>3. Obrir el Dossier DUA</h3>
+          <p>Accedim a la nostra pestanya de Google Docs i a la plantilla del Guió Teatral.</p>
+        </div>
+      </div>
+      <div class="highlight-box" style="text-align:center;">
+        🎭 <strong>Silenci a la platea... s'aixeca el teló de Grècia i Roma!</strong>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom-nav">
+    <div class="legal">
+      © David Cordones · 2026 | Codi: <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener">AGPL v3</a> · Contingut: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    </div>
+    <div class="nav-btns">
+      <button type="button" class="ctrl-btn" id="btnPrev">← Anterior</button>
+      <span class="slide-counter" id="counter">1 / 10</span>
+      <button type="button" class="nav-primary" id="btnNext">Següent →</button>
+    </div>
+  </footer>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const counter = document.getElementById('counter');
+    const progressBar = document.getElementById('progressBar');
+    const btnMosaic = document.getElementById('btnMosaic');
+    const btnPdi = document.getElementById('btnPdi');
+    const btnFull = document.getElementById('btnFull');
+    let current = 0;
+
+    function showSlide(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle('active', i === current));
+      counter.textContent = `${current + 1} / ${slides.length}`;
+      progressBar.style.width = `${((current + 1) / slides.length) * 100}%`;
+    }
+
+    document.getElementById('btnPrev').addEventListener('click', () => showSlide(current - 1));
+    document.getElementById('btnNext').addEventListener('click', () => showSlide(current + 1));
+
+    btnMosaic.addEventListener('click', () => {
+      document.body.classList.toggle('mosaic-mode');
+      btnMosaic.classList.toggle('active');
+    });
+
+    btnPdi.addEventListener('click', () => {
+      document.body.classList.toggle('pdi-mode');
+      btnPdi.classList.toggle('active');
+    });
+
+    btnFull.addEventListener('click', () => {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen?.();
+      } else {
+        document.exitFullscreen?.();
+      }
+    });
+
+    slides.forEach((s) => {
+      s.addEventListener('click', () => {
+        if (document.body.classList.contains('mosaic-mode')) {
+          document.body.classList.remove('mosaic-mode');
+          btnMosaic.classList.remove('active');
+          showSlide(Number(s.dataset.index));
+        }
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') {
+        e.preventDefault();
+        showSlide(current + 1);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        showSlide(current - 1);
+      } else if (e.key === 'Home') {
+        showSlide(0);
+      } else if (e.key === 'End') {
+        showSlide(slides.length - 1);
+      } else if (e.key.toLowerCase() === 'f') {
+        btnFull.click();
+      } else if (e.key.toLowerCase() === 'p') {
+        btnPdi.click();
+      }
+    });
+
+    showSlide(0);
+  </script>
+</body>
+</html>

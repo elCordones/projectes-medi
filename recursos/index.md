@@ -25,16 +25,23 @@ const typeFilters = [
 const items = [
   { sda: 'geologia', type: 'webapp' },
   { sda: 'geologia', type: 'webapp' },
+  { sda: 'historia', type: 'webapp' },
   { sda: 'geologia', type: 'rubrica' },
   { sda: 'geografia', type: 'rubrica' },
   { sda: 'historia', type: 'rubrica' },
   { sda: 'geografia', type: 'script' },
   { sda: 'geografia', type: 'script' },
+  { sda: 'geografia', type: 'script' },
   { sda: 'geologia', type: 'script' },
+  { sda: 'historia', type: 'script' },
+  { sda: 'historia', type: 'script' },
+  { sda: 'historia', type: 'script' },
   { sda: 'geologia', type: 'docx' },
   { sda: 'geografia', type: 'docx' },
+  { sda: 'historia', type: 'docx' },
   { sda: 'geologia', type: 'dossier' },
-  { sda: 'geografia', type: 'dossier' }
+  { sda: 'geografia', type: 'dossier' },
+  { sda: 'historia', type: 'dossier' }
 ];
 
 const matches = (sda, types) => {
@@ -44,7 +51,8 @@ const matches = (sda, types) => {
 };
 
 const showWebApps = computed(() =>
-  matches('geologia', ['webapp'])
+  matches('geologia', ['webapp']) ||
+  matches('historia', ['webapp'])
 );
 
 const showRubriques = computed(() =>
@@ -55,12 +63,14 @@ const showRubriques = computed(() =>
 
 const showScripts = computed(() =>
   matches('geografia', ['script']) ||
-  matches('geologia', ['script'])
+  matches('geologia', ['script']) ||
+  matches('historia', ['script'])
 );
 
 const showDocuments = computed(() =>
   matches('geologia', ['docx', 'dossier']) ||
-  matches('geografia', ['docx', 'dossier'])
+  matches('geografia', ['docx', 'dossier']) ||
+  matches('historia', ['docx', 'dossier'])
 );
 
 const visibleCount = computed(() =>
@@ -146,6 +156,13 @@ Espai unificat amb totes les **aplicacions interactives per a la PDI**, el **ban
       <small>4 vistes: Fitxa A4 (2 pàg.), Retallables DUA, Solucionari Docent i Modelatge PDI Novak</small>
     </div>
   </a>
+  <a v-show="matches('historia', ['webapp'])" class="resource-card" :href="$withBase('/recursos/grecs-romans/presentacio_projecte_grecs_romans.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">🏛️</span>
+    <div>
+      <strong>Presentació Interactiva PDI · Grecs i Romans (Sessió 1)</strong>
+      <small>10 diapositives HTML5/SVG clàssiques amb la Regla 4+1 Dramàtica i estructura en 3 actes</small>
+    </div>
+  </a>
 </div>
 
 </section>
@@ -184,7 +201,7 @@ Cada projecte disposa de dues versions preparades per a la pestanya `Rúbrica` d
   <div v-show="matches('historia', ['rubrica'])" class="rubrica-hub-card">
     <div class="rubrica-hub-card-head">
       <h3>🏛️ SdA 3 · Grècia i Roma: Clàssics a Escena</h3>
-      <span class="bento-soon-badge">🛠️ Projecte en integració al Portal</span>
+      <a class="rubrica-hub-link" :href="$withBase('/grecs-romans/avaluacio.html')">Obrir guia d'avaluació 360° →</a>
     </div>
     <RubricaExport id="grecs-romans-dua" :show-header="true" />
     <RubricaExport id="grecs-romans-oficial" :show-header="true" />
@@ -226,6 +243,27 @@ Cada projecte disposa de dues versions preparades per a la pestanya `Rúbrica` d
       <small>Genera automàticament a Google Drive la presentació de 7 diapositives amb notes de l'orador</small>
     </div>
   </a>
+  <a v-show="matches('historia', ['script'])" class="resource-card" :href="$withBase('/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js')" target="_blank" rel="noopener">
+    <span class="resource-icon">⚡</span>
+    <div>
+      <strong>Clonador Integral Google Drive · Grecs i Romans (.js)</strong>
+      <small>Crea carpetes, 5 guions teatrals a Docs, rúbrica CoRubrics, Passaport i guia substituts</small>
+    </div>
+  </a>
+  <a v-show="matches('historia', ['script'])" class="resource-card" :href="$withBase('/grecs-romans/kit-substitucio.html')">
+    <span class="resource-icon">📁</span>
+    <div>
+      <strong>Kit de Relleu Docent i Mestre Substitut · Grecs i Romans</strong>
+      <small>Guia ràpida teatral d'urgència per a substitucions i custòdia al Drive del centre</small>
+    </div>
+  </a>
+  <a v-show="matches('historia', ['script'])" class="resource-card" :href="$withBase('/recursos/grecs-romans/Generador_Guio_Teatral_Docs.js')" target="_blank" rel="noopener">
+    <span class="resource-icon">🎭</span>
+    <div>
+      <strong>Apps Script: Plantilla Guió Teatral · Grecs i Romans (.js)</strong>
+      <small>Genera a Google Docs la plantilla maquetada en 3 actes amb taula de preguntes Quizizz</small>
+    </div>
+  </a>
 </div>
 
 </section>
@@ -249,6 +287,13 @@ Cada projecte disposa de dues versions preparades per a la pestanya `Rúbrica` d
       <small>Document Word oficial del Departament per a 5è (Catalunya) i 6è (Espanya)</small>
     </div>
   </a>
+  <a v-show="matches('historia', ['docx'])" class="resource-card" :href="$withBase('/recursos/grecs-romans/SdA_Grecs_Romans_Oficial.docx')" download>
+    <span class="resource-icon">📄</span>
+    <div>
+      <strong>Programació Oficial SdA Grecs i Romans (.docx)</strong>
+      <small>Document Word oficial del Departament en 12 seccions (Decret 175/2022 i 480/2024)</small>
+    </div>
+  </a>
   <a v-show="matches('geologia', ['dossier'])" class="resource-card" :href="$withBase('/geologia/dossiers.html')">
     <span class="resource-icon">🌍</span>
     <div>
@@ -261,6 +306,13 @@ Cada projecte disposa de dues versions preparades per a la pestanya `Rúbrica` d
     <div>
       <strong>Dossiers DUA Catalunya (5è) i Espanya (6è)</strong>
       <small>Banc de textos multinivell organitzat per les 5 pestanyes de Google Docs</small>
+    </div>
+  </a>
+  <a v-show="matches('historia', ['dossier'])" class="resource-card" :href="$withBase('/grecs-romans/dossiers.html')">
+    <span class="resource-icon">📜</span>
+    <div>
+      <strong>Els 5 Blocs i Dossiers DUA · Grecs i Romans</strong>
+      <small>25 personatges històrics (4+1), preguntes clau, frases guia i «Sabies que...?»</small>
     </div>
   </a>
 </div>

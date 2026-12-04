@@ -215,36 +215,46 @@ const resetFilters = () => {
   <article v-show="matchesProject(['bianual', '5e', '6e'], ['historia'])" class="bento-card bento-historia">
     <div class="bento-header">
       <span class="bento-status-pill">🏛️ SdA 03 · Bianual Cicle Superior (5è i 6è)</span>
-      <span class="bento-soon-badge">🛠️ En integració al Portal</span>
+      <span class="bento-live-badge"><span class="pulse-dot"></span> 100% Operativa</span>
     </div>
     <h3 class="bento-title">
-      <a href="#cataleg-sda">Grècia i Roma: Clàssics a Escena (Teatre Històric)</a>
+      <a :href="$withBase('/grecs-romans/')">Grècia i Roma: Clàssics a Escena (Teatre Històric)</a>
     </h3>
     <p class="bento-desc">
-      Societats en el temps: democràcia atenesa, vida quotidiana, enginyeria romana, mitologia i llegat patrimonial (Empúries i Tarraco). Culmina amb una representació teatral breu de 2–4 minuts per equip i Passaport de l'Espectador.
+      Societats en el temps: democràcia atenesa, vida quotidiana, comerç, enginyeria romana, teatre i esport amb llegat a Empúries, Tàrraco i Via Augusta. Culmina amb una representació teatral de 2–4 minuts en 3 actes, Passaport de l'Espectador i Quizizz.
     </p>
     <div class="bento-metrics">
       <div class="bento-metric">
         <strong>8 Sessions 5E</strong>
-        <span>Projecte Dramàtic</span>
+        <span>Projecte Teatral</span>
       </div>
       <div class="bento-metric">
-        <strong>Regla 4+1</strong>
-        <span>Rols històrics i ètics</span>
+        <strong>5 Equips × 5</strong>
+        <span>Regla 4+1 Narrador</span>
       </div>
       <div class="bento-metric">
         <strong>Teatre 2–4'</strong>
-        <span>CoRubrics + Kahoot</span>
+        <span>3 Actes + Atrezzo</span>
       </div>
     </div>
     <div class="bento-sessions-box">
-      <span class="bento-sessions-label">📁 Estat de migració al Portal Web:</span>
-      <div style="font-size: 0.82rem; color: var(--vp-c-text-2); line-height: 1.45;">
-        Materials font disponibles a la carpeta <code>Projecte Grecs - Romans/</code> (guió teatral, dossiers DUA, rúbrica CoRubrics i Passaport). Es desplegarà amb el tema clàssic <code>.theme-historia</code>.
+      <span class="bento-sessions-label">🗓️ Accés directe a les sessions (S1–S8):</span>
+      <div class="bento-session-pills">
+        <a :href="$withBase('/grecs-romans/sessions/sessio-01.html')" title="S1: Llançament PDI i Equips Teatrals">S1</a>
+        <a :href="$withBase('/grecs-romans/sessions/sessio-02.html')" title="S2: Investigació al Dossier DUA">S2</a>
+        <a :href="$withBase('/grecs-romans/sessions/sessio-03.html')" title="S3: Personatges i Esquema 3 Actes">S3</a>
+        <a :href="$withBase('/grecs-romans/sessions/sessio-04.html')" title="S4: Guió Teatral i Preguntes Quizizz">S4</a>
+        <a :href="$withBase('/grecs-romans/sessions/sessio-05.html')" title="S5: Lectura Dramatitzada i Atrezzo">S5</a>
+        <a :href="$withBase('/grecs-romans/sessions/sessio-06.html')" title="S6: Assaig Creuat i Checklist">S6</a>
+        <a :href="$withBase('/grecs-romans/sessions/sessio-07.html')" title="S7: Estrena Teatral i CoRubrics">S7</a>
+        <a :href="$withBase('/grecs-romans/sessions/sessio-08.html')" title="S8: Gran Quizizz i Retorn 360°">S8</a>
       </div>
     </div>
     <div class="bento-actions">
-      <span class="bento-btn bento-btn-ghost" style="opacity: 0.85; cursor: default;">⏳ Proper desplegament (Pas 2)</span>
+      <a class="bento-btn bento-btn-primary" :href="$withBase('/grecs-romans/')">Obrir SdA Grecs i Romans <span>→</span></a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/grecs-romans/dossiers.html')">📜 5 Dossiers</a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/grecs-romans/materials.html')">🎭 Guió Teatral</a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/grecs-romans/avaluacio.html')">⚖️ CoRubrics</a>
     </div>
   </article>
 
@@ -307,6 +317,13 @@ const resetFilters = () => {
     <div>
       <strong>Bastida Sessió 5: Mapa Conceptual + DUA · Geologia</strong>
       <small>4 vistes: Fitxa A4 (2 pàg.), Retallables DUA, Solucionari Docent i Modelatge PDI Novak</small>
+    </div>
+  </a>
+  <a class="resource-card" :href="$withBase('/recursos/grecs-romans/presentacio_projecte_grecs_romans.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">🏛️</span>
+    <div>
+      <strong>Presentació Interactiva PDI · Grecs i Romans (S1)</strong>
+      <small>10 diapositives HTML5/SVG per llançar el repte teatral clàssic a l'aula</small>
     </div>
   </a>
   <a class="resource-card" :href="$withBase('/recursos/geografia/Clonador_SdA_Drive.js')" target="_blank" rel="noopener">

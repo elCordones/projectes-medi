@@ -17,11 +17,15 @@
 
 ```
 Projecte Grecs - Romans/
-├── DOCUMENTACIO_PROJECTE.md             # Guia docent mestre, arquitectura de cicle, sessions i avaluació
-├── Proposta_Guio_Grecs_Romans.md        # Guió únic combinat: gestió d'aula, preguntes clau i pautes teatrals
-├── Model_i_Plantilla_Guio_Teatral.md    # Model complet dramatitzat d'exemple i plantilla buida per a l'alumnat
-├── Rubrica_Avaluacio_Grecs_Romans.md    # Rúbrica de 4 nivells per a CoRubrics, Passaport i graella Kahoot
-├── PROJECT_STATUS.md                    # Registre d'estat del projecte i continuïtat entre sessions
+├── 5è i 6è SdA Grecs i Romans.docx          # Document oficial SdA maquetat segons el model del Departament
+├── SdA_Projecte_Grecs_Romans.md             # Documentació oficial completa de la SdA en 12 seccions
+├── DOCUMENTACIO_PROJECTE.md                 # Guia docent mestre, arquitectura de cicle, sessions i avaluació
+├── Proposta_Guio_Grecs_Romans.md            # Guió únic combinat: gestió d'aula, preguntes clau i pautes teatrals
+├── Model_i_Plantilla_Guio_Teatral.md        # Model complet dramatitzat d'exemple i plantilla buida per a l'alumnat
+├── Generador_Guio_Teatral_Docs.js           # Codi Apps Script per crear la plantilla de guió a Google Docs
+├── presentacio_projecte_grecs_romans.html   # Presentació interactiva HTML/SVG per a la Sessió 1 (PDI)
+├── Rubrica_Avaluacio_Grecs_Romans.md        # Rúbrica DUA + Oficial per a CoRubrics, Passaport i graella Kahoot
+├── PROJECT_STATUS.md                        # Registre d'estat del projecte i continuïtat entre sessions
 └── Dossiers_Grups/                      # Subcarpeta amb els dossiers DUA independents per equip:
     ├── Dossier_Grup_1_Politica.md       # Bloc 1: Política, Ciutadania i Poder (Atenes vs. Roma)
     ├── Dossier_Grup_2_Vida_Creences.md  # Bloc 2: Vida Quotidiana, Família, Dones i Déus de l'Olimp
@@ -33,8 +37,11 @@ Projecte Grecs - Romans/
 ---
 
 ## 3. Estat Actual i Punt de Control (Sessió: 2026-12-04)
-- **Estat general:** **Completat, adaptat amb la doble rúbrica DUA + Oficial per a CoRubrics i a punt per a la integració al Portal Web.**
+- **Estat general:** **Completat, programat oficialment (SdA + Word `.docx`) i integrat al 100% dins del Portal Web VitePress (`/grecs-romans/`) mantenint la idiosincràsia teatral (S5 atrezzo i lectura dramatitzada + representació en 3 actes).**
 - **Tasques completades recentment:**
+  - [x] **Programació Oficial SdA en 12 seccions (Markdown + Word `.docx`):** Creades [`SdA_Projecte_Grecs_Romans.md`](SdA_Projecte_Grecs_Romans.md) i [`5è i 6è SdA Grecs i Romans.docx`](5è%20i%206è%20SdA%20Grecs%20i%20Romans.docx) (més la còpia al portal a [`../public/recursos/grecs-romans/SdA_Grecs_Romans_Oficial.docx`](../public/recursos/grecs-romans/SdA_Grecs_Romans_Oficial.docx)).
+  - [x] **Web App PDI S1 i Scripts de Google Docs/Drive:** Creats [`presentacio_projecte_grecs_romans.html`](presentacio_projecte_grecs_romans.html), [`Generador_Guio_Teatral_Docs.js`](Generador_Guio_Teatral_Docs.js) i [`../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js`](../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js).
+  - [x] **Integració Completa al Portal Web (`/grecs-romans/`):** Creades les 7 pàgines troncals i les 8 sessions `S1–S8` amb plànols `.classroom-grid` teatrals, activat `.theme-historia` a la barra ràpida, portada [`../index.md`](../index.md) i centre [`../recursos/index.md`](../recursos/index.md).
   - [x] Incorporació de la **Rúbrica Simplificada DUA (4 ítems)** per a dramatitzacions teatrals a [`Rubrica_Avaluacio_Grecs_Romans.md`](Rubrica_Avaluacio_Grecs_Romans.md) i exportació directa (TSV + CSV) al hub [`../recursos/index.md`](../recursos/index.md) (2026-12-04).
   - [x] Diagnosi pedagògica del projecte original en Word en comparació amb els models de Geologia i Geografia.
   - [x] Adaptació a l'estructura de **5 equips de 5 alumnes** i aplicació de la **Regla del 4 + 1 Dramàtica** (4 personatges històrics + 1 Narrador/a de reflexió ciutadana).
@@ -47,8 +54,8 @@ Projecte Grecs - Romans/
     - Protocol d'avaluació triangular 360° (50% docent, 20% teatre públic, 15% equip, 15% auto).
     - Disseny del Passaport de l'Espectador Actiu per garantir l'atenció de la classe durant les obres.
     - Graella per recollir les 2-3 preguntes test de cada grup per al Kahoot / Quizizz final.
-- **Punt exacte on ens hem quedat:**
-  - El projecte disposa de tot el paquet documental complet en format Markdown net, preparat per ser sincronitzat al Google Drive del centre i utilitzat directament pels mestres i alumnes de Cicle Superior.
+- **Punt exacte on ens hem quedat (2026-12-04):**
+  - La **SdA 3 · Grècia i Roma: Clàssics a Escena** disposa de tota la documentació oficial (`.md` + `.docx`), Web App PDI de la Sessió 1, scripts de Google Docs i Drive, i està **integrada al 100% al Portal Medi · SdA Hub** ([`../grecs-romans/index.md`](../grecs-romans/index.md)).
 
 ---
 
