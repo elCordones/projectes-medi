@@ -51,7 +51,7 @@ Disposició de **Teatre Clàssic (*Theatron*)**: espai escènic lliure davant la
 | **76' – 90'** | **Cloenda del Festival i Aplaudiment** | Síntesi col·lectiva sobre què uneix tots 5 blocs (Empúries, Tàrraco i Drets Humans) i recollida dels Passaports de l'Espectador. |
 
 ::: tip 📢 Consigna literal del docent
-*«Silenci a la platea... s'obre el teló! Mentre els companys actuen, gaudim de l'obra sense interrompre. En acabar els aplaudiments, obriu el Passaport i el formulari de CoRubrics: recordeu respondre només les 3 primeres preguntes (Història, Veu i Actuació) i deixar en blanc la 4a (Treball en equip), sempre amb un comentari respectuós i animador!»*
+*«Silenci a la platea... s'obre el teló! Mentre els companys actuen, gaudim de l'obra sense interrompre. En acabar els aplaudiments, obriu el Passaport i el formulari de CoRubrics: recordeu respondre només les 3 primeres preguntes (Dades històriques, Connexió present i Representació) i deixar en blanc la 4a (Treball en equip), sempre amb un comentari respectuós i animador!»*
 :::
 
 ---

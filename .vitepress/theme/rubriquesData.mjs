@@ -272,7 +272,7 @@ export const RUBRIQUES = {
     sda: 'historia',
     sdaLabel: '🏛️ SdA 3 · Grecs i Romans',
     title: 'Rúbrica Simplificada DUA (Alumnat i Formulari Únic CoRubrics)',
-    description: '4 ítems àgils per a dramatització teatral (30% / 25% / 20% / 25%). El públic respon els ítems 1–3 i deixa en blanc el 4.',
+    description: '4 ítems àgils centrats en els sabers històrics (35% / 25% / 20% / 20%). El públic respon els ítems 1–3 i deixa en blanc el 4.',
     csvFile: '/recursos/rubriques/corubrics-grecs-romans-dua.csv',
     levels: [
       { label: '🌟 Expert', score: 4 },
@@ -282,44 +282,44 @@ export const RUBRIQUES = {
     ],
     rows: [
       {
-        criterion: '1. Història i guió clar',
+        criterion: '1. Dades històriques i rigor del personatge',
         descriptors: [
-          'S\'entén molt bé l\'escena i explica dades reals de Grècia o Roma.',
-          'L\'escena s\'entén força bé, tot i que falta algun detall històric.',
-          'L\'escena és una mica confusa o té poc contingut històric.',
-          'Costa entendre què passa o no s\'hi veu la història treballada.'
+          'Explica dades reals i precises de Grècia o Roma, usa paraules històriques i no fa cap error d\'època.',
+          'Explica dades correctes del seu personatge, tot i que falta algun detall o paraula específica.',
+          'Diu poques dades històriques o té algun petit error o confusió sobre l\'època.',
+          'No s\'hi veu la informació treballada o barreja fets que no existien a Grècia ni a Roma.'
         ],
-        weight: '30%'
+        weight: '35%'
       },
       {
-        criterion: '2. Veu i expressió oral',
+        criterion: '2. Història clara i connexió amb el present',
         descriptors: [
-          'Parla fort, clar i amb expressivitat, sense haver de llegir el paper.',
-          'Se sent bé i s\'entén, però de vegades mira el guió o parla ràpid.',
-          'Parla una mica fluix o llegeix gairebé tot el text del paper.',
-          'Gairebé no se sent o només llegeix sense mirar el públic.'
+          'S\'entén molt bé el conflicte històric de l\'escena i ho connecta clarament amb avui (drets o patrimoni).',
+          'S\'entén bé què passa a l\'escena i esmenta alguna relació amb el món actual.',
+          'El conflicte costa una mica d\'entendre o la connexió amb el present és molt curta.',
+          'Costa entendre què passa a l\'escena i no relaciona el passat amb el món d\'avui.'
         ],
         weight: '25%'
       },
       {
-        criterion: '3. Actuació i posada en escena',
+        criterion: '3. Veu, actuació i posada en escena',
         descriptors: [
-          'Es mou bé, fa gestos del personatge i usa atrezzo o vestuari.',
-          'Actua bé i mira el públic, però amb pocs gestos o moviment.',
-          'Està una mica quiet o gira l\'esquena al públic alguna vegada.',
-          'No interpreta el personatge o es queda quiet sense participar.'
+          'Se sent fort i clar, mira el públic, interpreta el personatge amb gestos i usa bé l\'atrezzo (o el pergamí-guia si cal).',
+          'Se sent bé i actua orientat al públic, tot i que pot millorar la gestualitat o dependre menys del paper.',
+          'Parla una mica fluix, es mou poc o llegeix gairebé tot el text sense mirar el públic.',
+          'Gairebé no se sent, gira l\'esquena al públic o no participa en la posada en escena.'
         ],
         weight: '20%'
       },
       {
         criterion: '4. Treball en equip (Només propi grup i autoavaluació)',
         descriptors: [
-          'Ha fet la seva part, ha assajat molt i ha ajudat l\'equip.',
-          'Ha complert el seu paper i ha col·laborat bé als assajos.',
-          'Ha participat poc als assajos o li ha costat ajudar el grup.',
-          'No ha col·laborat ni ha preparat la seva part amb l\'equip.'
+          'Ha fet bé la seva investigació i part del guió, ha assajat molt i ha ajudat sempre l\'equip.',
+          'Ha complert la seva part de recerca i guió i ha col·laborat bé als assajos.',
+          'Ha participat poc en la recerca, el guió o els assajos, o li ha costat ajudar el grup.',
+          'No ha preparat la seva part ni ha col·laborat amb l\'equip durant el projecte.'
         ],
-        weight: '25%'
+        weight: '20%'
       }
     ]
   },
@@ -329,7 +329,7 @@ export const RUBRIQUES = {
     sda: 'historia',
     sdaLabel: '🏛️ SdA 3 · Grecs i Romans',
     title: 'Rúbrica Oficial del Docent (Referència Curricular Completa)',
-    description: '5 criteris detallats ordenats 4→1 (25% / 20% / 20% / 20% / 15%) per a dramatitzacions històriques.',
+    description: '5 criteris detallats ordenats 4→1 (30% / 25% / 15% / 15% / 15%) centrats en la recerca històrica, el guió i la dramatització.',
     csvFile: '/recursos/rubriques/corubrics-grecs-romans-oficial.csv',
     levels: [
       { label: 'Excel·lent (Assoliment notable/excel·lent)', score: 4 },
@@ -339,52 +339,52 @@ export const RUBRIQUES = {
     ],
     rows: [
       {
-        criterion: '1. Rigor Històric i Contingut Clàssic (Medi CE7)',
+        criterion: '1. Recerca Prèvia i Rigor Històric (Medi CE2/CE7)',
         descriptors: [
-          'Contingut històric molt rigorós, ric en dades precises, vocabulari històric ben utilitzat i contrast molt clar entre societats.',
-          'La informació és correcta, precisa i reflecteix adequadament la realitat històrica de Grècia i Roma segons el tema assignat.',
-          'Hi ha alguns fets correctes, però la informació és superficial o conté imprecisions sobre les civilitzacions clàssiques.',
-          'El guió conté anacronismes greus o informació confusa. No es distingeixen amb claredat els aspectes propis de Grècia o Roma.'
+          'Fitxa de personatge (S2) completa i guió/actuació molt rigorosos: dades precises del Dossier DUA, vocabulari històric ben integrat i zero anacronismes.',
+          'Informació correcta i verificada en la fitxa i el guió; reflecteix adequadament la realitat històrica de Grècia i Roma segons el seu rol.',
+          'Recerca prèvia breu o informació històrica superficial, amb alguna imprecisió menor o vocabulari poc específic.',
+          'Manca d\'investigació prèvia o presència d\'anacronismes greus i confusions entre Grècia, Roma i el món actual.'
+        ],
+        weight: '30%'
+      },
+      {
+        criterion: '2. Contrast Passat–Present, Patrimoni i Valors (Medi CE7/CE8)',
+        descriptors: [
+          'Contrasta amb criteri les societats grega i romana, vincula el tema amb el patrimoni proper (Empúries, Tàrraco, Via Augusta) i argumenta de manera madura els drets humans, la igualtat o la pau.',
+          'Estableix relacions clares entre el passat clàssic i el present (drets, democràcia o patrimoni) i respon amb coherència a les preguntes de la platea.',
+          'Esmenta alguna diferència amb el present de forma aïllada o superficial, sense aprofundir en les causes ni en el valor del patrimoni.',
+          'No estableix cap connexió entre les civilitzacions clàssiques i el món actual ni identifica les desigualtats o el llegat històric.'
         ],
         weight: '25%'
       },
       {
-        criterion: '2. Expressió Oral, Veu i Dicció (Llengua CE5)',
+        criterion: '3. Guió Dramàtic en 3 Actes i Preguntes Quizizz (Medi CE3 / Llengua)',
         descriptors: [
-          'Expressió oral excel·lent, modulació expressiva segons l\'emoció del personatge, veu clara i que atrapa l\'atenció de tot el públic.',
-          'Bona projecció de la veu, vocalització clara, to adequat al diàleg i seguretat a l\'hora de dir el text dramàtic.',
-          'Parla amb volum suficient però amb poca modulació, entonació monòtona o moments d\'inseguretat i vacil·lació.',
-          'Dificultat per vocalitzar, volum molt baix que costa de sentir des del fons de la classe o lectura excessiva sense mirar el públic.'
+          'Guió cooperatiu en 3 actes molt ben estructurat (inici, conflicte històric i desenllaç) amb acotacions clares i 2–3 preguntes test rigoroses i ben formulades per al Quizizz.',
+          'Estructura dramàtica clara en 3 actes amb diàlegs coherents i preguntes test correctes basades en fets de l\'obra.',
+          'Guió amb conflicte feble o acotacions escasses; les preguntes test són massa simples o poc connectades amb l\'escena.',
+          'El guió no segueix l\'estructura dels 3 actes o acaba sobtadament, i no s\'han lliurat preguntes test vàlides.'
         ],
-        weight: '20%'
+        weight: '15%'
       },
       {
-        criterion: '3. Posada en Escena, Atrezzo i Expressió Corporal (Artística)',
+        criterion: '4. Representació Escènica, Veu i Atrezzo (Llengua CE5 / Artística)',
         descriptors: [
-          'Posada en escena viva i expressiva: domini de l\'espai, gestualitat corporal rica i atrezzo creatiu i ben integrat en l\'acció.',
-          'Bona presència a l\'escenari, moviments orientats al públic i ús encertat i coordinat dels elements d\'atrezzo i vestuari.',
-          'Moviment escènic bàsic però una mica rígid. S\'utilitza algun element d\'atrezzo però sense gaire sentit dramàtic.',
-          'Cossos estàtics, parlen d\'esquena al públic o amb gestos que despisten. No s\'ha utilitzat cap element d\'atrezzo o vestuari.'
+          'Veu audible i expressiva, orientació constant al públic, gestualitat viva i atrezzo sostenible ben integrat (respectant l\'ús del pergamí-guia DUA si escau).',
+          'Bona projecció de veu, presència orientada al públic i ús coordinat d\'atrezzo o vestuari, amb seguretat general durant l\'escena.',
+          'Volum just o entonació monòtona, moviment escènic rígid, lectura excessiva del paper o ús poc integrat de l\'atrezzo.',
+          'Volum gairebé inaudible, lectura constant d\'esquena al públic o absència d\'implicació escènica i d\'atrezzo.'
         ],
-        weight: '20%'
+        weight: '15%'
       },
       {
-        criterion: '4. Estructura Dramàtica i Reflexió Present (Medi CE8)',
+        criterion: '5. Treball Cooperatiu en Recerca i Assajos (Transversal)',
         descriptors: [
-          'Estructura teatral rodona i engrescadora. El missatge final del Narrador aporta una reflexió ètica madura sobre democràcia, drets o sostenibilitat.',
-          'Estructura dramàtica clara (presentació, conflicte i desenllaç). El personatge del Narrador connecta bé el passat amb el món actual.',
-          'L\'escena té inici i final però el conflicte és feble. La connexió amb el present és només una frase aïllada sense aprofundir.',
-          'L\'obra no té un fil conductor clar o acaba de forma sobtada. No s\'inclou cap reflexió sobre el present ni els drets humans.'
-        ],
-        weight: '20%'
-      },
-      {
-        criterion: '5. Treball Cooperatiu i Convivència d\'Equip (Transversal)',
-        descriptors: [
-          'Cohesió d\'equip exemplar: màxima col·laboració, suport mutu constant, resolució positiva dels reptes i participació totalment equilibrada.',
-          'Bon treball d\'equip: cadascú ha assumit el seu rol amb responsabilitat, ajudant-se en els assajos i respectant el ritme dels companys.',
-          'Han treballat junts però amb desigualtat en l\'esforç durant la redacció del guió o la preparació dels assajos.',
-          'Hi ha hagut conflictes no resolts, manca d\'implicació individual o dependència d\'un sol company per tirar endavant l\'obra.'
+          'Cohesió exemplar en totes les fases (recerca S2, coedició del guió S4 i assajos S5–S6): suport mutu constant, participació equilibrada i resolució positiva dels reptes.',
+          'Bon treball d\'equip: assumeix el seu rol amb responsabilitat en la recerca, el guió i els assajos, respectant el ritme dels companys.',
+          'Col·laboració desigual entre la fase d\'investigació/guió i la preparació dels assajos, amb necessitat de suport per implicar-s\'hi.',
+          'Conflictes no resolts, manca d\'implicació individual en la recerca o els assajos, o dependència d\'un sol company.'
         ],
         weight: '15%'
       }

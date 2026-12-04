@@ -67,7 +67,7 @@ Transformar l'escaleta de la Sessió 3 en el **Guió Teatral complet a Google Do
     <span class="resource-icon">⚖️</span>
     <div>
       <strong>Rúbrica DUA de CoRubrics</strong>
-      <small>Per comprovar mentre escriuen que el guió compleix l'ítem 1 («Història i guió clar»)</small>
+      <small>Per comprovar mentre escriuen que el guió compleix els ítems 1 i 2 («Dades històriques» i «Història clara i connexió amb el present»)</small>
     </div>
   </a>
 </div>

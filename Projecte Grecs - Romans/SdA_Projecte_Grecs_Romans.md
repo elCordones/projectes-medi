@@ -136,9 +136,9 @@ Els objectius segueixen la fórmula normativa **CAPACITAT + SABER + FINALITAT**,
 
 ## 11. Sistema d'Avaluació Triangular 360° i Qualificació Final
 
-L'avaluació es gestiona amb un **formulari únic de CoRubrics** basat en la **Rúbrica Simplificada DUA (4 ítems: 30% Història i guió clar · 25% Veu i expressió oral · 20% Actuació i posada en escena · 25% Treball en equip)**, complementada amb la **Rúbrica Oficial del Docent (5 criteris)**:
+L'avaluació es gestiona amb un **formulari únic de CoRubrics** basat en la **Rúbrica Simplificada DUA (4 ítems: 35% Dades històriques i rigor · 25% Història clara i connexió present · 20% Veu, actuació i posada en escena · 20% Treball en equip)**, complementada amb la **Rúbrica Oficial del Docent (5 criteris: 30% Recerca prèvia i rigor històric · 25% Contrast passat–present, patrimoni i valors · 15% Guió en 3 actes i preguntes Quizizz · 15% Representació escènica, veu i atrezzo · 15% Treball cooperatiu)**:
 
-* **50% Heteroavaluació Docent:** Valoració dels 4 ítems (i referent curricular de 5 criteris) sobre el guió, l'assaig i la representació teatral.
+* **50% Heteroavaluació Docent:** Valoració dels sabers històrics (55% entre CE2/CE7/CE8), el guió/Quizizz (15%), la representació (15%) i el treball cooperatiu (15%), observant la fitxa d'investigació (S2), el guió (S4) i l'estrena (S7).
 * **20% Coavaluació de la Representació Teatral (Sessió 7):** Cada espectador avalua un company actor responent els **ítems 1–3** i deixant en blanc l'ítem 4 (*Treball en equip*).
 * **15% Coavaluació Interna d'Equip (Sessió 8):** Valoració dels 4 companys del propi equip **incloent-hi l'ítem 4**.
 * **15% Autoavaluació Individual (Sessió 8):** Reflexió pròpia amb els 4 ítems complets.

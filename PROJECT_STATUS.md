@@ -54,6 +54,9 @@
      - Incorporada la **Rúbrica Simplificada DUA (4 ítems)** a `geografia/avaluacio.md` i a `Projecte Grecs - Romans/Rubrica_Avaluacio_Grecs_Romans.md`, i integrat `<RubricaExport>` a `geologia/avaluacio.md` i `geografia/avaluacio.md`.
   3. **Nou Centre de Web Apps i Recursos (`/recursos/`):**
      - Creada la pàgina [`recursos/index.md`](recursos/index.md) amb doble filtre en viu per Projecte i Tipus de recurs (*Web Apps PDI*, *Banc de Rúbriques CoRubrics*, *Scripts Google Drive*, *Programacions .docx* i *Dossiers DUA*), i simplificat el desplegable superior a `.vitepress/config.mjs` (arquitectura híbrida de 4 accessos).
+  5. **Reequilibri curricular de les rúbriques de Grècia i Roma (Opció 1):**
+     - Actualitzades la **Rúbrica Simplificada DUA (35% / 25% / 20% / 20%)** —60% de pes històric global i 75% en la coavaluació de la platea a la S7— i la **Rúbrica Oficial del Docent (30% / 25% / 15% / 15% / 15%)** —55% de sabers històrics purs (CE2/CE7/CE8) i 70% comptant guió en 3 actes i preguntes Quizizz, unificant veu i posada en escena en un criteri DUA-friendly (respectant el pergamí-guia) i incorporant la valoració de la fitxa S2 i el guió S4.
+     - Sincronitzada la font única `.vitepress/theme/rubriquesData.mjs`, regenerats els CSVs de CoRubrics, actualitzats `grecs-romans/avaluacio.md`, `Projecte Grecs - Romans/Rubrica_Avaluacio_Grecs_Romans.md`, `Clonador_SdA_Grecs_Romans_Drive.js`, les dues còpies de `presentacio_projecte_grecs_romans.html`, `sessio-04.md`, `sessio-07.md` i la SdA oficial (`.md` + `.docx`).
 - **Feina completada en sessions anteriors (2026-12-03 i 2026-11-16):**
   - **2026-12-03 · Actualització de la SdA 1 (Geologia) amb la Rúbrica Simplificada DUA per a CoRubrics:** Incorporada la versió traduïda i àgil de 4 ítems a `Projecte medi Geologia/Rubrica_Avaluacio_Geologia.md`, `DOCUMENTACIO_PROJECTE.md`, `geologia/avaluacio.md` i sessions `sessio-07.md` / `sessio-08.md`.
   1. **Publicació i Desplegament CI/CD a GitHub Pages:**
@@ -68,6 +71,7 @@
      - Compilat i verificat amb èxit (`npm run docs:build` en 6.13 s amb 0 errors i 0 enllaços trencats).
 - **Punt exacte on ens hem quedat (Tancament de sessió 2026-12-04):**
   - El portal té integrades, actualitzades i verificades al 100% totes **3 Situacions d'Aprenentatge de Cicle Superior**: **SdA 1 (Geologia)**, **SdA 2 (Geografia)** i **SdA 3 (Grècia i Roma: Clàssics a Escena)**, juntament amb el **Centre de Recursos (`/recursos/`)** i l'exportació directa a CoRubrics (TSV + CSV), publicat a GitHub Pages ([https://elcordones.github.io/projectes-medi/](https://elcordones.github.io/projectes-medi/)).
+  - S'ha aplicat el reequilibri curricular (Opció 1) a les rúbriques de **Grècia i Roma** (60% de pes històric a la DUA i 55% pur / 70% amb guió i Quizizz a l'Oficial), amb CSVs, `.docx` i `npm run docs:build` verificats sense errors en local (pujat i desplegat a GitHub Pages).
   - S'ha creat la primera versió de l'script automatitzador de Google Apps Script (`Clonador_SdA_Drive.js`) i la guia de relleu docent a `geografia/kit-substitucio.md`.
   - **Prioritat immediata per a la següent sessió:** **Acabar de perfilar l'script per desar a Google Drive** (personalització de noms de centre, compartició automàtica per correu amb l'equip de cicle/direcció i possible clonador universal extrapolable també a Geologia i Història).
 

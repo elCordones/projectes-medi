@@ -312,7 +312,7 @@ const doc = new Document({
         bullet('Altes capacitats', 'Riquesa de didascàlies, ampliació sobre Empúries/Tàrraco i disseny de preguntes inferencials per al Quizizz.'),
 
         h1('10. Avaluació Triangular 360° (CoRubrics) i Matriu d\'Equips'),
-        p('Ponderació a CoRubrics: 50% Heteroavaluació Docent + 20% Coavaluació Teatre Públic (S7, ítems 1–3) + 15% Coavaluació Interna d\'Equip (S8, ítems 1–4) + 15% Autoavaluació (S8, ítems 1–4). Evidències complementàries: Passaport de l\'Espectador Actiu i Gran Quizizz Clàssic.'),
+        p('Ponderació a CoRubrics: 50% Heteroavaluació Docent (valorant fitxa S2, guió S4 i estrena S7) + 20% Coavaluació Teatre Públic (S7, ítems 1–3) + 15% Coavaluació Interna d\'Equip (S8, ítems 1–4) + 15% Autoavaluació (S8, ítems 1–4). Rúbrica DUA: 35% Dades històriques i rigor · 25% Història clara i connexió present · 20% Veu, actuació i posada en escena · 20% Treball en equip. Rúbrica Oficial del Docent: 30% Recerca i rigor històric · 25% Contrast passat–present, patrimoni i valors · 15% Guió en 3 actes i Quizizz · 15% Representació, veu i atrezzo · 15% Treball cooperatiu. Evidències complementàries: Passaport de l\'Espectador Actiu i Gran Quizizz Clàssic.'),
         makeTable(
           ['Bloc / Equip', '1–4 Personatges Històrics', '5 Narrador/a (Connexió Present)'],
           [

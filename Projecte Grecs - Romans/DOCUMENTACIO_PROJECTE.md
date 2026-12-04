@@ -18,7 +18,7 @@ Tots els materials del projecte han estat dissenyats seguint la metodologia coop
 | **Guió Unificat del Projecte** | [`Proposta_Guio_Grecs_Romans.md`](Proposta_Guio_Grecs_Romans.md) | **Document únic combinat:** Conté les taules d'inscripció d'alumnes i rols (gestió d'aula), la distribució dels 5 blocs temàtics (i el 6è opcional), les preguntes clau de recerca, webs fiables en català, pautes d'interpretació dramàtica i la missió del Kahoot/Quizizz. |
 | **Dossiers d'Informació per Grups** | [`Dossiers_Grups/`](Dossiers_Grups) | **Banc de textos DUA per equips:** Subcarpeta amb els 5 dossiers individuals per equip (un per tema). Es poden lliurar impresos per separat o enganxar en 5 pestanyes d'un sol Google Docs de consulta per a la classe. |
 | **Model i Plantilla de Guió** | [`Model_i_Plantilla_Guio_Teatral.md`](Model_i_Plantilla_Guio_Teatral.md) | Document que conté un model complet d'exemple (escena sobre política i ciutadania) i la **plantilla oficial d'escriptura teatral** que cada equip farà servir per redactar la seva obra de 3 actes. |
-| **Rúbrica, CoRubrics i Passaport** | [`Rubrica_Avaluacio_Grecs_Romans.md`](Rubrica_Avaluacio_Grecs_Romans.md) | Rúbrica simplificada DUA (4 ítems) + rúbrica docent oficial (5 criteris) adaptades a CoRubrics, protocol d'avaluació 360°, model del **Passaport de l'Espectador Actiu** i graella docent per recopilar les preguntes del test. |
+| **Rúbrica, CoRubrics i Passaport** | [`Rubrica_Avaluacio_Grecs_Romans.md`](Rubrica_Avaluacio_Grecs_Romans.md) | Rúbrica simplificada DUA (4 ítems: 35% dades històriques, 25% connexió present, 20% representació, 20% equip) + rúbrica docent oficial (5 criteris: 30% recerca/rigor, 25% passat–present/patrimoni, 15% guió/Quizizz, 15% representació, 15% equip) adaptades a CoRubrics, protocol d'avaluació 360°, model del **Passaport de l'Espectador Actiu** i graella docent per recopilar les preguntes del test. |
 | **Registre d'Estat del Projecte** | [`PROJECT_STATUS.md`](PROJECT_STATUS.md) | Document de continuïtat docent i registre d'especificacions tècniques per al seguiment del projecte entre cursos o sessions. |
 
 ---
@@ -90,10 +90,10 @@ Aquest projecte utilitza el mateix model d'avaluació 360° triangular que el pr
 
 #### A. Avaluació Triangular 360° amb CoRubrics (Google Sheets)
 Es fa servir el complement **CoRubrics** mitjançant un únic formulari amb 4 mirades:
-1. **Coavaluació de la Representació Teatral (Públic -> Actors - 20%):** Mentre un equip actua, cada alumne del públic té assignat avaluar un company de l'equip actor mitjançant el formulari digital (~4 o 5 valoracions creuades per infant).
-2. **Coavaluació Interna d'Equip (Treball Cooperatiu - 15%):** Cada alumne valora el compromís, l'ajuda mútua i el respecte dels membres del seu propi grup durant els assajos i la redacció del guió.
+1. **Coavaluació de la Representació Teatral (Públic -> Actors - 20%):** Mentre un equip actua, cada alumne del públic té assignat avaluar un company de l'equip actor mitjançant el formulari digital (~4 o 5 valoracions creuades per infant), responent els ítems 1–3 (75% història/connexió present i 25% representació) i deixant en blanc l'ítem 4.
+2. **Coavaluació Interna d'Equip (Treball Cooperatiu - 15%):** Cada alumne valora el compromís, l'ajuda mútua i el respecte dels membres del seu propi grup durant la recerca, la redacció del guió i els assajos.
 3. **Autoavaluació Individual (15%):** Reflexió crítica sobre el propi esforç, aprenentatge i superació personal.
-4. **Heteroavaluació Docent (50%):** Valoració professional del mestre/a segons la rúbrica oficial.
+4. **Heteroavaluació Docent (50%):** Valoració professional del mestre/a sobre la fitxa d'investigació (S2), el guió i preguntes Quizizz (S4) i la representació (S7) segons la rúbrica oficial reequilibrada.
 
 #### B. El Passaport de l'Espectador Actiu
 * Mentre miren les obres dels altres 4 equips, els alumnes completen a mà el seu **Passaport de l'Espectador Actiu** (recollint qui eren els personatges, quin conflicte històric tenien i una curiositat que han après).

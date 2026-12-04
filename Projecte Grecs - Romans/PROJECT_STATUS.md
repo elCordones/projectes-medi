@@ -42,6 +42,7 @@ Projecte Grecs - Romans/
   - [x] **Programació Oficial SdA en 12 seccions (Markdown + Word `.docx`):** Creades [`SdA_Projecte_Grecs_Romans.md`](SdA_Projecte_Grecs_Romans.md) i [`5è i 6è SdA Grecs i Romans.docx`](5è%20i%206è%20SdA%20Grecs%20i%20Romans.docx) (més la còpia al portal a [`../public/recursos/grecs-romans/SdA_Grecs_Romans_Oficial.docx`](../public/recursos/grecs-romans/SdA_Grecs_Romans_Oficial.docx)).
   - [x] **Web App PDI S1 i Scripts de Google Docs/Drive:** Creats [`presentacio_projecte_grecs_romans.html`](presentacio_projecte_grecs_romans.html), [`Generador_Guio_Teatral_Docs.js`](Generador_Guio_Teatral_Docs.js) i [`../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js`](../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js).
   - [x] **Integració Completa al Portal Web (`/grecs-romans/`):** Creades les 7 pàgines troncals i les 8 sessions `S1–S8` amb plànols `.classroom-grid` teatrals, activat `.theme-historia` a la barra ràpida, portada [`../index.md`](../index.md) i centre [`../recursos/index.md`](../recursos/index.md).
+  - [x] **Reequilibri curricular de les rúbriques (Opció 1 · 2026-12-04):** Augmentat el pes dels continguts històrics de Medi al **60% a la Rúbrica Simplificada DUA (35% / 25% / 20% / 20%)** i al **55% pur / 70% amb guió i Quizizz a la Rúbrica Oficial del Docent (30% / 25% / 15% / 15% / 15%)**, unificant veu i posada en escena en un criteri DUA-friendly i integrant l'avaluació de la fitxa S2 i el guió S4; regenerats els CSVs de CoRubrics i el Word `.docx`.
   - [x] Incorporació de la **Rúbrica Simplificada DUA (4 ítems)** per a dramatitzacions teatrals a [`Rubrica_Avaluacio_Grecs_Romans.md`](Rubrica_Avaluacio_Grecs_Romans.md) i exportació directa (TSV + CSV) al hub [`../recursos/index.md`](../recursos/index.md) (2026-12-04).
   - [x] Diagnosi pedagògica del projecte original en Word en comparació amb els models de Geologia i Geografia.
   - [x] Adaptació a l'estructura de **5 equips de 5 alumnes** i aplicació de la **Regla del 4 + 1 Dramàtica** (4 personatges històrics + 1 Narrador/a de reflexió ciutadana).
@@ -56,6 +57,7 @@ Projecte Grecs - Romans/
     - Graella per recollir les 2-3 preguntes test de cada grup per al Kahoot / Quizizz final.
 - **Punt exacte on ens hem quedat (2026-12-04):**
   - La **SdA 3 · Grècia i Roma: Clàssics a Escena** disposa de tota la documentació oficial (`.md` + `.docx`), Web App PDI de la Sessió 1, scripts de Google Docs i Drive, i està **integrada al 100% al Portal Medi · SdA Hub** ([`../grecs-romans/index.md`](../grecs-romans/index.md)).
+  - Les rúbriques **Simplificada DUA (60% contingut històric)** i **Oficial del Docent (55% sabers històrics + 15% guió/Quizizz)** han estat reequilibrades (Opció 1) i sincronitzades al portal, CSVs de CoRubrics, clonador Drive, presentació PDI i SdA `.docx`.
 
 ---
 
