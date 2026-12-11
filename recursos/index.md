@@ -36,6 +36,7 @@ const items = [
   { sda: 'historia', type: 'script' },
   { sda: 'historia', type: 'script' },
   { sda: 'historia', type: 'script' },
+  { sda: 'historia', type: 'script' },
   { sda: 'geologia', type: 'docx' },
   { sda: 'geografia', type: 'docx' },
   { sda: 'historia', type: 'docx' },
@@ -262,6 +263,13 @@ Cada projecte disposa de dues versions preparades per a la pestanya `Rúbrica` d
     <div>
       <strong>Apps Script: Plantilla Guió Teatral · Grecs i Romans (.js)</strong>
       <small>Genera a Google Docs la plantilla maquetada en 3 actes amb taula de preguntes Quizizz</small>
+    </div>
+  </a>
+  <a v-show="matches('historia', ['script'])" class="resource-card" :href="$withBase('/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js')" download="Generador_Dossiers_Equips_Docs.js">
+    <span class="resource-icon">📖</span>
+    <div>
+      <strong>Apps Script: Taules d'Equips i Dossiers DUA · Grecs i Romans (.js)</strong>
+      <small>Genera a Google Docs les 5 taules d'assignació, el dossier mestre i els 5 dossiers individuals</small>
     </div>
   </a>
 </div>

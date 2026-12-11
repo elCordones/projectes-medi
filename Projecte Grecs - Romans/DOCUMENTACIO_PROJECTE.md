@@ -15,6 +15,8 @@ Tots els materials del projecte han estat dissenyats seguint la metodologia coop
 | **Programació Oficial SdA** | [`SdA_Projecte_Grecs_Romans.md`](SdA_Projecte_Grecs_Romans.md) / [`5è i 6è SdA Grecs i Romans.docx`](5è%20i%206è%20SdA%20Grecs%20i%20Romans.docx) | **Document oficial de la SdA:** Programació competencial en 12 seccions (Decret 175/2022 i Decret 480/2024) amb CE7 i CE8, 8 sessions 5E teatrals, 6 vectors, DUA/NESE i avaluació 360°. Disponible en Markdown i Word (.docx). |
 | **Presentació Interactiva PDI** | [`presentacio_projecte_grecs_romans.html`](presentacio_projecte_grecs_romans.html) | Web App autònoma en HTML5/SVG (10 diapositives) per projectar a la PDI a la Sessió 1: repte teatral, Empúries/Tàrraco, Regla 4+1, 3 actes, atrezzo sostenible i avaluació 360°. |
 | **Generador Guió a Google Docs** | [`Generador_Guio_Teatral_Docs.js`](Generador_Guio_Teatral_Docs.js) | Script de Google Apps Script per crear en 1 clic a `script.new` la plantilla maquetada del Guió Teatral en 3 actes a Google Docs (amb taula de preguntes Quizizz). |
+| **Generador Taules i Dossiers DUA** | [`../public/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js`](../public/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js) | Script de Google Apps Script per crear en 1 clic a `script.new` les 5 taules d'assignació d'equips, el dossier complet amb índex lateral i els 5 dossiers DUA individuals. |
+| **Clonador Integral a Google Drive** | [`../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js`](../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js) | Script automatitzador integral: crea tota l'estructura de carpetes a Drive, taules d'equips, dossiers DUA, els 5 guions personalitzats per equip, rúbrica CoRubrics, Passaport i guia de substituts. |
 | **Guió Unificat del Projecte** | [`Proposta_Guio_Grecs_Romans.md`](Proposta_Guio_Grecs_Romans.md) | **Document únic combinat:** Conté les taules d'inscripció d'alumnes i rols (gestió d'aula), la distribució dels 5 blocs temàtics (i el 6è opcional), les preguntes clau de recerca, webs fiables en català, pautes d'interpretació dramàtica i la missió del Kahoot/Quizizz. |
 | **Dossiers d'Informació per Grups** | [`Dossiers_Grups/`](Dossiers_Grups) | **Banc de textos DUA per equips:** Subcarpeta amb els 5 dossiers individuals per equip (un per tema). Es poden lliurar impresos per separat o enganxar en 5 pestanyes d'un sol Google Docs de consulta per a la classe. |
 | **Model i Plantilla de Guió** | [`Model_i_Plantilla_Guio_Teatral.md`](Model_i_Plantilla_Guio_Teatral.md) | Document que conté un model complet d'exemple (escena sobre política i ciutadania) i la **plantilla oficial d'escriptura teatral** que cada equip farà servir per redactar la seva obra de 3 actes. |
@@ -48,18 +50,11 @@ Aquest projecte treballa el bloc curricular de les **Societats en el Temps** a C
 
 ---
 
-### 3. Com gestionar el Dossier DUA a Google Drive? (Pestanyes de Document)
+### 3. Com gestionar el Dossier DUA a Google Drive? (Generació Automàtica o Pestanyes)
 
-Per facilitar que cada equip accedeixi de manera neta i sense distraccions només a la seva informació:
-1. Creeu un únic document a Google Docs titulat: `Dossier de Consulta: Grecs i Romans - Cicle Superior`.
-2. A la barra lateral esquerra de Google Docs, activeu la icona de **Pestanyes (Document Tabs)** i creeu-ne 5:
-   * 🏛️ **Pestanya 1:** Grup 1 - Política i Poder
-   * 🏺 **Pestanya 2:** Grup 2 - Vida i Creences
-   * ⛵ **Pestanya 3:** Grup 3 - Comerç i Vies
-   * 🎭 **Pestanya 4:** Grup 4 - Art i Teatre
-   * 🏟️ **Pestanya 5:** Grup 5 - Esport i Oci
-3. Copieu i enganxeu a cada pestanya el text corresponent des dels fitxers de la carpeta [`Dossiers_Grups/`](file:///C:/Users/dcordone/Desktop/AGY/PROJECTES%20MEDI/Projecte%20Grecs%20-%20Romans/Dossiers_Grups).
-4. Compartiu l'enllaç general amb la classe o feu clic dret sobre la pestanya d'un equip > *«Copia l'enllaç a la pestanya»* per donar a cada grup el seu accés directe.
+Per evitar haver de copiar i enganxar manualment els textos a Google Docs:
+* **Opció Automàtica (Recomanada · 1 clic):** Executeu [`Generador_Dossiers_Equips_Docs.js`](../public/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js) (o el [`Clonador_SdA_Grecs_Romans_Drive.js`](../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js)) a `script.new`. En 10 segons crea automàticament les **Taules d'Assignació d'Equips i Preguntes Clau**, el **Dossier Complet** (navegable per índex lateral) i els **5 Dossiers individuals** llestos per a Google Classroom.
+* **Opció Manual per Pestanyes (Document Tabs):** Si preferiu muntar un únic document amb pestanyes natives a Google Docs, creeu 5 pestanyes (`Grup 1` a `Grup 5`) i copieu-hi el contingut de [`Dossiers_Grups/`](Dossiers_Grups).
 
 ---
 

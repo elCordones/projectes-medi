@@ -4,6 +4,13 @@
 <span class="pe-badge pe-badge-dua">5 Pestanyes de Google Docs</span>
 <span class="pe-badge pe-badge-curric">Empúries · Tàrraco · Via Augusta</span>
 
+::: tip ⚡ Generador Automàtic a Google Docs (1 Clic · Sense feina manual!)
+No cal copiar ni maquetar aquestes taules ni els dossiers a mà:
+* <a :href="$withBase('/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js')" download="Generador_Dossiers_Equips_Docs.js"><strong>Descarrega Generador_Dossiers_Equips_Docs.js</strong></a> i executa'l a **[script.new](https://script.new)**.
+* En 10 segons crea a Google Drive: **1)** `00_Taules_Assignacio_Equips_i_Preguntes_Clau.gdoc` (les 5 taules llestes per posar noms), **2)** `Dossier_DUA_Complet_5_Equips.gdoc` (un sol document amb índex lateral navigable per saltar entre els 5 blocs/pestanyes) i **3)** **5 Dossiers DUA individuals** (`Grup 1` a `Grup 5`) llestos per repartir a Classroom.
+* També pots executar el <a :href="$withBase('/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js')" download="Clonador_SdA_Grecs_Romans_Drive.js"><strong>Clonador Integral a Drive (.js)</strong></a> que genera **tota** la carpeta del projecte, inclosos aquests dossiers i els 5 guions teatrals ja personalitzats amb els personatges de cada equip.
+:::
+
 ---
 
 ## 📋 1. Taules d'Assignació d'Equips i Preguntes Clau

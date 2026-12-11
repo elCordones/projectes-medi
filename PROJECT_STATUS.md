@@ -37,10 +37,14 @@
 
 ---
 
-## 2. Estat Actual i Punt de Control (Checkpoint: 2026-12-04)
+## 2. Estat Actual i Punt de Control (Checkpoint: 2026-12-10)
 
 - **Estat general:** **Portal VitePress en línia a GitHub Pages (100% operatiu), amb les 3 SdA de Cicle Superior completament integrades (SdA 1 Geologia, SdA 2 Geografia i SdA 3 Grècia i Roma), nou Centre de Recursos (`/recursos/`) amb filtres en viu i sistema unificat d'exportació a CoRubrics (TSV + CSV).**
-- **Feina completada en la sessió d'avui (2026-12-04):**
+- **Feina completada en la sessió d'avui (2026-12-10):**
+  - **Generador automàtic de Taules d'Equips i Dossiers DUA per a Grècia i Roma (`Generador_Dossiers_Equips_Docs.js`):** Creat el nou script de Google Apps Script a `public/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js` que genera en 1 clic a Google Docs: `00_Taules_Assignacio_Equips_i_Preguntes_Clau`, `Dossier_DUA_Complet_5_Equips` (amb índex lateral navigable) i els 5 dossiers individuals (`Grup 1` a `Grup 5`).
+  - **Actualització de `Clonador_SdA_Grecs_Romans_Drive.js`:** Ara omple automàticament la carpeta `02_Dossiers_DUA_Alumnat` amb les taules i dossiers DUA i personalitza els 5 guions teatrals (`03_Guions_Teatrals_Equips`) amb els personatges exactes de cada equip.
+  - **Integració al portal:** Afegits els accessos i instruccions a `grecs-romans/dossiers.md`, `grecs-romans/kit-substitucio.md` i `recursos/index.md`.
+- **Feina completada en la sessió anterior (2026-12-04):**
   4. **Integració al 100% de la SdA 3 · Grècia i Roma: Clàssics a Escena (`grecs-romans/`):**
      - Redactada la programació oficial en 12 seccions ([`Projecte Grecs - Romans/SdA_Projecte_Grecs_Romans.md`](Projecte%20Grecs%20-%20Romans/SdA_Projecte_Grecs_Romans.md)) i generat el Word oficial [`SdA_Grecs_Romans_Oficial.docx`](public/recursos/grecs-romans/SdA_Grecs_Romans_Oficial.docx) / `5è i 6è SdA Grecs i Romans.docx` via `scripts/generar-sda-grecs-romans-docx.mjs`.
      - Desenvolupats els recursos propis teatrals a `public/recursos/grecs-romans/`: la presentació interactiva PDI de la S1 (`presentacio_projecte_grecs_romans.html`), `Generador_Guio_Teatral_Docs.js` (plantilla de guió en 3 actes a Google Docs) i `Clonador_SdA_Grecs_Romans_Drive.js`.
@@ -69,8 +73,9 @@
      - Dissenyat i implementat el **Kit de Continuïtat Docent, Traspàs a Google Drive i Guia per a Mestres Substituts** amb la guia d'urgència («Què faig avui a l'aula?») i l'script automatitzador `public/recursos/geografia/Clonador_SdA_Drive.js` per crear en 1 sol clic a [script.new](https://script.new) tota l'estructura organitzativa a Google Drive.
      - Actualitzada la navegació ràpida de píndoles a `.vitepress/theme/index.js` amb el tema cartogràfic `.theme-geografia`, sidebar a `config.mjs` i portada `index.md`.
      - Compilat i verificat amb èxit (`npm run docs:build` en 6.13 s amb 0 errors i 0 enllaços trencats).
-- **Punt exacte on ens hem quedat (Tancament de sessió 2026-12-04):**
-  - El portal té integrades, actualitzades i verificades al 100% totes **3 Situacions d'Aprenentatge de Cicle Superior**: **SdA 1 (Geologia)**, **SdA 2 (Geografia)** i **SdA 3 (Grècia i Roma: Clàssics a Escena)**, juntament amb el **Centre de Recursos (`/recursos/`)** i l'exportació directa a CoRubrics (TSV + CSV), publicat a GitHub Pages ([https://elcordones.github.io/projectes-medi/](https://elcordones.github.io/projectes-medi/)).
+- **Punt exacte on ens hem quedat (Tancament de sessió 2026-12-11):**
+  - Totes **3 Situacions d'Aprenentatge de Cicle Superior** (**SdA 1 Geologia**, **SdA 2 Geografia** i **SdA 3 Grècia i Roma**) estan integrades i verificades al portal VitePress (`npm run docs:build` sense errors).
+  - A **Grècia i Roma** s'ha completat l'automatització 1-clic a Google Docs/Drive amb [`Generador_Dossiers_Equips_Docs.js`](public/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js) i l'actualització de [`Clonador_SdA_Grecs_Romans_Drive.js`](public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js) (taules d'assignació, dossier complet, 5 dossiers individuals i 5 guions personalitzats per equip).
   - S'ha aplicat el reequilibri curricular (Opció 1) a les rúbriques de **Grècia i Roma** (60% de pes històric a la DUA i 55% pur / 70% amb guió i Quizizz a l'Oficial), amb CSVs, `.docx` i `npm run docs:build` verificats sense errors en local (pujat i desplegat a GitHub Pages).
   - S'ha creat la primera versió de l'script automatitzador de Google Apps Script (`Clonador_SdA_Drive.js`) i la guia de relleu docent a `geografia/kit-substitucio.md`.
   - **Prioritat immediata per a la següent sessió:** **Acabar de perfilar l'script per desar a Google Drive** (personalització de noms de centre, compartició automàtica per correu amb l'equip de cicle/direcció i possible clonador universal extrapolable també a Geologia i Història).

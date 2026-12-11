@@ -69,7 +69,9 @@ Tot el projecte és plenament operable en analògic: els equips llegeixen els do
 ├── 📁 01_Programacio_Oficial_SdA
 │   └── 📘 Resum Programació Oficial SdA - Grecs i Romans.gdoc
 ├── 📁 02_Dossiers_DUA_Alumnat
-│   └── (Espai preparat per al Dossier DUA en 5 pestanyes de Google Docs)
+│   ├── 📋 00_Taules_Assignacio_Equips_i_Preguntes_Clau.gdoc
+│   ├── 📖 Dossier_DUA_Complet_5_Equips.gdoc
+│   └── 📖 Dossier DUA — Grup 1..5 (5 documents individuals per a Classroom).gdoc
 ├── 📁 03_Guions_Teatrals_Equips
 │   ├── 🎭 Guió Teatral — Grup 1 · Política, Ciutadania i Poder.gdoc
 │   ├── 🎭 Guió Teatral — Grup 2 · Vida Quotidiana, Família i Creences.gdoc
@@ -101,6 +103,13 @@ Tot el projecte és plenament operable en analògic: els equips llegeixen els do
     <div>
       <strong>Generador de Plantilla Guió Teatral (.js)</strong>
       <small>Script lleuger per crear una plantilla individual de guió en 3 actes a Google Docs</small>
+    </div>
+  </a>
+  <a class="resource-card" :href="$withBase('/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js')" download="Generador_Dossiers_Equips_Docs.js">
+    <span class="resource-icon">📖</span>
+    <div>
+      <strong>Generador de Taules d'Equips i Dossiers DUA (.js)</strong>
+      <small>Crea en 1 clic les 5 taules d'assignació + el dossier mestre + els 5 dossiers individuals a Google Docs</small>
     </div>
   </a>
 </div>

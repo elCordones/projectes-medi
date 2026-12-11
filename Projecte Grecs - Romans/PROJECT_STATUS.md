@@ -36,9 +36,10 @@ Projecte Grecs - Romans/
 
 ---
 
-## 3. Estat Actual i Punt de Control (Sessió: 2026-12-04)
-- **Estat general:** **Completat, programat oficialment (SdA + Word `.docx`) i integrat al 100% dins del Portal Web VitePress (`/grecs-romans/`) mantenint la idiosincràsia teatral (S5 atrezzo i lectura dramatitzada + representació en 3 actes).**
+## 3. Estat Actual i Punt de Control (Sessió: 2026-12-11)
+- **Estat general:** **Completat, programat oficialment (SdA + Word `.docx`), automatitzat per a Google Drive/Docs en 1 clic i integrat al 100% dins del Portal Web VitePress (`/grecs-romans/`).**
 - **Tasques completades recentment:**
+  - [x] **Generador automàtic de Taules d'Equips i Dossiers DUA (2026-12-10/11):** Creat [`../public/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js`](../public/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js) i actualitzat [`../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js`](../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js) per generar en 1 clic a Google Docs les 5 taules d'assignació d'equips, el dossier complet navigable, els 5 dossiers individuals per grup i els 5 guions teatrals ja personalitzats amb els personatges de cada equip.
   - [x] **Programació Oficial SdA en 12 seccions (Markdown + Word `.docx`):** Creades [`SdA_Projecte_Grecs_Romans.md`](SdA_Projecte_Grecs_Romans.md) i [`5è i 6è SdA Grecs i Romans.docx`](5è%20i%206è%20SdA%20Grecs%20i%20Romans.docx) (més la còpia al portal a [`../public/recursos/grecs-romans/SdA_Grecs_Romans_Oficial.docx`](../public/recursos/grecs-romans/SdA_Grecs_Romans_Oficial.docx)).
   - [x] **Web App PDI S1 i Scripts de Google Docs/Drive:** Creats [`presentacio_projecte_grecs_romans.html`](presentacio_projecte_grecs_romans.html), [`Generador_Guio_Teatral_Docs.js`](Generador_Guio_Teatral_Docs.js) i [`../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js`](../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js).
   - [x] **Integració Completa al Portal Web (`/grecs-romans/`):** Creades les 7 pàgines troncals i les 8 sessions `S1–S8` amb plànols `.classroom-grid` teatrals, activat `.theme-historia` a la barra ràpida, portada [`../index.md`](../index.md) i centre [`../recursos/index.md`](../recursos/index.md).
@@ -55,8 +56,8 @@ Projecte Grecs - Romans/
     - Protocol d'avaluació triangular 360° (50% docent, 20% teatre públic, 15% equip, 15% auto).
     - Disseny del Passaport de l'Espectador Actiu per garantir l'atenció de la classe durant les obres.
     - Graella per recollir les 2-3 preguntes test de cada grup per al Kahoot / Quizizz final.
-- **Punt exacte on ens hem quedat (2026-12-04):**
-  - La **SdA 3 · Grècia i Roma: Clàssics a Escena** disposa de tota la documentació oficial (`.md` + `.docx`), Web App PDI de la Sessió 1, scripts de Google Docs i Drive, i està **integrada al 100% al Portal Medi · SdA Hub** ([`../grecs-romans/index.md`](../grecs-romans/index.md)).
+- **Punt exacte on ens hem quedat (2026-12-11):**
+  - La **SdA 3 · Grècia i Roma: Clàssics a Escena** disposa de tota la documentació oficial (`.md` + `.docx`), Web App PDI de la Sessió 1, generadors 1-clic per a Google Docs/Drive (inclosos els 5 dossiers DUA, taules d'equips i 5 guions personalitzats) i integració al 100% al Portal Medi · SdA Hub ([`../grecs-romans/index.md`](../grecs-romans/index.md)).
   - Les rúbriques **Simplificada DUA (60% contingut històric)** i **Oficial del Docent (55% sabers històrics + 15% guió/Quizizz)** han estat reequilibrades (Opció 1) i sincronitzades al portal, CSVs de CoRubrics, clonador Drive, presentació PDI i SdA `.docx`.
 
 ---
@@ -64,6 +65,5 @@ Projecte Grecs - Romans/
 ## 4. Full de Ruta d'Implementació (Propers passos a Google Drive / Aula)
 - **Tasques preparatòries per a l'aplicació a l'aula:**
   - [ ] **Configurar CoRubrics a Google Drive:** Obrir un full de càlcul nou, activar l'extensió CoRubrics, enganxar la taula de [`Rubrica_Avaluacio_Grecs_Romans.md`](Rubrica_Avaluacio_Grecs_Romans.md) i generar el formulari per a la classe.
-  - [ ] **Configurar el Dossier a Google Docs amb pestanyes:** Crear un document a Google Docs, activar les 5 pestanyes i enganxar els 5 fitxers de [`Dossiers_Grups/`](Dossiers_Grups/) per compartir un únic enllaç amb l'alumnat.
-  - [ ] **Distribuir la plantilla de guió teatral:** Crear còpies de la plantilla de [`Model_i_Plantilla_Guio_Teatral.md`](Model_i_Plantilla_Guio_Teatral.md) a Google Classroom o imprimir-la per a cada equip.
+  - [x] **Automatitzar els Dossiers DUA i les plantilles de guió per equip a Google Docs:** Implementat en 1 clic via [`Generador_Dossiers_Equips_Docs.js`](../public/recursos/grecs-romans/Generador_Dossiers_Equips_Docs.js) i [`Clonador_SdA_Grecs_Romans_Drive.js`](../public/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js).
   - [ ] **Recollir les preguntes test a la Sessió 4:** Crear el qüestionari digital a Quizizz o Kahoot amb les preguntes dels 5 grups per jugar a la Sessió 8 com a cloenda del projecte.
