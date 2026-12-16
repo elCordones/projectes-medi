@@ -15,6 +15,8 @@ export default defineConfig({
     'README.md',
     'PROJECT_STATUS.md',
     'GEMINI.md',
+    'docs/**',
+    '_privada/**',
     'scripts/**',
     'Currículum Medi/**',
     'Projecte medi Geologia/**',
@@ -30,7 +32,13 @@ export default defineConfig({
     ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
     ['meta', { name: 'apple-mobile-web-app-title', content: 'Portal Medi' }],
     ['meta', { name: 'application-name', content: 'Portal Medi' }],
-    ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }]
+    ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:title', content: 'Portal Medi · SdA Hub | Coneixement del Medi (Decret 175/2022)' }],
+    ['meta', { property: 'og:description', content: 'Portal docent de Projectes i Situacions d\'Aprenentatge de Coneixement del Medi per a Cicle Superior (5è i 6è de Primària) amb dossiers DUA, sessions 5E, exportació CoRubrics 1-clic i clonadors de Google Drive.' }],
+    ['meta', { property: 'og:url', content: 'https://elcordones.github.io/projectes-medi/' }],
+    ['meta', { property: 'og:image', content: 'https://elcordones.github.io/projectes-medi/docs/screenshots/home-light.png' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }]
   ],
 
   themeConfig: {
