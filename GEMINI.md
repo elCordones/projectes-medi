@@ -32,10 +32,26 @@ Quan es demani crear, adaptar o reescriure una Situació d'Aprenentatge (SdA) pe
 
 ---
 
-## 🛠️ 3. Sortida Dual Obligatòria (Markdown + Word .docx)
-Per a qualsevol SdA generada o actualitzada:
-1. **Fitxer Markdown:** `SdA_Projecte_[Nom].md` a la carpeta del projecte.
-2. **Fitxer Word (.docx):** Generar o actualitzar el document `.docx` mitjançant Node.js (`docx` library) amb capçalera oficial del Departament, estils corporatius jeràrquics i taules ombrejades d'alt contrast.
-3. **Sincronització Documental:**
-   - Actualitzar la taula de recursos a `DOCUMENTACIO_PROJECTE.md`.
-   - Registrar la fita a `PROJECT_STATUS.md` garantint la continuïtat de context segons el skill `documentacio-projectes`.
+## 🛠️ 3. Sortida Triple Obligatòria (Web + Word `.docx` + Kit Autònom Google Drive)
+Per a qualsevol SdA generada o actualitzada (actuals i futures):
+1. **Portal Web (VitePress / Markdown):** Pàgines troncals, sessions `S1–S8` i la pàgina obligatòria `kit-substitucio.md` amb la Guia Ràpida d'Urgència per a substituts i descàrrega del clonador.
+2. **Fitxer Word (.docx):** Generar o actualitzar el document `SdA_Projecte_[Nom].docx` mitjançant Node.js (`docx` library) amb capçalera oficial del Departament, estils corporatius jeràrquics i taules ombrejades d'alt contrast.
+3. **Clonador Autònom a Google Drive (`Clonador_SdA_[Nom]_Drive.js`):**
+   - Ha de garantir que la SdA quedi **100 % autosuficient** dins la Unitat Compartida del centre (`Projectes Medi`), **sense dependre de cap URL externa** si en el futur no es vol compartir el portal públic.
+   - Utilitzar el motor mestre reusable [`scripts/plantilles/motor-clonador-drive.js`](scripts/plantilles/motor-clonador-drive.js) i el generador [`scripts/generar-clonador-drive.mjs`](scripts/generar-clonador-drive.mjs).
+   - **Capçalera `CONFIG` estàndard** (sense llista de correus editors, ja que la carpeta viu a la Unitat Compartida del claustre):
+     - `NOM_ESCOLA`: Nom del centre educatiu.
+     - `CURS`: Curs escolar (ex. `"2026-2027"`).
+     - `CARPETA_DESTI_ID`: Opcional; ID de la carpeta `Projectes Medi` dins la Unitat Compartida (si es deixa buit, es crea a l'arrel de Drive).
+     - `INCLOURE_ENLLAC_PORTAL`: Per defecte `false` (mode centre 100 % autònom).
+   - **Estructura estàndard de 6 carpetes + guia a l'arrel:**
+     - `00_LLEGEIX-ME_Guia_Urgencia_Mestre_Substitut` (còpia a l'arrel per a accés immediat)
+     - `01_Programacio_Oficial_SdA` (programació oficial en 12 seccions)
+     - `02_Guia_Docent_Sessions_S1-S8` (detall pas a pas de les 8 sessions)
+     - `03_Dossiers_DUA_Alumnat` (taules d'assignació + dossier mestre + 5 dossiers individuals)
+     - `04_Plantilles_Equips` (Slides, guions teatrals o plantilla específica de cada SdA)
+     - `05_Avaluacio_CoRubrics_i_Passaport` (full CoRubrics + Passaport imprimible)
+     - `06_Kit_Substitucio_i_Offline` (guia de substituts i instruccions per a HTML locals/offline)
+4. **Sincronització Documental:**
+   - Actualitzar la taula de recursos a `recursos/index.md` (i `DOCUMENTACIO_PROJECTE.md` si escau).
+   - Registrar la fita a `_privada/PROJECT_STATUS.md` garantint la continuïtat de context segons el skill `documentacio-projectes`.

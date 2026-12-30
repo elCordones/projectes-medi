@@ -63,27 +63,26 @@ Tot el projecte és plenament operable en analògic: els equips llegeixen els do
 
 <a :href="$withBase('/recursos/grecs-romans/Clonador_SdA_Grecs_Romans_Drive.js')" download="Clonador_SdA_Grecs_Romans_Drive.js" class="rubrica-btn rubrica-btn-csv">📥 Descarregar Clonador Drive (.js)</a>
 
-### 📂 Estructura resultant a Google Drive:
+### 📂 Estructura resultant a Google Drive (Motor Autònom):
 ```txt
-🏛️ [ESCOLA] Projecte Medi - Grecs i Romans (5è i 6è)
+🏛️ [ESCOLA] SdA 3 - Grecs i Romans: Clàssics a Escena (5è i 6è)
+├── 📄 00_LLEGEIX-ME_Guia_Urgencia_Mestre_Substitut.gdoc
 ├── 📁 01_Programacio_Oficial_SdA
-│   └── 📘 Resum Programació Oficial SdA - Grecs i Romans.gdoc
-├── 📁 02_Dossiers_DUA_Alumnat
-│   ├── 📋 00_Taules_Assignacio_Equips_i_Preguntes_Clau.gdoc
-│   ├── 📖 Dossier_DUA_Complet_5_Equips.gdoc
-│   └── 📖 Dossier DUA — Grup 1..5 (5 documents individuals per a Classroom).gdoc
-├── 📁 03_Guions_Teatrals_Equips
-│   ├── 🎭 Guió Teatral — Grup 1 · Política, Ciutadania i Poder.gdoc
-│   ├── 🎭 Guió Teatral — Grup 2 · Vida Quotidiana, Família i Creences.gdoc
-│   ├── 🎭 Guió Teatral — Grup 3 · Comerç, Vies i Territori.gdoc
-│   ├── 🎭 Guió Teatral — Grup 4 · Art, Arquitectura, Saviesa i Teatre.gdoc
-│   └── 🎭 Guió Teatral — Grup 5 · Esport, Espectacles i Oci.gdoc
-├── 📁 04_Avaluacio_CoRubrics_i_Passaport
-│   ├── ⚖️ Rúbrica DUA CoRubrics - Grecs i Romans.gsheet
-│   └── 🎟️ Passaport de l'Espectador Actiu - Grecs i Romans.gdoc
-├── 📁 05_Kit_Continuacio_i_Substituts
-│   └── 📄 00_LLEGEIX-ME_Guia_Urgencia_Mestre_Substitut.gdoc
-└── 📄 00_LLEGEIX-ME_Guia_Urgencia_Mestre_Substitut.gdoc (Còpia a l'arrel)
+│   └── 📄 Programacio_Oficial_SdA_grecs-romans.gdoc
+├── 📁 02_Guia_Docent_Sessions_S1-S8
+│   └── 📄 Guia_Docent_Sessions_S1-S8_grecs-romans.gdoc
+├── 📁 03_Dossiers_DUA_Alumnat
+│   ├── 📄 00_Taules_Assignacio_Equips_i_Preguntes_Clau.gdoc
+│   ├── 📄 01_Dossier_DUA_Complet_5_Equips.gdoc
+│   └── 📄 Dossier_DUA_Grup 1..5 (5 documents individuals).gdoc
+├── 📁 04_Plantilles_Equips
+│   └── 🎭 Guio_Teatral_Grup 1..5 (5 documents en 3 actes).gdoc
+├── 📁 05_Avaluacio_CoRubrics_i_Passaport
+│   ├── ⚖️ Rubrica_CoRubrics_grecs-romans.gsheet
+│   └── 🎟️ Passaport_Oient_Actiu_grecs-romans.gdoc
+└── 📁 06_Kit_Substitucio_i_Offline
+    ├── 📄 00_LLEGEIX-ME_Guia_Urgencia_Mestre_Substitut.gdoc
+    └── 📄 01_NOTA_Materials_Offline_i_PDI.gdoc
 ```
 
 ---

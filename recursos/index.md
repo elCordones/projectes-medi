@@ -33,6 +33,8 @@ const items = [
   { sda: 'geografia', type: 'script' },
   { sda: 'geografia', type: 'script' },
   { sda: 'geologia', type: 'script' },
+  { sda: 'geologia', type: 'script' },
+  { sda: 'geologia', type: 'script' },
   { sda: 'historia', type: 'script' },
   { sda: 'historia', type: 'script' },
   { sda: 'historia', type: 'script' },
@@ -235,6 +237,20 @@ Cada projecte disposa de dues versions preparades per a la pestanya `Rúbrica` d
     <div>
       <strong>Apps Script: Plantilla 7 Slides · Geografia (.js)</strong>
       <small>Genera en 1 clic a Google Drive la presentació maquetada per a Catalunya (5è) i Espanya (6è)</small>
+    </div>
+  </a>
+  <a v-show="matches('geologia', ['script'])" class="resource-card" :href="$withBase('/recursos/geologia/Clonador_SdA_geologia_Drive.js')" download="Clonador_SdA_geologia_Drive.js">
+    <span class="resource-icon">⚡</span>
+    <div>
+      <strong>Clonador Autònom Google Drive · Geologia (.js)</strong>
+      <small>Crea les 6 carpetes, guia S1–S8, dossiers DUA, 5 Slides, CoRubrics i Passaport a la Unitat Compartida</small>
+    </div>
+  </a>
+  <a v-show="matches('geologia', ['script'])" class="resource-card" :href="$withBase('/geologia/kit-substitucio.html')">
+    <span class="resource-icon">📁</span>
+    <div>
+      <strong>Kit de Relleu Docent i Mestre Substitut · Geologia</strong>
+      <small>Guia ràpida d'urgència per a substitucions i traspàs autònom a la Unitat Compartida</small>
     </div>
   </a>
   <a v-show="matches('geologia', ['script'])" class="resource-card" :href="$withBase('/recursos/geologia/Generador_Plantilla_Slides.js')" target="_blank" rel="noopener">

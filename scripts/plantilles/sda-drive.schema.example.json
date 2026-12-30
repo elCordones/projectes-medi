@@ -1,0 +1,84 @@
+{
+  "slug": "exemple-sda",
+  "icona": "🧭",
+  "nomCarpeta": "SdA X - Nom del Projecte (5è i 6è)",
+  "titol": "Títol de la Situació d'Aprenentatge",
+  "cursEtapa": "Cicle Superior (5è i 6è de Primària)",
+  "tipusProducte": "slides",
+  "urlPortal": "https://elcordones.github.io/projectes-medi/",
+  "paleta": {
+    "primari": "#0F766E",
+    "secundari": "#0284C7",
+    "destacat": "#B45309",
+    "suau": "#F0FDFA"
+  },
+  "resumOrganitzacio": "5 equips cooperatius fixes de 5 alumnes amb la Regla del 4 + 1 (4 investigadors/es + 1 responsable ecosocial/narrador/a).",
+  "plaOffline": "Els equips llegeixen els dossiers impresos i fan la síntesi a la llibreta de Medi.",
+  "recursosOffline": [
+    "SdA_Exemple_Oficial.docx",
+    "presentacio_sessio_1.html"
+  ],
+  "programacioSeccions": [
+    {
+      "titol": "1. Dades identificatives",
+      "punts": [
+        "Títol: Títol de la Situació d'Aprenentatge",
+        "Curs: 5è / 6è de Primària",
+        "Durada: 8 sessions (Model 5E)"
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "codi": "S1",
+      "fase": "Enganxa",
+      "titol": "Presentació del repte i equips",
+      "objectiu": "Presentar el repte i constituir els 5 equips cooperatius 4 + 1.",
+      "durada": "60 min",
+      "consignaSubstitut": "Formeu els 5 equips de 5, repartiu rols i obriu la plantilla de l'equip.",
+      "passos": [
+        "Introducció del repte (15 min).",
+        "Formació dels 5 equips i repartiment de rols (25 min).",
+        "Obertura del material compartit i tancament (20 min)."
+      ],
+      "dua": [
+        "Suport visual amb la taula d'assignació projectada."
+      ],
+      "materials": [
+        "Taula d'assignació d'equips",
+        "Plantilla d'equip"
+      ]
+    }
+  ],
+  "grups": [
+    {
+      "id": 1,
+      "icona": "🔹",
+      "titol": "Equip 1 · Subtema Principal",
+      "lema": "«Pregunta o lema motivador de l'equip»",
+      "elements": [
+        {
+          "etiqueta": "1. Subtema 1",
+          "nomComplet": "Subtema 1 · Títol descriptiu",
+          "preguntaClau": "Quina és la pregunta clau d'investigació?",
+          "resum": "Breu descripció inicial adaptada.",
+          "punts": [
+            "Idea clau 1.",
+            "Idea clau 2."
+          ]
+        }
+      ],
+      "curiositats": [
+        "Curiositat o dada rellevant per motivar la recerca."
+      ]
+    }
+  ],
+  "rubricaRows": [
+    ["Aspecte avaluat", "Expert", "Avançat", "Aprèn", "Novell", "Pes"],
+    ["Puntuació", "4", "3", "2", "1", ""],
+    ["1. Rigor dels continguts", "Descripció 4", "Descripció 3", "Descripció 2", "Descripció 1", "35%"],
+    ["2. Claredat i estructura", "Descripció 4", "Descripció 3", "Descripció 2", "Descripció 1", "25%"],
+    ["3. Comunicació oral", "Descripció 4", "Descripció 3", "Descripció 2", "Descripció 1", "20%"],
+    ["4. Treball en equip", "Descripció 4", "Descripció 3", "Descripció 2", "Descripció 1", "20%"]
+  ]
+}

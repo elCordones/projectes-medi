@@ -90,7 +90,8 @@ export default defineConfig({
             { text: 'Metodologia Puzle (4+1) i DUA', link: '/geologia/dua-metodologia' },
             { text: 'Els 5 Blocs i Dossiers DUA', link: '/geologia/dossiers' },
             { text: 'Plantilla 7 Slides i Recursos', link: '/geologia/materials' },
-            { text: 'Avaluació 360°, CoRubrics i Passaport', link: '/geologia/avaluacio' }
+            { text: 'Avaluació 360°, CoRubrics i Passaport', link: '/geologia/avaluacio' },
+            { text: '📁 Kit Relleu Docent i Google Drive', link: '/geologia/kit-substitucio' }
           ]
         },
         {

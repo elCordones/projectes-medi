@@ -1,0 +1,306 @@
+{
+  "slug": "grecs-romans",
+  "icona": "🏛️",
+  "nomCarpeta": "SdA 3 - Grecs i Romans: Clàssics a Escena (5è i 6è)",
+  "titol": "Un viatge al cor de Grècia i Roma: Clàssics a Escena",
+  "cursEtapa": "Cicle Superior (5è i 6è de Primària)",
+  "tipusProducte": "guio_teatral",
+  "urlPortal": "https://elcordones.github.io/projectes-medi/grecs-romans/",
+  "paleta": {
+    "primari": "#7C2D12",
+    "secundari": "#991B1B",
+    "destacat": "#B45309",
+    "suau": "#FEF2F2"
+  },
+  "resumOrganitzacio": "5 equips cooperatius (companyies teatrals) de 5 alumnes seguint la Regla del 4 + 1 dramàtica: els alumnes 1–4 interpreten personatges històrics; l'Alumne 5 és el Narrador/a (Cronista) que connecta el passat clàssic amb els drets humans, la igualtat i el patrimoni d'avui. Producte final: obra teatral de 2 a 4 minuts en 3 actes (sense diapositives!).",
+  "plaOffline": "Tot el projecte és plenament operable en analògic: els equips llegeixen els dossiers DUA impresos, redacten el guió teatral en fulls a mà i assagen l'obra directament a l'aula.",
+  "recursosOffline": [
+    "SdA_Grecs_Romans_Oficial.docx (Programació oficial completa en 12 seccions)",
+    "presentacio_projecte_grecs_romans.html (Presentació interactiva PDI · Sessió 1)"
+  ],
+  "programacioSeccions": [
+    {
+      "titol": "1. Dades identificatives",
+      "punts": [
+        "Títol: Un viatge al cor de Grècia i Roma: Clàssics a Escena.",
+        "Etapa i curs: Cicle Superior de Primària (5è i 6è).",
+        "Àrea principal: Coneixement del Medi Natural, Social i Cultural (amb vincles amb Llengua i Artística).",
+        "Temporització: 8 sessions de 90 minuts (Model 5E).",
+        "Producte final: Representació teatral de 2 a 4 minuts en 3 actes + preguntes per al Gran Quizizz."
+      ]
+    },
+    {
+      "titol": "2. Marc Curricular i Competències",
+      "punts": [
+        "Decret 175/2022 i Decret 480/2024 de la Generalitat de Catalunya.",
+        "Competències específiques: CE1, CE2, CE3, CE7 (Història i Patrimoni: Empúries, Tàrraco, Via Augusta) i CE8 (Ciutadania i Drets Humans)."
+      ]
+    },
+    {
+      "titol": "3. Avaluació 360° CoRubrics",
+      "punts": [
+        "50 % Docent (rúbrica oficial).",
+        "20 % Públic Teatre (S7, ítems 1–3).",
+        "15 % Coavaluació interna d'equip (S8, ítems 1–4).",
+        "15 % Autoavaluació (S8, ítems 1–4) + Gran Quizizz Clàssic."
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "codi": "S1",
+      "fase": "Enganxa",
+      "titol": "Llançament PDI i formació de companyies teatrals",
+      "objectiu": "Motivar amb la presentació clàssica PDI, explicar la Regla 4 + 1 dramàtica i constituir les 5 companyies teatrals.",
+      "durada": "90 min",
+      "consignaSubstitut": "Seieu en 5 equips de 5, escolliu quin dels 5 personatges (1–4 o 5 Narrador) farà cadascú i apunteu-vos a la graella.",
+      "passos": [
+        "Presentació interactiva PDI (presentacio_projecte_grecs_romans.html) — 25 min.",
+        "Formació dels 5 equips i assignació dels 5 personatges (4+1) — 35 min.",
+        "Obertura dels dossiers i explicació del producte final (obra de 2–4 minuts) — 30 min."
+      ],
+      "dua": [
+        "Visualització clara dels rols i opcions de pergamí-guia per a l'actuació."
+      ],
+      "materials": [
+        "presentacio_projecte_grecs_romans.html",
+        "Taules d'assignació d'equips (carpeta 03)"
+      ]
+    },
+    {
+      "codi": "S2",
+      "fase": "Explora",
+      "titol": "Investigació individual al Dossier DUA",
+      "objectiu": "Llegir el dossier DUA del personatge propi i respondre les preguntes clau per escrit abans de fer el guió.",
+      "durada": "90 min",
+      "consignaSubstitut": "Obriu el Dossier DUA del vostre grup, llegiu en silenci el vostre personatge i responeu les preguntes clau per escrit.",
+      "passos": [
+        "Lectura silenciosa del personatge propi al Dossier DUA — 40 min.",
+        "Resposta escrita a les preguntes clau i vocabulari històric — 35 min.",
+        "Breu posada en comú inicial — 15 min."
+      ],
+      "dua": [
+        "Dossiers DUA adaptats amb frases d'exemple i curiositats."
+      ],
+      "materials": [
+        "Dossiers DUA (carpeta 03)",
+        "Llibreta de Medi"
+      ]
+    },
+    {
+      "codi": "S3",
+      "fase": "Explica",
+      "titol": "Personatges i esquema en 3 actes",
+      "objectiu": "Contrast de punts de vista entre els personatges per definir el conflicte històric i completar l'escaleta en 3 actes.",
+      "durada": "90 min",
+      "consignaSubstitut": "Poseu en comú qui sou cadascú, decidiu el conflicte de la vostra escena i ompliu l'esquema dels 3 actes.",
+      "passos": [
+        "Presentació oral breu de cada personatge dins l'equip — 25 min.",
+        "Definició del conflicte històric central — 20 min.",
+        "Redacció de l'escaleta en 3 actes (inici, conflicte, connexió present) — 45 min."
+      ],
+      "dua": [
+        "Estructura guiada en 3 actes amb preguntes disparadores."
+      ],
+      "materials": [
+        "Plantilla de guió teatral (carpeta 04)"
+      ]
+    },
+    {
+      "codi": "S4",
+      "fase": "Elabora 1",
+      "titol": "Redacció del guió teatral i preguntes Quizizz",
+      "objectiu": "Redactar els diàlegs complets amb acotacions al Guió Teatral de Google Docs i elaborar 2–3 preguntes test per al Quizizz.",
+      "durada": "90 min",
+      "consignaSubstitut": "Escriviu els diàlegs i les acotacions entre parèntesis al Guió Teatral de Google Docs i redacteu 2–3 preguntes test per al Quizizz.",
+      "passos": [
+        "Redacció cooperativa dels diàlegs (Actes 1, 2 i 3) — 55 min.",
+        "Revisió de rigor històric i acotacions — 15 min.",
+        "Redacció de 2–3 preguntes test (1 certa i 2 falses) — 20 min."
+      ],
+      "dua": [
+        "Frases d'exemple als dossiers per facilitar la redacció."
+      ],
+      "materials": [
+        "Guions teatrals Google Docs (carpeta 04)"
+      ]
+    },
+    {
+      "codi": "S5",
+      "fase": "Elabora 2",
+      "titol": "Lectura dramatitzada, escenografia i atrezzo sostenible",
+      "objectiu": "Assajar l'entonació i les pauses amb lectura dramatitzada, decidir posicions escèniques i crear atrezzo reciclat.",
+      "durada": "90 min",
+      "consignaSubstitut": "Feu la lectura dramatitzada en veu alta, practiqueu els moviments i prepareu l'atrezzo sostenible amb cartolina i robes de casa.",
+      "passos": [
+        "Lectura dramatitzada en veu alta i ajustos de ritme — 35 min.",
+        "Disseny de posicions (mai d'esquena al públic!) — 20 min.",
+        "Taller d'atrezzo sostenible amb materials reutilitzats — 35 min."
+      ],
+      "dua": [
+        "Opció de pergamí-guia amb el text per a qui necessiti suport de memòria."
+      ],
+      "materials": [
+        "Guions impresos o digitals",
+        "Cartolina i materials reciclats"
+      ]
+    },
+    {
+      "codi": "S6",
+      "fase": "Avalua 1",
+      "titol": "Assaig general creuat i Checklist teatral",
+      "objectiu": "Fer un assaig creuat amb parelles d'equips cronometrant 2–4 minuts i oferir feedback amb la Checklist teatral.",
+      "durada": "90 min",
+      "consignaSubstitut": "Parelles d'equips: un actua amb cronòmetre (2–4 min) i l'altre comprova veu, posició (mai d'esquena!) i la Checklist Teatral.",
+      "passos": [
+        "Assaig intern ràpid amb atrezzo — 20 min.",
+        "Representació creuada per parelles amb cronòmetre i Checklist — 50 min.",
+        "Ajustos finals segons el feedback rebut — 20 min."
+      ],
+      "dua": [
+        "Checklist visual i feedback concret i amable."
+      ],
+      "materials": [
+        "Guions i atrezzo",
+        "Cronòmetre"
+      ]
+    },
+    {
+      "codi": "S7",
+      "fase": "Avalua 2",
+      "titol": "Estrena «Clàssics a Escena», Passaport i CoRubrics",
+      "objectiu": "Celebrar el festival teatral mentre la platea omple el Passaport de l'Espectador i valora els ítems 1–3 de CoRubrics.",
+      "durada": "90 min",
+      "consignaSubstitut": "Estrena del Festival! Mentre un equip actua, la platea omple el Passaport de l'Espectador i CoRubrics (ítems 1–3; deixeu el 4 en blanc).",
+      "passos": [
+        "Obertura del Festival «Clàssics a Escena» — 5 min.",
+        "5 representacions teatrals (2–4 min cadascuna + canvi d'escena) — 60 min.",
+        "Passaport de l'Espectador i coavaluació CoRubrics (ítems 1–3) — 20 min.",
+        "Aplaudiment final — 5 min."
+      ],
+      "dua": [
+        "Passaport estructurat per guiar l'escolta activa."
+      ],
+      "materials": [
+        "Passaport de l'Espectador Actiu (carpeta 05)",
+        "Rúbrica CoRubrics (carpeta 05)"
+      ]
+    },
+    {
+      "codi": "S8",
+      "fase": "Avalua 3",
+      "titol": "Gran Quizizz Clàssic, coavaluació d'equip i retorn 360°",
+      "objectiu": "Comprovar el coneixement històric global amb el Quizizz i completar la coavaluació interna i autoavaluació (ítem 4 inclòs).",
+      "durada": "90 min",
+      "consignaSubstitut": "Juguem al Gran Quizizz Clàssic, responem la coavaluació d'equip i autoavaluació a CoRubrics (ara incloent l'ítem 4) i llegim el retorn.",
+      "passos": [
+        "Gran concurs Quizizz Clàssic — 25 min.",
+        "Coavaluació interna i autoavaluació a CoRubrics (ítems 1–4) — 25 min.",
+        "Lectura del retorn 360° i reflexió final — 30 min.",
+        "Tancament i arxiu de materials — 10 min."
+      ],
+      "dua": [
+        "Lectura en veu alta de preguntes i temps generós."
+      ],
+      "materials": [
+        "Rúbrica CoRubrics (carpeta 05)",
+        "Preguntes Quizizz dels equips"
+      ]
+    }
+  ],
+  "grups": [
+    {
+      "id": 1,
+      "icona": "🏛️",
+      "titol": "Grup 1 · Política, Ciutadania i Poder",
+      "lema": "«De l'Assemblea d'Atenes al Senat de Roma: Qui manava i qui decidia?»",
+      "elements": [
+        { "etiqueta": "1. Ciutadà Atenès", "nomComplet": "Personatge 1: El Ciutadà Atenès", "preguntaClau": "Com funcionava la democràcia a Atenes i què era l'ostracisme?", "punts": ["Ekklesia (Assemblea) a l'Àgora o Pnyx; només votaven homes lliures atenesos."] },
+        { "etiqueta": "2. Esclau / Dona Grega", "nomComplet": "Personatge 2: L'Esclau / La Dona d'Atenes", "preguntaClau": "Per què la democràcia grega deixava fora dones, esclaus i estrangers?", "punts": ["Només el 10–15 % votava; dones al gineceu i esclaus sense drets."] },
+        { "etiqueta": "3. Senador Patrici Romà", "nomComplet": "Personatge 3: El Senador Patrici Romà", "preguntaClau": "Com governava el Senat a la República Romana?", "punts": ["300 senadors controlaven el tresor, lleis i 2 cònsols anuals."] },
+        { "etiqueta": "4. Plebeu Romà", "nomComplet": "Personatge 4: El Plebeu Romà", "preguntaClau": "Com van aconseguir el Tribú de la Plebs i la Llei de les Dotze Taules?", "punts": ["Vaga del Mont Sacre, dret de veto i lleis escrites en bronze."] },
+        { "etiqueta": "5. Narrador/a (4+1)", "nomComplet": "Personatge 5: El Narrador / Cronista", "preguntaClau": "Com ha canviat la democràcia avui amb el sufragi universal i els Drets Humans?", "punts": ["Vot universal (1948) i prohibició de l'esclavitud."] }
+      ],
+      "curiositats": [
+        "Idiōtēs era qui no participava en política.",
+        "Votaven amb pedretes blanques o negres dins una àmfora."
+      ]
+    },
+    {
+      "id": 2,
+      "icona": "🏺",
+      "titol": "Grup 2 · Vida Quotidiana, Família i Creences",
+      "lema": "«De la llar familiar als déus de l'Olimp»",
+      "elements": [
+        { "etiqueta": "1. Pare de Família (Pater)", "nomComplet": "Personatge 1: El Pater Familias", "preguntaClau": "Quin poder tenia i com es diferenciava una domus d'una insulae?", "punts": ["Patria potestas; domus rica amb atrium vs. pisos humils insulae."] },
+        { "etiqueta": "2. Dona Grega / Romana", "nomComplet": "Personatge 2: La Dona Grega o Romana", "preguntaClau": "Com era la vida de les dones a Atenes, Roma i Esparta?", "punts": ["Gineceu a Atenes, matrona a Roma i més llibertat a Esparta."] },
+        { "etiqueta": "3. Nen/a Escolar", "nomComplet": "Personatge 3: El Nen o Nena en Edat Escolar", "preguntaClau": "Com s'aprenia a l'antiguitat (tauletes de cera i punxó)?", "punts": ["Escola no obligatòria ni gratuïta; diferències entre nens i nenes."] },
+        { "etiqueta": "4. Sacerdotessa / Sacerdot", "nomComplet": "Personatge 4: La Sacerdotessa o Sacerdot", "preguntaClau": "Com imaginaven els déus de l'Olimp i els oracles?", "punts": ["Politeistes (Zeus=Júpiter, Atena=Minerva) i oracle de Delfos."] },
+        { "etiqueta": "5. Narrador/a (4+1)", "nomComplet": "Personatge 5: El Narrador / Cronista", "preguntaClau": "Com han evolucionat el dret a l'educació i la igualtat de gènere?", "punts": ["Educació universal, gratuïta i obligatòria sense càstigs físics."] }
+      ],
+      "curiositats": [
+        "Jugaven amb baldufes, xarranca, ossets i nines de terracota.",
+        "Els romans van adaptar els déus grecs al llatí."
+      ]
+    },
+    {
+      "id": 3,
+      "icona": "⛵",
+      "titol": "Grup 3 · Comerç, Vies de Comunicació i Territori",
+      "lema": "«Del mar Mediterrani a les calçades romanes»",
+      "elements": [
+        { "etiqueta": "1. Mariner Grec", "nomComplet": "Personatge 1: El Mariner Comerciant Grec", "preguntaClau": "Per què els grecs van fundar Empúries a Catalunya?", "punts": ["Cabotatge i fundació d'Empúries (Emporion, ~575 aC) per comerciar amb els ibers."] },
+        { "etiqueta": "2. Mercader Romà", "nomComplet": "Personatge 2: El Mercader Romà al Fòrum", "preguntaClau": "Com va canviar el comerç amb la moneda (denaris, sestercis)?", "punts": ["Moneda única i domini del Mare Nostrum."] },
+        { "etiqueta": "3. Enginyer de Calçades", "nomComplet": "Personatge 3: L'Enginyer de Calçades", "preguntaClau": "Com es construïa una calçada i per on passava la Via Augusta?", "punts": ["4 capes amb mil·liaris; Via Augusta per Girona, Barcelona i Tàrraco."] },
+        { "etiqueta": "4. Agricultor / Artesà", "nomComplet": "Personatge 4: L'Agricultor o Artesà", "preguntaClau": "Què era la trilogia mediterrània i com es feien les àmfores?", "punts": ["Blat, vinya i olivera; àmfores per oli, vi i garum."] },
+        { "etiqueta": "5. Narrador/a (4+1)", "nomComplet": "Personatge 5: El Narrador / Cronista", "preguntaClau": "Com segueixen les nostres carreteres la Via Augusta i com cuidem el Mediterrani?", "punts": ["AP-7, Euro i protecció marina contra plàstics i sobrepesca."] }
+      ],
+      "curiositats": [
+        "El Mont Testaccio a Roma té més de 50 milions d'àmfores buides.",
+        "El garum era una salsa de peix fermentat molt preuada."
+      ]
+    },
+    {
+      "id": 4,
+      "icona": "🎭",
+      "titol": "Grup 4 · Art, Arquitectura, Saviesa i Teatre",
+      "lema": "«Dels filòsofs i columnes gregues als arcs i aqüeductes de Roma»",
+      "elements": [
+        { "etiqueta": "1. Arquitecte Grec", "nomComplet": "Personatge 1: L'Arquitecte Grec", "preguntaClau": "Com eren el Partenó i els 3 ordres (dòric, jònic, corinti)?", "punts": ["Proporció, simetria i marbre blanc."] },
+        { "etiqueta": "2. Enginyer Romà", "nomComplet": "Personatge 2: L'Enginyer Romà", "preguntaClau": "Com funcionava el Pont del Diable a Tàrraco?", "punts": ["Arc de mig punt, volta i formigó romà."] },
+        { "etiqueta": "3. Filòsof / Científic", "nomComplet": "Personatge 3: El Filòsof o Científic Grec", "preguntaClau": "Com va néixer la filosofia per explicar el món amb la raó?", "punts": ["Sòcrates, Pitàgores, Hipòcrates i Arquimedes."] },
+        { "etiqueta": "4. Actor Clàssic", "nomComplet": "Personatge 4: L'Actor o Dramaturg Clàssic", "preguntaClau": "En què es diferencien tragèdia i comèdia?", "punts": ["Theatron, màscares megàfon i coturns."] },
+        { "etiqueta": "5. Narrador/a (4+1)", "nomComplet": "Personatge 5: El Narrador / Cronista", "preguntaClau": "Per què cal conservar el patrimoni d'Empúries i Tàrraco?", "punts": ["Tàrraco (UNESCO) i Empúries són memòria viva i fràgil."] }
+      ],
+      "curiositats": [
+        "El Pont del Diable fa 210 m de llarg i 27 m d'alt sense ciment entre pedres.",
+        "La boca de les màscares teatrals feia de megàfon natural."
+      ]
+    },
+    {
+      "id": 5,
+      "icona": "🏟️",
+      "titol": "Grup 5 · Esport, Espectacles i Oci",
+      "lema": "«Dels Jocs Olímpics a l'arena dels gladiadors»",
+      "elements": [
+        { "etiqueta": "1. Atleta Grec", "nomComplet": "Personatge 1: L'Atleta Grec", "preguntaClau": "Què era la Treva Sagrada als Jocs Olímpics?", "punts": ["776 aC, cada 4 anys; corona d'olivera i pau durant els Jocs."] },
+        { "etiqueta": "2. Gladiador Romà", "nomComplet": "Personatge 2: El Gladiador Romà", "preguntaClau": "Com podia un gladiador aconseguir la llibertat?", "punts": ["Entrenament al ludus i espasa de fusta (rudis)."] },
+        { "etiqueta": "3. Auriga del Circ", "nomComplet": "Personatge 3: L'Auriga del Circ Màxim", "preguntaClau": "Com eren les curses de quadrigues?", "punts": ["7 voltes al voltant de la spina; 4 equips (Blaus, Verds, Vermells, Blancs)."] },
+        { "etiqueta": "4. Organitzador (Panem)", "nomComplet": "Personatge 4: L'Organitzador (Panem et Circenses)", "preguntaClau": "Què significava «pa i circ» per controlar el poble?", "punts": ["Pa i espectacles gratuïts per evitar revoltes."] },
+        { "etiqueta": "5. Narrador/a (4+1)", "nomComplet": "Personatge 5: El Narrador / Cronista", "preguntaClau": "Com s'inspiren els Jocs moderns en la pau?", "punts": ["Jocs moderns (1896), joc net i rebuig de la violència."] }
+      ],
+      "curiositats": [
+        "La marató recorda la cursa de Filípides (490 aC).",
+        "L'auriga hispanoromà Gai Appuleu Diocles va acumular una fortuna immensa."
+      ]
+    }
+  ],
+  "rubricaRows": [
+    ["Aspecte avaluat", "Expert", "Avançat", "Aprèn", "Novell", "Pes"],
+    ["Puntuació", "4", "3", "2", "1", ""],
+    ["1. Dades històriques i rigor del personatge", "Explica dades reals i precises de Grècia o Roma, usa paraules històriques i no fa cap error d'època.", "Explica dades correctes del seu personatge, tot i que falta algun detall o paraula específica.", "Diu poques dades històriques o té algun petit error o confusió sobre l'època.", "No s'hi veu la informació treballada o barreja fets que no existien a Grècia ni a Roma.", "35%"],
+    ["2. Història clara i connexió amb el present", "S'entén molt bé el conflicte històric de l'escena i ho connecta clarament amb avui (drets o patrimoni).", "S'entén bé què passa a l'escena i esmenta alguna relació amb el món actual.", "El conflicte costa una mica d'entendre o la connexió amb el present és molt curta.", "Costa entendre què passa a l'escena i no relaciona el passat amb el món d'avui.", "25%"],
+    ["3. Veu, actuació i posada en escena", "Se sent fort i clar, mira el públic, interpreta el personatge amb gestos i usa bé l'atrezzo (o el pergamí-guia si cal).", "Se sent bé i actua orientat al públic, tot i que pot millorar la gestualitat o dependre menys del paper.", "Parla una mica fluix, es mou poc o llegeix gairebé tot el text sense mirar el públic.", "Gairebé no se sent, gira l'esquena al públic o no participa en la posada en escena.", "20%"],
+    ["4. Treball en equip (Només propi grup i autoavaluació)", "Ha fet bé la seva investigació i part del guió, ha assajat molt i ha ajudat sempre l'equip.", "Ha complert la seva part de recerca i guió i ha col·laborat bé als assajos.", "Ha participat poc en la recerca, el guió o els assajos, o li ha costat ajudar el grup.", "No ha preparat la seva part ni ha col·laborat amb l'equip durant el projecte.", "20%"]
+  ]
+}

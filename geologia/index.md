@@ -87,6 +87,7 @@ El projecte combina el treball en **5 Equips Base (especialistes d'un bloc)** du
 * 🌍 **[Els 5 Blocs i Dossiers DUA](/geologia/dossiers)**: Guió d'aula complet, preguntes clau de recerca, webs en català i els textos íntegres dels 5 dossiers de grup.
 * 💻 **[Plantilla 7 Diapositives i Recursos](/geologia/materials)**: Especificació visual diapositiva a diapositiva, Checklist d'èxit i codi Apps Script per generar la presentació en 1 clic.
 * 📊 **[Avaluació 360°, CoRubrics i Passaport](/geologia/avaluacio)**: Ponderació 50/20/15/15, rúbrica de 4 nivells per a CoRubrics, graella del Mapa Conceptual (10 p.), plantilla Quizizz/Kahoot i Passaport de l'Oient Actiu.
+* 📁 **[Kit de Relleu Docent i Google Drive](/geologia/kit-substitucio)**: Guia ràpida d'urgència per a substituts i clonador autònom per a la Unitat Compartida del centre.
 * 🗓️ **[Sessions pas a pas (S1 a S8)](/geologia/sessions/sessio-01)**: Cronogrames minut a minut (90'), disposició visual d'aula i consignes literals docents per a cada dia.
 :::
 
@@ -121,6 +122,13 @@ El projecte combina el treball en **5 Equips Base (especialistes d'un bloc)** du
     <div>
       <strong>Generador Google Slides (.js)</strong>
       <small>Enganxa aquest script a script.new i crea la plantilla de 7 diapositives al teu Drive</small>
+    </div>
+  </a>
+  <a class="resource-card" :href="$withBase('/recursos/geologia/Clonador_SdA_geologia_Drive.js')" download="Clonador_SdA_geologia_Drive.js">
+    <span class="resource-icon">📁</span>
+    <div>
+      <strong>Clonador Autònom Google Drive (.js)</strong>
+      <small>Crea les 6 carpetes, guia S1–S8, dossiers DUA, 5 Slides, CoRubrics i Passaport a la Unitat Compartida</small>
     </div>
   </a>
 </div>

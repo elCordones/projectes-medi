@@ -72,26 +72,26 @@ Per garantir que tot el projecte quedi desat al **Google Drive corporatiu del ce
   <a :href="$withBase('/recursos/geografia/Clonador_SdA_Drive.js')" download="Clonador_SdA_Drive.js" class="resource-download">📥 Descarregar Script Clonador</a>
 </div>
 
-### 📂 Estructura resultant a Google Drive:
+### 📂 Estructura resultant a Google Drive (Motor Autònom):
 ```txt
-📁 [ESCOLA] Projecte Medi - Geografia (5è i 6è)
+🗺️ [ESCOLA] SdA 2 - Geografia de Catalunya i Espanya (5è i 6è)
+├── 📄 00_LLEGEIX-ME_Guia_Urgencia_Mestre_Substitut.gdoc
 ├── 📁 01_Programacio_Oficial_SdA
-│   └── 📘 Programacio_Didactica_Oficial_SdA_Geografia.gdoc (Per a Direcció / Inspecció)
-├── 📁 02_Dossiers_DUA_Alumnat
-│   ├── 📖 Dossier_Geografia_Catalunya_5e.gdoc (Organitzat per pestanyes)
-│   └── 📖 Dossier_Geografia_Espanya_6e.gdoc (Organitzat per pestanyes)
-├── 📁 03_Presentacions_Google_Slides_Equips
-│   ├── 💻 Presentació Equip 1 · La Costa (7 Diapositives)
-│   ├── 💻 Presentació Equip 2 · La Muntanya (7 Diapositives)
-│   ├── 💻 Presentació Equip 3 · La Plana (7 Diapositives)
-│   ├── 💻 Presentació Equip 4 · El Clima (7 Diapositives)
-│   └── 💻 Presentació Equip 5 · Els Rius (7 Diapositives)
-├── 📁 04_Avaluacio_CoRubrics_i_Passaport
-│   ├── ⚖️ Rubrica_CoRubrics_Geografia.gsheet
-│   └── 🛂 Passaport_Oient_Actiu_Imprimible.gdoc
-├── 📁 05_Kit_Continuacio_i_Substituts
-│   └── 📄 00_LLEGEIX-ME_Guia_Urgencia_Mestre_Substitut.gdoc
-└── 📄 00_LLEGEIX-ME_Guia_Urgencia_Mestre_Substitut.gdoc (Còpia a l'arrel per accés immediat)
+│   └── 📄 Programacio_Oficial_SdA_geografia.gdoc
+├── 📁 02_Guia_Docent_Sessions_S1-S8
+│   └── 📄 Guia_Docent_Sessions_S1-S8_geografia.gdoc
+├── 📁 03_Dossiers_DUA_Alumnat
+│   ├── 📄 00_Taules_Assignacio_Equips_i_Preguntes_Clau.gdoc
+│   ├── 📄 01_Dossier_DUA_Complet_5_Equips.gdoc
+│   └── 📄 Dossier_DUA_Equip 1..5 (5 documents individuals).gdoc
+├── 📁 04_Plantilles_Equips
+│   └── 💻 Presentacio_Equip 1..5 (7 Diapositives)
+├── 📁 05_Avaluacio_CoRubrics_i_Passaport
+│   ├── ⚖️ Rubrica_CoRubrics_geografia.gsheet
+│   └── 🎟️ Passaport_Oient_Actiu_geografia.gdoc
+└── 📁 06_Kit_Substitucio_i_Offline
+    ├── 📄 00_LLEGEIX-ME_Guia_Urgencia_Mestre_Substitut.gdoc
+    └── 📄 01_NOTA_Materials_Offline_i_PDI.gdoc
 ```
 
 ---

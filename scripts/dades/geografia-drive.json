@@ -1,0 +1,313 @@
+{
+  "slug": "geografia",
+  "icona": "🗺️",
+  "nomCarpeta": "SdA 2 - Geografia de Catalunya i Espanya (5è i 6è)",
+  "titol": "El Mosaic de Paisatges: Geografia de Catalunya i d'Espanya",
+  "cursEtapa": "Cicle Superior (5è Catalunya / 6è Espanya)",
+  "tipusProducte": "slides",
+  "urlPortal": "https://elcordones.github.io/projectes-medi/geografia/",
+  "paleta": {
+    "primari": "#15803D",
+    "secundari": "#0369A1",
+    "destacat": "#B45309",
+    "suau": "#F0FDF4"
+  },
+  "resumOrganitzacio": "5 equips cooperatius fixes de 5 alumnes (1. La Costa, 2. La Muntanya, 3. La Plana, 4. El Clima, 5. Els Rius) seguint la Regla del 4 + 1: els alumnes 1–4 investiguen geografia física i l'Alumne 5 assumeix sempre la sostenibilitat, la sequera i l'impacte ecosocial.",
+  "plaOffline": "Tota la feina es pot continuar en analògic: els alumnes llegeixen els dossiers DUA impresos (o el llibre/atles de consulta), redacten el seu esborrany a la llibreta de Medi, fan el Mapa Conceptual del Territori en A4 i assagen l'exposició oral directament a l'aula.",
+  "recursosOffline": [
+    "SdA_Geografia_Oficial.docx (Programació oficial completa en 12 seccions)"
+  ],
+  "programacioSeccions": [
+    {
+      "titol": "1. Dades identificatives",
+      "punts": [
+        "Títol: El Mosaic de Paisatges: Geografia de Catalunya (5è) i d'Espanya (6è).",
+        "Àrea principal: Coneixement del Medi Natural, Social i Cultural.",
+        "Temporització: 8 sessions de 90 minuts (Model 5E).",
+        "Metodologia: Model Puzle de 5 equips de 5 alumnes amb la Regla del 4 + 1.",
+        "Producte final: Presentació de 7 diapositives (Google Slides), Congrés Geogràfic oral i Mapa Conceptual del Territori."
+      ]
+    },
+    {
+      "titol": "2. Descripció i Gran Repte",
+      "text": "Explorar la diversitat de paisatges de Catalunya i d'Espanya (costa, muntanya, plana, climes i rius) i comprendre com la geografia física condiciona la vida humana, la gestió de l'aigua i els reptes de la sequera i el canvi climàtic."
+    },
+    {
+      "titol": "3. Competències específiques i transversals",
+      "punts": [
+        "Competències específiques de Medi: C1, C2, C3, C5 i C6 (Decret 175/2022 i Decret 480/2024).",
+        "Competències transversals: Ciutadana, CPSAA i Digital."
+      ]
+    },
+    {
+      "titol": "4. Avaluació competencial triangular 360°",
+      "punts": [
+        "50 % Docent (rúbrica oficial + Mapa Conceptual).",
+        "20 % Coavaluació entre iguals de l'exposició (S7, ítems 1–3 de CoRubrics).",
+        "15 % Coavaluació interna d'equip (S8, ítems 1–4).",
+        "15 % Autoavaluació (S8) + Gran Quizizz cooperatiu."
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "codi": "S1",
+      "fase": "Enganxa",
+      "titol": "Llançament del repte «El Gran Viatge pel Territori» i equips",
+      "objectiu": "Activar la curiositat davant els paisatges contrastats de Catalunya (5è) o Espanya (6è) i constituir els 5 equips cooperatius (Regla 4 + 1).",
+      "durada": "90 min",
+      "consignaSubstitut": "Seieu a la vostra taula d'equip (1 a 5), repartiu-vos els 5 subtemes i obriu la presentació compartida a Google Drive.",
+      "passos": [
+        "Presentació de fotografies contrastades (cims nevats, deserts/zones seques, costes i embassaments) — 20 min.",
+        "Rutina de pensament inicial («Què en sé?») — 15 min.",
+        "Formació dels 5 equips cooperatius i assignació dels rols 4 + 1 — 25 min.",
+        "Obertura de la presentació de 7 diapositives a Google Slides — 30 min."
+      ],
+      "dua": [
+        "Imatges de gran contrast i taula d'assignació visible."
+      ],
+      "materials": [
+        "Taules d'assignació d'equips (carpeta 03)",
+        "Presentacions Google Slides (carpeta 04)"
+      ]
+    },
+    {
+      "codi": "S2",
+      "fase": "Explora",
+      "titol": "Investigació guiada al Dossier DUA",
+      "objectiu": "Extreure els conceptes geogràfics clau del Dossier DUA i respondre la pregunta clau a la llibreta evitant copiar i enganxar.",
+      "durada": "90 min",
+      "consignaSubstitut": "Obriu el dossier de consulta, llegiu el vostre subtema individualment i responeu la pregunta clau a la vostra llibreta.",
+      "passos": [
+        "Recordatori del repte i consignes de lectura activa — 10 min.",
+        "Lectura individual del subtema propi al Dossier DUA — 45 min.",
+        "Redacció de la resposta a la pregunta clau a la llibreta — 25 min.",
+        "Contrast ràpid amb l'equip — 10 min."
+      ],
+      "dua": [
+        "Dossiers DUA per pestanyes o impresos en paper."
+      ],
+      "materials": [
+        "Dossiers DUA (carpeta 03)",
+        "Llibreta de Medi"
+      ]
+    },
+    {
+      "codi": "S3",
+      "fase": "Explica",
+      "titol": "Redacció individual a Slides (Text primer)",
+      "objectiu": "Redactar 3–4 punts essencials amb paraules pròpies a la diapositiva individual (2–6) abans d'afegir imatges.",
+      "durada": "90 min",
+      "consignaSubstitut": "Regla de text primer: escriviu 3 o 4 idees amb paraules pròpies a la vostra diapositiva individual. Prohibit posar fotos encara.",
+      "passos": [
+        "Modelatge d'una síntesi clara a la PDI — 10 min.",
+        "Redacció individual a les diapositives 2–6 — 50 min.",
+        "Revisió en parelles dins l'equip — 20 min.",
+        "Poliment final del text — 10 min."
+      ],
+      "dua": [
+        "Plantilla guiada de 7 diapositives amb espai reservat."
+      ],
+      "materials": [
+        "Presentacions Google Slides (carpeta 04)"
+      ]
+    },
+    {
+      "codi": "S4",
+      "fase": "Elabora 1",
+      "titol": "Disseny visual, conclusió d'equip i preguntes test",
+      "objectiu": "Inserir mapes i fotos amb peu i font, redactar la Diapositiva 7 i elaborar 2–3 preguntes test per al concurs de la S8.",
+      "durada": "90 min",
+      "consignaSubstitut": "Afegiu una foto o mapa amb la font citada, redacteu la diapositiva 7 de conclusions d'equip i escriviu 2 preguntes per al concurs.",
+      "passos": [
+        "Cerca i inserció de mapes/fotografies amb font citada — 35 min.",
+        "Redacció consensuada de la Diapositiva 7 (conclusió i compromís ecosocial) — 25 min.",
+        "Creació de 2–3 preguntes tipus test (1 certa i 2 falses) — 20 min.",
+        "Revisió final de la presentació — 10 min."
+      ],
+      "dua": [
+        "Model de peu de foto i citació de fonts."
+      ],
+      "materials": [
+        "Presentacions Google Slides (carpeta 04)"
+      ]
+    },
+    {
+      "codi": "S5",
+      "fase": "Elabora 2",
+      "titol": "Síntesi: Mapa Conceptual del Territori",
+      "objectiu": "Interconnectar muntanyes, rius, climes, planes i ciutats amb connectors verbals explícits en un mapa conceptual individual.",
+      "durada": "90 min",
+      "consignaSubstitut": "Completem individualment el Mapa Conceptual del Territori connectant muntanyes, climes i rius amb fletxes i connectors.",
+      "passos": [
+        "Explicació i exemple de connectors («neix a», «condiciona», «desemboca a») — 15 min.",
+        "Elaboració individual del Mapa Conceptual del Territori — 50 min.",
+        "Validació en parelles i posada en comú — 25 min."
+      ],
+      "dua": [
+        "Connectors suggerits i estructura base per a qui ho necessiti."
+      ],
+      "materials": [
+        "Full A4 / A3 per al Mapa Conceptual",
+        "Dossiers i presentacions de consulta"
+      ]
+    },
+    {
+      "codi": "S6",
+      "fase": "Avalua 1",
+      "titol": "Assaig general oral i validació creuada",
+      "objectiu": "Assajar l'exposició oral cronometrant 1'30'' per persona (màx. 8 min/equip) amb retorn entre iguals.",
+      "durada": "90 min",
+      "consignaSubstitut": "Assagem l'exposició oral amb cronòmetre: 1 minut i mig per persona (màxim 8 minuts per equip). L'equip parella avalua amb la diana.",
+      "passos": [
+        "Preparació de les notes de l'orador — 20 min.",
+        "Assaig creuat entre parelles d'equips amb cronòmetre — 45 min.",
+        "Millores finals segons el retorn rebut — 25 min."
+      ],
+      "dua": [
+        "Targetes de paraules clau per no llegir literalment la pantalla."
+      ],
+      "materials": [
+        "Presentacions Google Slides",
+        "Cronòmetre i diana d'assaig"
+      ]
+    },
+    {
+      "codi": "S7",
+      "fase": "Avalua 2",
+      "titol": "Congrés Geogràfic escolar i CoRubrics",
+      "objectiu": "Exposar davant el grup-classe mentre el públic omple el Passaport de l'Oient Actiu i valora els ítems 1–3 de CoRubrics.",
+      "durada": "90 min",
+      "consignaSubstitut": "Congrés oral davant la classe: l'equip ponent exposa a la PDI i la resta del grup omple el Passaport de l'Oient Actiu i CoRubrics (ítems 1–3; deixeu el 4 en blanc).",
+      "passos": [
+        "Obertura del Congrés Geogràfic — 5 min.",
+        "Exposicions dels 5 equips amb torn breu de preguntes — 65 min.",
+        "Registre al Passaport i coavaluació CoRubrics (ítems 1–3) — 15 min.",
+        "Tancament i valoració positiva — 5 min."
+      ],
+      "dua": [
+        "Passaport estructurat i rúbrica simplificada DUA."
+      ],
+      "materials": [
+        "Passaport de l'Oient Actiu (carpeta 05)",
+        "Rúbrica CoRubrics (carpeta 05)"
+      ]
+    },
+    {
+      "codi": "S8",
+      "fase": "Avalua 3",
+      "titol": "Gran Quizizz, coavaluació d'equip i retorn 360°",
+      "objectiu": "Comprovar la comprensió global amb el Quizizz cooperatiu, fer la coavaluació d'equip i l'autoavaluació (ítem 4 inclòs) i tancar el projecte.",
+      "durada": "90 min",
+      "consignaSubstitut": "Juguem el Gran Quizizz cooperatiu de classe, omplim la coavaluació interna d'equip a CoRubrics (ara amb l'ítem 4) i fem la reflexió de tancament.",
+      "passos": [
+        "Gran concurs Quizizz / Kahoot cooperatiu — 25 min.",
+        "Coavaluació interna i autoavaluació a CoRubrics (ítems 1–4) — 25 min.",
+        "Lectura del retorn 360° i reflexió final — 30 min.",
+        "Celebració i arxiu de materials — 10 min."
+      ],
+      "dua": [
+        "Lectura en veu alta de preguntes i frases guia per a l'autoavaluació."
+      ],
+      "materials": [
+        "Rúbrica CoRubrics (carpeta 05)",
+        "Preguntes Quizizz dels equips"
+      ]
+    }
+  ],
+  "grups": [
+    {
+      "id": 1,
+      "icona": "🏖️",
+      "titol": "Equip 1 · El Relleu de la Costa",
+      "lema": "«On el mar esculpeix penya-segats, platges i deltes»",
+      "elements": [
+        { "etiqueta": "1. Costa Brava / Llevant", "preguntaClau": "Com es formen els penya-segats i les cales de costa alta i rocosa?", "punts": ["Alternança de caps, cales i penya-segats modelats per l'onatge."] },
+        { "etiqueta": "2. Costa Central / Garraf", "preguntaClau": "Quines diferències hi ha entre una costa rocosa i una costa baixa i sorrenca?", "punts": ["Platges extenses, massissos costaners i urbanització litoral."] },
+        { "etiqueta": "3. Costa Daurada / Sud", "preguntaClau": "Per què les costes més baixes acumulen platges més amples de sorra fina?", "punts": ["Corrents litorals suaus i aportació de sediments."] },
+        { "etiqueta": "4. Deltes i Ries", "preguntaClau": "Què és un delta i què és una ria? Com es diferencien?", "punts": ["Deltes (Ebre, Llobregat) formats per sedimentació fluvial; ries gallegues inundades pel mar."] },
+        { "etiqueta": "5. Ecosocial (4+1)", "preguntaClau": "Com afecten el turisme massiu, els temporals i la pujada del mar a la costa?", "punts": ["Regressió de platges, protecció de dunes i gestió sostenible del litoral (ODS 13 i 14)."] }
+      ],
+      "curiositats": [
+        "El litoral combina costes altes i baixes que canvien amb cada temporal.",
+        "Les dunes litorals actuen com a barreres naturals contra les onades."
+      ]
+    },
+    {
+      "id": 2,
+      "icona": "⛰️",
+      "titol": "Equip 2 · El Relleu de Muntanya",
+      "lema": "«Les grans serralades que dibuixen el nostre horitzó»",
+      "elements": [
+        { "etiqueta": "1. Pirineus / Serralades Exteriors", "preguntaClau": "Quines són les principals serralades del nord i quins són els seus cims més alts?", "punts": ["Pirineus (Pica d'Estats / Aneto), Serralada Cantàbrica i Sistemes Bètics (Mulhacén)."] },
+        { "etiqueta": "2. Prepirineus / Meseta", "preguntaClau": "Quina diferència d'alçada i forma hi ha entre Pirineus i Prepirineus?", "punts": ["Relleus calcaris més suaus, serres paral·leles i congostos."] },
+        { "etiqueta": "3. Cims Alts", "preguntaClau": "Com canvien la temperatura i la vegetació a mesura que pugem en altitud?", "punts": ["Baixada de temperatura (~0,6 °C cada 100 m) i pisos de vegetació."] },
+        { "etiqueta": "4. Valls i Ports", "preguntaClau": "Per què les valls i els colls són essencials per comunicar territoris?", "punts": ["Valls glacials/fluvials i passos naturals per a camins, pobles i ramaderia."] },
+        { "etiqueta": "5. Ecosocial (4+1)", "preguntaClau": "Quins riscos ambientals i socials afronten els pobles de muntanya?", "punts": ["Despoblament, allaus, gestió forestal i protecció de parcs naturals (ODS 15)."] }
+      ],
+      "curiositats": [
+        "La Pica d'Estats (3.143 m) és el cim més alt de Catalunya.",
+        "El Teide (3.715 m), a Tenerife, és el cim més alt d'Espanya."
+      ]
+    },
+    {
+      "id": 3,
+      "icona": "🌾",
+      "titol": "Equip 3 · El Relleu de la Plana",
+      "lema": "«Allà on s'estenen els conreus, les infraestructures i les ciutats»",
+      "elements": [
+        { "etiqueta": "1. Depressió Central / Meseta Nord", "preguntaClau": "Per què les depressions interiors i la Meseta són grans extensions planes?", "punts": ["Zones enfonsades omplertes de sediments durant milions d'anys."] },
+        { "etiqueta": "2. Terres de Ponent / Meseta Sud", "preguntaClau": "Quins conreus predominen a les planes i per què?", "punts": ["Cereal, fruiters, vinya i olivera adaptats al sòl fèrtil i al regadiu."] },
+        { "etiqueta": "3. Conreus i Paisatge Agrari", "preguntaClau": "Quina diferència hi ha entre agricultura de secà i de regadiu?", "punts": ["Secà (pluja natural) vs. regadiu (canals i reg eficient per degoteig)."] },
+        { "etiqueta": "4. Ciutats i Comunicacions", "preguntaClau": "Per què les grans ciutats i carreteres s'han situat sovint a les planes?", "punts": ["Facilitat de construcció, transport i accés a terres de conreu."] },
+        { "etiqueta": "5. Ecosocial (4+1)", "preguntaClau": "Com afecta el canvi climàtic i la sequera a les planes agrícoles?", "punts": ["Estalvi d'aigua, desertificació i equilibri entre ciutat i camp (ODS 2 i 13)."] }
+      ],
+      "curiositats": [
+        "Una gran part dels aliments que consumim provenen de les planes de regadiu i secà.",
+        "Els regadius per degoteig poden estalviar més del 50 % d'aigua respecte al reg a manta."
+      ]
+    },
+    {
+      "id": 4,
+      "icona": "☀️",
+      "titol": "Equip 4 · Els Climes del Territori",
+      "lema": "«De les pluges atlàntiques a la sequedat mediterrània»",
+      "elements": [
+        { "etiqueta": "1. Mediterrani Litoral", "preguntaClau": "Quines són les característiques del clima mediterrani de costa?", "punts": ["Hiverns suaus, estius calorosos i sequera estival amb pluges concentrades a la tardor."] },
+        { "etiqueta": "2. Continentalitzat", "preguntaClau": "Per què lluny del mar fa més fred a l'hivern i més calor a l'estiu?", "punts": ["Manca de l'efecte regulador del mar: gran amplitud tèrmica."] },
+        { "etiqueta": "3. Alta Muntanya", "preguntaClau": "Com és el clima als cims alts i per què hi plou i hi neva més?", "punts": ["Temperatures fredes tot l'any i precipitacions abundants en forma de neu."] },
+        { "etiqueta": "4. Atlàntic (i Subtropical)", "preguntaClau": "Per què el nord peninsular és verd tot l'any?", "punts": ["Pluges regulars i abundants amb temperatures suaus (i clima subtropical a Canàries)."] },
+        { "etiqueta": "5. Ecosocial (4+1)", "preguntaClau": "Com ens afecten les onades de calor i les pluges torrencials?", "punts": ["Mitigació del canvi climàtic, zones verdes urbanes i adaptació climàtica (ODS 13)."] }
+      ],
+      "curiositats": [
+        "Un climograma permet llegir d'un cop d'ull temperatures i pluges de tot un any.",
+        "El mar actua com un gran termòstat natural que suavitza les temperatures de la costa."
+      ]
+    },
+    {
+      "id": 5,
+      "icona": "💧",
+      "titol": "Equip 5 · La Xarxa de Rius",
+      "lema": "«El cicle de l'aigua que connecta la muntanya amb el mar»",
+      "elements": [
+        { "etiqueta": "1. Vessant Mediterrani", "preguntaClau": "Per què molts rius mediterranis tenen cabal irregular?", "punts": ["Són més curts (excepte l'Ebre) i depenen de pluges estacionals; fortes crescudes i estiatges."] },
+        { "etiqueta": "2. Vessant Cantàbric / Pirineu", "preguntaClau": "Com són els rius del vessant cantàbric i pirinenc?", "punts": ["Rius curts, cabalosos i regulars gràcies a pluges i desgel."] },
+        { "etiqueta": "3. Vessant Atlàntic", "preguntaClau": "Per què els rius atlàntics espanyols són els més llargs?", "punts": ["Recorren tota la Meseta (Duero, Tajo, Guadiana, Guadalquivir) fins a l'Atlàntic."] },
+        { "etiqueta": "4. Conca de l'Ebre", "preguntaClau": "Per què la conca de l'Ebre és tan important per a Catalunya i Espanya?", "punts": ["És el riu més cabalós de la Península i abasteix població, agricultura i energia."] },
+        { "etiqueta": "5. Ecosocial (4+1)", "preguntaClau": "Com podem gestionar els embassaments i combatre la sequera?", "punts": ["Estalvi domèstic, reutilització d'aigua, cabal ecològic i ODS 6."] }
+      ],
+      "curiositats": [
+        "El cabal ecològic és el mínim d'aigua que ha de portar un riu perquè hi pugui viure la fauna i flora.",
+        "Un embassament guarda aigua a l'hivern i primavera per distribuir-la en època seca."
+      ]
+    }
+  ],
+  "rubricaRows": [
+    ["Aspecte avaluat", "Expert", "Avançat", "Aprèn", "Novell", "Pes"],
+    ["Puntuació", "4", "3", "2", "1", ""],
+    ["1. Explicació del territori", "Explica molt clar el relleu, clima o rius amb paraules pròpies i s'entén tot.", "Ho explica força bé i s'entén, tot i que falta algun detall o exemple.", "L'explicació és una mica curta o confusa en algun lloc o concepte.", "Costa entendre què explica o sembla copiat sense haver-ho entès.", "30%"],
+    ["2. Diapositiva i mapes", "Diapositiva molt neta, amb poc text i mapes o fotos que ajuden molt.", "Diapositiva ordenada i amb bons mapes o fotos, però amb una mica massa text.", "Hi ha massa text, costa de llegir o els mapes i imatges ajuden poc.", "Diapositiva desordenada, incompleta o sense mapes ni imatges útils.", "20%"],
+    ["3. Veu, mirada i expressió oral", "Parla fort i clar, mira el públic i explica sense llegir la pantalla.", "Parla clar i mira el públic, però de vegades llegeix la pantalla.", "Parla una mica fluix o llegeix gairebé tot el text de la pantalla.", "Parla molt fluix o només llegeix sense mirar la classe.", "25%"],
+    ["4. Treball en equip (Només propi grup i autoavaluació)", "Ha fet la seva feina a temps, ha ajudat molt i ha escoltat l'equip.", "Ha complert la seva part i ha col·laborat bé amb el grup.", "Ha treballat una mica a la seva o ha ajudat poc l'equip.", "No ha acabat la seva part o no ha col·laborat amb el grup.", "25%"]
+  ]
+}
